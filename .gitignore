@@ -1,0 +1,6 @@
+build/
+node_modules/
+*.jks
+web/bank.js
+*.apk
+*.idsig
