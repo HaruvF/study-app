@@ -1,5 +1,7 @@
 # Study
 
+[Download Study.apk for Android](https://github.com/HaruvF/study-app/releases/latest/download/Study.apk) · [All releases](https://github.com/HaruvF/study-app/releases)
+
 Offline Android quizzes for Developmental Psychology I. Install Study.apk on Android 7 or later. Keep the same signing key and package name for updates. Uninstalling or clearing app data removes progress.
 
 Each question keeps its latest result. Accuracy is correct divided by attempted answers, excluding skips. Completed quizzes retain their individual results. Alternatives are automatically selected from other answers in the same topic.
