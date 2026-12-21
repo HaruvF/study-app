@@ -19,6 +19,15 @@ public class Main extends Activity {
   page.setWebViewClient(new WebViewClient(){
    public boolean shouldOverrideUrlLoading(WebView w,WebResourceRequest r){return true;}
   });
+  page.addJavascriptInterface(new Object(){
+   @JavascriptInterface public void copy(String text){
+    runOnUiThread(()->{
+     android.content.ClipboardManager clipboard=getSystemService(android.content.ClipboardManager.class);
+     clipboard.setPrimaryClip(android.content.ClipData.newPlainText("Study mistakes",text));
+     android.widget.Toast.makeText(Main.this,"Copied for AI",android.widget.Toast.LENGTH_SHORT).show();
+    });
+   }
+  },"StudyClipboard");
   page.loadUrl("file:///android_asset/index.html");
  }
  public void onBackPressed(){

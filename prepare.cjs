@@ -10,4 +10,25 @@ const topics=parts.map(part=>{
  assert.equal(items.length,50)
  return {title,items}
 })
-fs.writeFileSync('web/bank.js','const topics='+JSON.stringify(topics)+';')
+const courses=[{name:'Developmental Psychology I',topics}]
+for(const [file,name,count] of [
+ ['history','History of Psychology',140],
+ ['cognitive','General and Cognitive Psychology I',280],
+ ['anatomy','Human Anatomy',400],
+ ['evolution','Evolution and the Human Mind',160]
+]){
+ const topics=require('./courses/'+file+'.json')
+ const items=topics.flatMap(t=>t.items)
+ assert.equal(items.length,count)
+ const suggested=items[0].length===2
+ for(const t of topics){
+  assert.equal(t.items.length,topics[0].items.length)
+  for(const row of t.items){
+   assert.equal(row.length,suggested?2:5)
+   assert(row.every(x=>x?.trim()&&!x.includes('�')))
+   assert.equal(new Set(row).size,row.length)
+  }
+ }
+ courses.push({name,topics,suggested})
+}
+fs.writeFileSync('web/bank.js','const courses='+JSON.stringify(courses)+';')
