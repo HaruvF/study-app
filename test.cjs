@@ -3,12 +3,12 @@ const code=['bank','app'].map(n=>fs.readFileSync('web/'+n+'.js','utf8')).join('\
 function load(saved){
  const w=new JSDOM('<main></main>',{url:'https://study.test',runScripts:'outside-only'}).window
  w.scrollTo=()=>{}
- if(saved)w.localStorage.study1=saved
+ if(saved)w.localStorage['studyV2-1']=saved
  w.eval(code+'\nwindow.data=state;window.options=choices')
  return w
 }
 let w=load()
-for(let i=0;i<450;i++){
+for(let i=0;i<180;i++){
  const opts=w.options(i)
  assert.equal(new Set(opts).size,4);assert(opts.includes(i))
 }
@@ -16,23 +16,33 @@ for(let t=-1;t<9;t++)for(const n of [10,20]){
  w.setup(t);w.start(t,n)
  let a=w.data.active
  assert.equal(new Set(a.ids).size,n)
- assert(a.ids.every(id=>t<0||Math.floor(id/50)===t))
+ assert(a.ids.every(id=>t<0||Math.floor(id/20)===t))
  for(let i=0;i<n;i++){
-  if(i===4){w=load(w.localStorage.study1);w.quiz();a=w.data.active;assert.equal(a.answers.length,4)}
+  if(i===4){w=load(w.localStorage['studyV2-1']);w.quiz();a=w.data.active;assert.equal(a.answers.length,4)}
   const id=a.ids[i]
+  if(i===2){w.answer(true);continue}
   w.selectAnswer(i===1?a.options[i].find(x=>x!==id):id)
-  w.answer(i===2)
+  if(i===1){
+   w=load(w.localStorage['studyV2-1']);w.quiz();a=w.data.active
+   w.selectAnswer(id)
+   assert.notEqual(a.pick,id)
+  }
+  assert.equal(w.document.querySelectorAll('.choice:disabled').length,4)
+  assert.equal(w.document.querySelectorAll('.right').length,1)
+  assert.equal(w.document.querySelectorAll('.wrong').length,i===1?1:0)
+  assert(w.document.querySelector('[role=status]').textContent.startsWith(i===1?'Incorrect':'Correct'))
+  w.answer(false)
  }
  assert.equal(w.document.querySelectorAll('article').length,n)
  assert.equal(w.document.querySelectorAll('em.good').length,n-2)
  assert.equal(w.document.querySelectorAll('em.bad').length,1)
  assert.equal(w.document.querySelectorAll('em.skip').length,1)
 }
-w=load(w.localStorage.study1);w.historyView();assert.equal(w.data.history.length,20);w.review(19)
-console.log('450 option sets, 20 quizzes, resume, scoring and history passed')
+w=load(w.localStorage['studyV2-1']);w.historyView();assert.equal(w.data.history.length,20);w.review(19)
+console.log('180 option sets, 20 quizzes, resume, scoring and history passed')
 w.subjects()
 assert.equal(w.document.querySelectorAll('button.row').length,5)
-for(const [index,count] of [450,140,280,400,160].entries()){
+for(const [index,count] of [180,105,140,240,80].entries()){
  w.openCourse(index)
  assert.equal(w.pool(-1).length,count)
  for(const id of w.pool(-1)){
@@ -43,14 +53,14 @@ for(const [index,count] of [450,140,280,400,160].entries()){
  for(const n of [10,20]){
   w.start(-1,n)
   const buttons=()=>[...w.document.querySelectorAll('.choice')]
-  const wrong=buttons().find(x=>x.getAttribute('onclick').includes('('+JSON.parse(w.localStorage.getItem('study'+(index+1))).active.ids[0]+')')===false)
+  const wrong=buttons().find(x=>x.getAttribute('onclick').includes('('+JSON.parse(w.localStorage.getItem('studyV2-'+(index+1))).active.ids[0]+')')===false)
   const chosen=wrong.querySelector('span').textContent
   const prompt=w.document.querySelector('h2').textContent
   w.selectAnswer(Number(wrong.getAttribute('onclick').match(/-?\d+/)[0]))
   w.answer(false)
   const skipped=w.document.querySelector('h2').textContent
   w.answer(true)
-  const ids=JSON.parse(w.localStorage.getItem('study'+(index+1))).active.ids
+  const ids=JSON.parse(w.localStorage.getItem('studyV2-'+(index+1))).active.ids
   for(const id of ids.slice(2)){w.selectAnswer(id);w.answer(false)}
   w.historyView();w.review(0)
   const button=w.document.querySelector('[onclick^="copyMistakes"]')
@@ -64,5 +74,5 @@ for(const [index,count] of [450,140,280,400,160].entries()){
  }
 }
 w.openCourse(0)
-assert.equal(JSON.parse(w.localStorage.study1).history.length,22)
-console.log('All 1,430 questions, subject isolation and clipboard payload passed')
+assert.equal(JSON.parse(w.localStorage['studyV2-1']).history.length,22)
+console.log('All 745 questions, subject isolation and clipboard payload passed')

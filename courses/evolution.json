@@ -1,681 +1,601 @@
 [
   {
-    "title": "The history and variety of evolutionary theories",
+    "title": "INTRODUCTION",
     "items": [
       [
-        "What are the two fundamental claims of Darwin's theory of evolution--the genealogical claim and the causal claim--and how do they differ?",
-        "Common ancestry describes relationships, natural selection explains adaptive change"
+        "According to John and Mary Gribbin, what is required for evolution by natural selection to occur?",
+        "Reproduction with imperfect copying and differential reproductive success",
+        "Conscious adaptation by organisms to their changing habitats",
+        "Sudden, large-scale mutations that create entirely new species overnight",
+        "Direct environmental guidance that shapes traits for future survival"
       ],
       [
-        "What does Darwin's \"Tree of Life\" sketch from Notebook B (1837) illustrate about the relationship between species?",
-        "Branching descent with divergence and extinction"
+        "Why is \"natural selection\" described as a metaphor?",
+        "Because it is a blind process with no actual choice",
+        "Because nature actively chooses which organisms are most deserving of survival",
+        "Because it only applies to domesticated animals bred by humans",
+        "Because it is a poetic term invented by Aristotle to describe human reason"
       ],
       [
-        "Name two ancient thinkers and one medieval Islamic thinker who proposed forms of genealogical evolution before Darwin.",
-        "Anaximander, Empedocles and al-Jahiz as early precursors, not modern Darwinists"
+        "Natural selection carries an implicit analogy with which human practice?",
+        "Artificial selection",
+        "Genetic engineering",
+        "Agricultural irrigation",
+        "Philosophical classification"
       ],
       [
-        "Identify three eighteenth- or nineteenth-century European precursors to Charles Darwin in evolutionary thought.",
-        "Erasmus Darwin, Lamarck and Robert Chambers"
+        "What does Darwin mean by \"a grain in the balance\" in the struggle for existence?",
+        "That even the slightest advantage can decide which individuals live or die",
+        "That organisms must consume a balanced diet to reproduce successfully",
+        "That only massive physical advantages determine which species survive",
+        "That nature maintains a permanent, unchanging equilibrium among all species"
       ],
       [
-        "How did Thomas Malthus's An Essay on the Principle of Population influence Darwin's formulation of natural selection?",
-        "Population growth outstrips resources, producing competition"
+        "Which ancient thinker foreshadowed natural selection by describing \"monsters\" that died out while lions, foxes, and stags were preserved by courage, cunning, or speed?",
+        "Lucretius",
+        "Plato",
+        "Descartes",
+        "Kant"
       ],
       [
-        "Explain what is meant by the claim that natural selection is \"blind\" or non-teleological.",
-        "No foresight directs which heritable variants succeed"
+        "What does the Latin maxim \"Natura non facit saltum\" signify in Darwin's theory?",
+        "Nature does not make leaps; evolution works in gradual increments",
+        "Nature always favors the physically strongest organisms in any given environment",
+        "Nature operates according to a predetermined teleological plan",
+        "Nature never repeats the same evolutionary adaptation twice"
       ],
       [
-        "What is the Principle of Continuity (Natura non facit saltum), and why is it central to Darwin's account of natural selection?",
-        "Small successive modifications connect apparently distinct forms"
+        "Which of the following best describes natural selection's relationship to purpose?",
+        "It is blind and non-teleological",
+        "It is teleological and goal-directed",
+        "It aims toward moral perfection",
+        "It is guided by the conscious will of the species"
       ],
       [
-        "What does it mean to say that Charles Darwin was a \"pluralist\" regarding the mechanisms of evolution?",
-        "He allowed multiple causes of evolutionary change"
+        "According to Darwin, what effect does domestication have on an organism's organization?",
+        "It renders it in some degree plastic",
+        "It makes it completely rigid and unchanging",
+        "It eliminates all hereditary tendencies",
+        "It prevents any further slight variations from occurring"
       ],
       [
-        "Besides natural selection, what other evolutionary mechanisms did Darwin accept in his writings?",
-        "Sexual selection, use and disuse and direct environmental effects"
+        "Which of the following is listed in the course as a key feature characterizing the human mind, though explicitly noted as \"not just human\"?",
+        "Consciousness",
+        "Religious sense",
+        "Articulate language",
+        "Aesthetic sense"
       ],
       [
-        "How does Jean-Baptiste Lamarck's evolutionary theory in Philosophie Zoologique (1809) explain the adaptation of organisms to their environment?",
-        "A tendency toward complexity and adaptive habits rather than selection as the main driver"
-      ],
-      [
-        "Explain the Lamarckian principle of the \"inheritance of acquired characteristics\" (use and disuse).",
-        "Changes from repeated use or disuse supposedly pass to offspring"
-      ],
-      [
-        "Did Charles Darwin completely reject Lamarckian inheritance? Explain your answer.",
-        "He accepted some inherited effects of habit alongside selection"
-      ],
-      [
-        "What was Darwin's theory of \"pangenesis,\" and what role did \"gemmules\" play in it?",
-        "Hypothetical particles from body parts collected in reproductive tissues"
-      ],
-      [
-        "Why did Darwin's lack of knowledge about Gregor Mendel's work leave a major gap in his original theory of evolution?",
-        "He lacked a reliable particulate mechanism preserving variation"
-      ],
-      [
-        "How does modern genetics exclude the Lamarckian inheritance of acquired characteristics?",
-        "Ordinary somatic changes do not rewrite inherited DNA, though some epigenetic effects persist"
-      ],
-      [
-        "Summarize Daniel Dennett's explanation (in Darwin's Dangerous Idea) of why information cannot travel from the soma to the germ line.",
-        "Development lacks a general reverse translator from bodily adaptations into genetic instructions"
-      ],
-      [
-        "What is \"Neo-Darwinism\" (also known as the \"Modern Synthesis\"), and which two nineteenth- century thinkers' ideas does it combine?",
-        "Darwinian selection integrated with Mendelian inheritance through population genetics"
-      ],
-      [
-        "In Neo-Darwinism, what is the source of new heritable variation, and how does natural selection act upon it?",
-        "Mutation creates alleles, recombination reshuffles them and selection changes their frequencies"
-      ],
-      [
-        "How does the Neo-Darwinian view of evolution differ from Darwin's own nineteenth-century pluralism?",
-        "Population genetics replaced speculative gemmules and routine inheritance of acquired traits"
-      ],
-      [
-        "Why is the struggle for life considered the driving force of natural selection in Darwin's On the Origin of Species (1859)?",
-        "Limited resources make heritable differences matter for reproductive success"
+        "Which feature of the human mind is highlighted alongside moral and aesthetic sense in the introductory characterization?",
+        "Religious sense",
+        "Echolocation",
+        "Genetic determinism",
+        "Instinctual migration"
       ]
     ]
   },
   {
-    "title": "Charles Darwin and Alfred Wallace on the human intellectual powers",
+    "title": "THE HISTORY AND VARIETY OF EVOLUTIONARY THEORIES",
     "items": [
       [
-        "What was the central point of disagreement between Charles Darwin and Alfred Russel Wallace regarding human evolution?",
-        "Whether ordinary evolutionary processes suffice for higher human faculties"
+        "What are the two main theses of Darwinism?",
+        "Common descent and natural selection",
+        "Saltationism and the immutability of species",
+        "Lamarckian use-disuse and Mendelian genetics",
+        "Artificial selection and intelligent design"
       ],
       [
-        "What is the main thesis of Alfred Russel Wallace's 1871 essay, \"The Limits of Natural Selection as Applied to Man\"?",
-        "Wallace proposed limits to selection in explaining human mental powers"
+        "Before evolutionary theory, how were species traditionally conceived in terms of the Greek concept of \"eidos\"?",
+        "As immutable essences",
+        "As fluid populations constantly adapting to local environments",
+        "As random collections of individual variations",
+        "As temporary stages in a single tree of life"
       ],
       [
-        "Why did Wallace argue that natural selection alone cannot explain the development of the human brain and higher intellectual powers?",
-        "He thought brain potential exceeded immediate ancestral survival needs"
+        "Who proposed \"saltationism,\" arguing that \"monstrosities\" could instantaneously found new species?",
+        "Étienne Geoffroy Saint-Hilaire",
+        "Gregor Mendel",
+        "Charles Darwin",
+        "Arthur Schopenhauer"
       ],
       [
-        "What did Wallace mean by suggesting that a \"superior intelligence\" guided the development of humanity?",
-        "A guiding mind anticipated capacities beyond present utility"
+        "What does \"Darwin's pluralism\" refer to?",
+        "His acceptance of mechanisms beyond natural selection, such as sexual selection and use-disuse",
+        "His belief that life originated independently on multiple planets",
+        "His argument that humans and apes do not share a common ancestor",
+        "His view that every human culture evolves its own distinct biological species"
       ],
       [
-        "List the three specific stages in natural history where Wallace believed a \"higher intelligence\" had to intervene.",
-        "Origins of life, sentience and higher human mental faculties"
+        "Which philosopher did Darwin quote in \"The Descent of Man\" to emphasize that \"love intrigues\" determine the composition of the next generation?",
+        "Arthur Schopenhauer",
+        "Immanuel Kant",
+        "David Hume",
+        "John Locke"
       ],
       [
-        "What were the primary aims of Charles Darwin's The Descent of Man, and Selection in Relation to Sex (1871)?",
-        "Establish human ancestry and examine sexual selection across species"
+        "Which of the following is a core principle of Lamarckianism?",
+        "The inheritance of acquired characteristics through use and disuse",
+        "Random genetic mutations filtered by environmental survival pressures",
+        "The instantaneous emergence of new species via monstrous births",
+        "The strict separation between an organism's lifetime habits and its offspring's traits"
       ],
       [
-        "How does Darwin apply the Principle of Continuity to the mental sphere in The Descent of Man?",
-        "Animal mental abilities provide gradual precursors to human capacities"
+        "In Daniel Dennett's illustration of Lamarckism, what would happen to a weightlifter's children?",
+        "They would inherit the weightlifter's developed muscles",
+        "They would be born weaker due to parental energy expenditure",
+        "They would only become strong if they practiced weightlifting themselves",
+        "They would undergo random mutations unrelated to their parent's strength"
       ],
       [
-        "Explain Darwin's famous claim that the difference between the human mind and the minds of higher mammals is one of degree, not of kind.",
-        "Shared faculties differ in complexity rather than fundamental kind"
+        "What is Neo-Darwinism (the \"modern synthesis\")?",
+        "Darwin's theory combined with Mendel's genetics",
+        "A combination of Lamarck's use-inheritance and Geoffroy's saltationism",
+        "A return to the pre-Darwinian concept of immutable essences",
+        "The rejection of sexual selection in favor of cultural evolution"
       ],
       [
-        "How did David Hume's empiricism influence Darwin's account of human intellectual powers?",
-        "Experience, association and habit support reasoning across species"
+        "In the Neo-Darwinian model, what does natural selection act upon?",
+        "Random genetic mutations",
+        "Consciously acquired habits passed down from parents",
+        "A primary internal striving for complexity",
+        "Direct modifications caused by an organism's willpower"
       ],
       [
-        "According to Darwin's empiricist framework, where do the highest human intellectual concepts ultimately originate?",
-        "Elaboration of simpler faculties through experience, language and social life"
-      ],
-      [
-        "Give at least five examples of \"intellectual emotions\" that Darwin attributes to non-human animals.",
-        "Curiosity, wonder, surprise, amusement and admiration"
-      ],
-      [
-        "Describe Darwin's \"canine joke\" anecdote and explain what mental capacity it is meant to demonstrate.",
-        "A dog repeatedly withdraws a stick as someone reaches, suggesting playful anticipation"
-      ],
-      [
-        "How does Darwin explain the evolutionary origin of the human \"moral sense\" in Chapter 4 of The Descent of Man?",
-        "Social instincts combine with memory, reflection, language and habit"
-      ],
-      [
-        "What role does \"sympathy\" play in Darwin's account of morality and group survival?",
-        "Concern for companions promotes mutual aid and group cohesion"
-      ],
-      [
-        "How does Darwin's emphasis on social instincts and sympathy complicate a simplistic reading of \"survival of the fittest\"?",
-        "Cooperation itself can improve evolutionary success"
-      ],
-      [
-        "Who coined the phrase \"survival of the fittest,\" and how does Pyotr Kropotkin's Mutual Aid (1902) challenge a purely competitive view of evolution?",
-        "Herbert Spencer coined the phrase and Kropotkin emphasized mutual aid"
-      ],
-      [
-        "In what way did Darwin rely on Lamarckian inheritance to help explain the development of the moral sense?",
-        "Repeated useful mental and social habits might become inherited dispositions"
-      ],
-      [
-        "What are the main limitations of Darwin's explanations of consciousness and rationality in The Descent of Man?",
-        "Behavioral analogies alone do not explain subjective experience or rational validity"
-      ],
-      [
-        "Why is the universality of the human moral sense considered a problem that Darwin did not fully resolve?",
-        "Local group loyalty does not easily explain impartial obligations to strangers"
-      ],
-      [
-        "Compare how Darwin and Wallace each viewed the relationship between biological utility and human capacities such as mathematics, art, and abstract reason.",
-        "Darwin sought natural extensions of useful capacities, Wallace invoked guidance for apparent excess"
+        "According to historian Robert J. Richards, how did Darwin use \"use-inheritance\" even after adopting natural selection?",
+        "He retained it as a source of variation and to explain traits natural selection could not easily account for",
+        "He completely abandoned it in the first edition of \"Origin of Species\"",
+        "He argued that it applied exclusively to plants and never to animals",
+        "He used it to disprove the concept of common descent"
       ]
     ]
   },
   {
-    "title": "Religion and evolution in the time of Darwin",
+    "title": "CHARLES DARWIN AND ALFRED WALLACE ON THE EVOLUTION OF MAN'S MIND",
     "items": [
       [
-        "What are the two main areas of conflict between Darwin's theory of evolution and traditional nineteenth-century Christian theology?",
-        "Separate creation versus shared ancestry, and providential design versus blind selection"
+        "What were the two major theoretical differences between Alfred Russel Wallace and Charles Darwin?",
+        "Wallace rejected the importance of sexual selection and excluded the human soul/higher powers from natural selection",
+        "Wallace rejected common descent and believed in Lamarckian use-inheritance",
+        "Wallace supported saltationism in plants and denied that animals feel pain",
+        "Wallace argued that humans evolved from birds and rejected gradualism entirely"
       ],
       [
-        "How does Darwin's genealogical claim (common descent) conflict with a literal reading of the creation narrative in Genesis?",
-        "Species branch from ancestors instead of appearing independently"
+        "Why did Wallace argue that natural selection could not explain the human brain?",
+        "Because \"savage man\" possesses a mental organ far beyond his immediate survival needs",
+        "Because early humans had brains much smaller than those of modern apes",
+        "Because brain tissue does not leave any fossilized evidence in the archaeological record",
+        "Because natural selection only operates on physical limbs, not on internal organs"
       ],
       [
-        "What is the doctrine of Imago Dei, and why did Darwin's claim of human descent from lower animals challenge it?",
-        "Humanity in God’s image seemed threatened by animal kinship"
+        "According to Wallace, what guided the development of man's higher intellectual and moral faculties?",
+        "A superior intelligence",
+        "Runaway sexual selection",
+        "Random genetic drift",
+        "Inherited social habits"
       ],
       [
-        "How did St. Augustine's interpretation of Genesis offer a non-literal way to reconcile creation with natural development over time?",
-        "Creation could contain latent potential unfolding through time"
+        "Which of the following is NOT one of Wallace's three interventions from a \"higher intelligence\"?",
+        "The origin of bipedal locomotion in primates",
+        "The origin of life",
+        "The origin of consciousness in animals",
+        "The origin of reason and the higher faculties in man"
       ],
       [
-        "What is the \"Argument from Design\" (teleological argument), and how did Darwin's theory of natural selection undermine it?",
-        "Adaptation suggested a designer until selection supplied a natural mechanism"
+        "What is Darwin's primary aim regarding the mind in \"The Descent of Man\" (1871)?",
+        "To establish continuity between humans and non-human animals in their mental faculties",
+        "To prove that human reason is a miraculous exception to natural law",
+        "To demonstrate that non-human animals are mere unfeeling machines",
+        "To refute the theory of common descent in the case of mammals"
       ],
       [
-        "Why did the mechanism of natural selection pose a challenge to the belief in divine providence and the goodness of God?",
-        "Local reproductive outcomes require no intended final purpose"
+        "How does Darwin argue for mental continuity between \"man and brute\"?",
+        "By finding antecedents of human powers in animals and diminishing the exalted status of human powers",
+        "By proving that apes can learn to speak human languages fluently",
+        "By denying that humans possess any moral or aesthetic sense at all",
+        "By arguing that all animals possess immortal souls identical to humans"
       ],
       [
-        "What problem did the prevalence of suffering, waste, and cruelty in nature pose for Victorian religious thinkers after Darwin?",
-        "Apparently needless pain challenges a benevolent omnipotent designer"
+        "In \"The Descent of Man,\" how does Darwin summarize the difference between the mental faculties of man and the higher mammals?",
+        "There is no fundamental difference",
+        "There is an unbridgeable gap in kind",
+        "Mammals possess reason, while humans only possess instinct",
+        "Humans have evolved entirely through saltation"
       ],
       [
-        "Explain Frances Julia Wedgwood's distinction between the \"plan of the architect\" and the \"tools of the builder.\"",
-        "An ultimate design could be realized through natural mechanisms"
+        "How did Peter Kropotkin interpret Darwin's view of the struggle for survival in animal societies?",
+        "As a process where individual struggle is replaced by cooperation and mutual aid",
+        "As a ruthless, individualistic war where only the physically strongest survive",
+        "As proof that morality is purely a human invention with no biological roots",
+        "As evidence that natural selection ceases to operate once animals form groups"
       ],
       [
-        "How does the \"how versus why\" distinction attempt to reconcile evolutionary science with religious belief?",
-        "Science addresses processes while theology addresses ultimate purpose"
+        "For Darwin, how did social qualities like sympathy develop in the progenitors of man?",
+        "Through natural selection, aided by inherited habit",
+        "Through divine intervention alone",
+        "Through purely random mutations with no survival value",
+        "Through conscious legal contracts formed by early tribes"
       ],
       [
-        "In Darwin's 1860 letter to Asa Gray, what specific biological examples (such as the Ichneumonidae wasp) troubled Darwin regarding a beneficent designer?",
-        "Parasitic wasp larvae feeding inside caterpillars and cats playing with mice"
-      ],
-      [
-        "How did Darwin describe his own evolving religious views in his posthumously published Autobiography?",
-        "Gradual loss of orthodox faith toward agnosticism"
-      ],
-      [
-        "What does Darwin mean by the \"religious sense,\" and how does he attempt to explain it psychologically and evolutionarily?",
-        "Reverence and belief develop from curiosity, imagination and agency attribution"
-      ],
-      [
-        "How does Edmund Burke's concept of the \"sublime\" (\"delightful horror\" and astonishment) relate to Darwin's account of religious feeling?",
-        "Awe mingles fear and wonder, offering a precursor to reverence"
-      ],
-      [
-        "In what way did Darwin suggest that religious belief or devotion might be passed down through a Lamarckian mechanism?",
-        "Repeated devotional habits might become inherited tendencies"
-      ],
-      [
-        "How did Darwin compare a dog's devotion to its master with the human religious sense?",
-        "Affection, submission and fear toward a superior offer an animal analogy"
-      ],
-      [
-        "Who coined the term \"agnosticism,\" and in what intellectual context was it introduced?",
-        "Thomas Henry Huxley in Victorian Metaphysical Society debates"
-      ],
-      [
-        "How does T.H. Huxley's agnosticism differ from both dogmatic atheism and religious certainty?",
-        "Withhold assent beyond evidence, including categorical denial"
-      ],
-      [
-        "Why did Huxley view agnosticism as a method of intellectual honesty rather than a positive creed?",
-        "Conclusions remain revisable under a rule of evidential restraint"
-      ],
-      [
-        "Could a Victorian thinker accept Darwin's genealogical claim while still believing in a Creator? Explain how.",
-        "A creator might establish laws through which common descent unfolds"
-      ],
-      [
-        "How did Darwin's theory shift the Victorian debate from whether species were created to whether nature exhibits purpose or design?",
-        "Debate shifted toward whether evolutionary processes themselves embody purpose"
+        "According to Darwin, what happens when two tribes of primeval man come into competition?",
+        "The tribe with more courageous, sympathetic, and faithful members succeeds and conquers the other",
+        "The tribe with the most selfish individuals always dominates",
+        "Both tribes inevitably merge without any selective pressure",
+        "Physical size alone determines which tribe survives"
       ]
     ]
   },
   {
-    "title": "The language controversy: Max Müller and Darwin",
+    "title": "RELIGION AND EVOLUTION IN THE TIME OF CHARLES DARWIN",
     "items": [
       [
-        "How did Aristotle distinguish between animal \"voice\" (phone) and human \"speech\" (logos), and why does this distinction challenge evolutionary theory?",
-        "Calls express pleasure or pain, speech articulates judgments about justice and benefit"
+        "What did Darwin conclude in his Autobiography about William Paley's old argument of design in nature?",
+        "That it fails now that the law of natural selection has been discovered",
+        "That it was strengthened by the discovery of natural selection",
+        "That it only applies to the human mind, not to bivalve shells",
+        "That it proves God directly designs every individual variation"
       ],
       [
-        "Why did nineteenth-century thinkers regard human language as one of the most formidable barriers to Darwin's Principle of Continuity?",
-        "Abstract productive symbols seemed discontinuous with animal calls"
+        "Why did Darwinist natural selection seem to conflict with traditional views of God's providence and goodness?",
+        "Because natural selection is blind and cruel",
+        "Because natural selection requires the universe to be eternal",
+        "Because natural selection denies the existence of fixed natural laws",
+        "Because natural selection proves that humans are the only conscious beings"
       ],
       [
-        "Summarize Charles Darwin's gradualist account of the origin of human language in Chapter 3 of The Descent of Man.",
-        "Imitation, emotional cries and gestures gradually became conventional signs"
+        "What did Frances Julia Wedgwood mean by saying, \"I look to the plan of the architect for the origin of a house, not to the tools of the builder\"?",
+        "That natural selection is merely the tool, while God remains the ultimate planner",
+        "That evolutionary biology is completely false and unscientific",
+        "That architects should study animal anatomy when designing buildings",
+        "That science can explain the ultimate purpose of the universe without religion"
       ],
       [
-        "What are the \"bow-wow\" (mimetic) and \"pooh-pooh\" (interjectional) theories of language origin, and how did Darwin use them?",
-        "Imitating external sounds versus spontaneous emotional exclamations"
+        "How did American botanist Asa Gray reconcile Darwin's hypothesis with the question of design?",
+        "By arguing that Darwin's theory concerns the \"how\" and not the \"why\" of phenomena",
+        "By rejecting common descent for all living organisms",
+        "By claiming that natural selection disproves the existence of God",
+        "By arguing that variation is purely chaotic and completely undirected"
       ],
       [
-        "What role did sexual selection and \"musical courtship song\" play in Darwin's hypothesis of a human proto-language?",
-        "Melodic displays attracting mates may have preceded articulate speech"
+        "What advice did Asa Gray give Darwin regarding the cause of variation?",
+        "To assume that variation has been led along certain beneficial lines",
+        "To abandon the concept of natural selection altogether",
+        "To adopt a strictly atheistic philosophy of nature",
+        "To focus exclusively on artificial selection in domesticated plants"
       ],
       [
-        "Explain Darwin's \"virtuous circle\" (feedback loop) between the development of language and the development of the human intellect.",
-        "Better symbols enable richer thought, which drives more expressive communication"
+        "How did George Romanes describe God's relationship to natural selection in 1891?",
+        "God as \"causa causarum\" uses natural selection as the instrument for creating species",
+        "God actively intervenes to stop natural selection from harming innocent creatures",
+        "God and natural selection are fundamentally incompatible concepts",
+        "God created only the first cell and then ceased to exist"
       ],
       [
-        "How did Darwin invoke the Lamarckian inheritance of acquired characteristics to explain the strengthening and perfection of human vocal organs?",
-        "Repeated exercise of vocal and mental capacities supposedly strengthened them across generations"
+        "In his May 1879 letter, how did Darwin describe his own religious state of mind?",
+        "As an agnostic, noting he had never been an atheist",
+        "As a committed atheist who denies the existence of God",
+        "As an orthodox believer in Paley's natural theology",
+        "As a pantheist who equates nature with a conscious deity"
       ],
       [
-        "Who was Max Müller, and why did he argue that language is the \"Rubicon\" that no brute will dare to cross?",
-        "A comparative philologist who treated conceptual speech as a categorical human boundary"
+        "What is \"cognitive boundedness\" in Darwin's reflections on belief in a First Cause?",
+        "The doubt that a mind developed from lower animals can be trusted to draw grand metaphysical conclusions",
+        "The idea that human brains are too small to understand mathematics",
+        "The belief that religious faith is genetically hardwired into the human brain",
+        "The argument that only philosophers can truly comprehend the origin of the universe"
       ],
       [
-        "What does Müller mean by \"predicative roots,\" and why does he claim they separate human speech from animal cries?",
-        "Primitive meaningful elements predicate general attributes rather than merely signaling"
+        "In Darwin's Autobiography, what natural phenomenon does he compare the variability of organic beings and natural selection to?",
+        "The course which the wind blows",
+        "The precise gears of a pocket watch",
+        "The deliberate brushwork of a master painter",
+        "The growth of a crystal in a laboratory"
       ],
       [
-        "Explain Müller's distinction between the \"materials\" of language (phonetic sounds) and the \"elements\" of language (general concepts embodied in roots).",
-        "Vocal sounds supply raw material while conceptual meaning makes words"
-      ],
-      [
-        "Why did Müller argue that animals cannot form general concepts, using the example of a boy recognizing the concept \"animal\" in an elephant?",
-        "Discriminating particular examples need not imply naming an abstract class"
-      ],
-      [
-        "How did Müller connect the debate over Darwin's philosophy of language to the earlier philosophical dispute between David Hume and Immanuel Kant?",
-        "Empirical continuity recalled Hume, necessary conceptual structures recalled Kant"
-      ],
-      [
-        "Why did Müller claim that if Darwin is right about the continuity of animal and human minds, Kant's philosophy would be \"out of court\"?",
-        "Deriving reason entirely from sensation would undermine his reading of a priori categories"
-      ],
-      [
-        "What was Müller's criticism of Darwin's reliance on the \"bow-wow\" theory of language origins?",
-        "Copying noises fails to explain abstract predication"
-      ],
-      [
-        "What is the point of Müller's famous example of the pigeons in Venice in his critique of animal communication?",
-        "Behavioral coordination among birds does not demonstrate propositional language"
-      ],
-      [
-        "How did Müller define the \"Radical Period\" of language as the exact point where the animal ends and man begins?",
-        "The appearance of concept-bearing roots marked the emergence of human reason"
-      ],
-      [
-        "Why did Müller argue that a tear or a sigh is expressive without being language in the proper sense?",
-        "An involuntary symptom conveys emotion without naming a general concept"
-      ],
-      [
-        "What shared analogy did both Darwin and Müller draw between the evolution of biological species and the historical development of languages?",
-        "Languages branch from common ancestors and diversify like species"
-      ],
-      [
-        "In what ironic way did Max Müller anticipate modern memetics when describing a \"struggle for life\" among words?",
-        "Competing words spread or disappear through differential use"
-      ],
-      [
-        "Evaluate the core philosophical divide between Darwin and Müller: can complex conceptual thought exist without language, or are thought and language inseparable?",
-        "Darwin allowed thought before speech, Müller tied conceptual reason to words"
+        "According to Darwin's reflection on cognitive boundedness, how does he characterize the mystery of the beginning of all things?",
+        "Insoluble by us",
+        "Easily solvable through future fossil discoveries",
+        "Already answered by ancient Greek philosophy",
+        "Proven by the laws of natural selection"
       ]
     ]
   },
   {
-    "title": "T.H. Huxley and William James on consciousness",
+    "title": "THE LANGUAGE CONTROVERSY: MAX MÜLLER AND CHARLES DARWIN",
     "items": [
       [
-        "How does Thomas Nagel define consciousness in his 1974 paper \"What is it like to be a bat?\"",
-        "There is something it feels like to be that organism"
+        "How did Aristotle distinguish between animal \"voice\" and human \"speech\"?",
+        "Voice indicates pain and pleasure, while speech indicates the advantageous, harmful, right, and wrong",
+        "Voice is learned through imitation, while speech is purely an innate biological reflex",
+        "Voice is used for courtship, while speech is used solely for warning of predators",
+        "Voice is composed of distinct syllables, while speech is continuous and unjointed"
       ],
       [
-        "Why does the subjective, first-person character of consciousness (\"what it is like\") pose a unique puzzle for evolutionary biology?",
-        "Objective descriptions leave out the experiencing subject’s standpoint"
+        "What does the term \"articulate\" mean in the context of Darwin's discussion of language?",
+        "Jointed, composed of recognizably distinct sounds or units",
+        "Spoken with a loud and clear tone",
+        "Expressing deep emotional feelings like fear or anger",
+        "Written down using a formal alphabet"
       ],
       [
-        "How does consciousness create a tension with Darwin's Principle of Continuity (Natura non facit saltum)?",
-        "The first experience seems qualitatively different from no experience"
+        "In his July 1873 letter to Max Müller, what did Darwin say a believer in human descent from lower animals is almost forced to believe?",
+        "That articulate language developed from inarticulate cries",
+        "That human language appeared instantaneously as a miracle",
+        "That apes already possess a fully developed conceptual grammar",
+        "That language has no connection to the evolution of the brain"
       ],
       [
-        "Explain William James's argument that consciousness appears to represent a sudden discontinuity in evolutionary history.",
-        "Even minimal awareness brings a new kind of fact into a purely physical story"
+        "Beyond natural selection, what two mechanisms did Darwin invoke in \"The Descent of Man\" to explain the evolution of language?",
+        "Lamarckian inherited effects of use and sexual selection",
+        "Saltationism and divine intervention",
+        "Genetic drift and geographical isolation",
+        "Cultural memes and written tradition"
       ],
       [
-        "What is William James's Midshipman Easy analogy, and how does he use it to critique gradualist accounts of consciousness?",
-        "A tiny baby still needs an origin, just as a tiny sensation still requires explanation"
+        "What did Darwin mean by the \"virtuous circle of development\" between speech and the mind?",
+        "Early mental powers enabled imperfect speech, and continued use of speech reacted on the mind to enable long trains of thought",
+        "The mind had to reach its modern philosophical peak before the first word could be spoken",
+        "Speech evolved purely for social gossip, which eventually shrank the human brain",
+        "Animals with larger vocal organs automatically develop human-level reasoning"
       ],
       [
-        "Outline Herbert Spencer's reductionist approach to explaining consciousness within an evolutionary framework.",
-        "Complex mental life develops through integration of simpler nervous responses and associations"
+        "What famous metaphor did Max Müller use to describe language as the barrier dividing man from beast?",
+        "The Rubicon",
+        "The Great Wall",
+        "The Golden Egg",
+        "The Blind Watchmaker"
       ],
       [
-        "What is \"emergentism,\" as developed by C. Lloyd Morgan, and how does it attempt to explain the appearance of consciousness?",
-        "Novel properties emerge at higher levels of organization under natural conditions"
+        "What was Max Müller's prediction if the most intelligent ape were reared and trained among humans?",
+        "It would not speak and would remain brutish",
+        "It would learn to speak simple sentences within a few years",
+        "It would invent its own rational sign language",
+        "It would teach humans how to understand animal cries"
       ],
       [
-        "Explain William James's discussion of \"panpsychism\" (or the \"mind-dust\" theory) as a way to preserve evolutionary continuity.",
-        "Primitive mental elements might be widespread but their unification remains unexplained"
+        "How did Max Müller divide language into two distinct components?",
+        "Emotional/inarticulate expression and rational/articulate language",
+        "Written language and spoken language",
+        "Concrete grammar and abstract syntax",
+        "Musical courtship song and practical tool-making cries"
       ],
       [
-        "What are the main philosophical strengths and weaknesses of panpsychism as a naturalistic theory of consciousness?",
-        "Avoids mental creation from nothing but faces the combination problem"
+        "According to Max Müller, what do the \"roots\" of human language embody?",
+        "General concepts formed by reason and abstraction",
+        "Purely emotional cries of pain and pleasure",
+        "Direct imitations of animal sounds (\"Bow-wow\" theory)",
+        "Random vocal tics strengthened by Lamarckian use"
       ],
       [
-        "Compare reductionism, emergentism, and panpsychism in terms of how each handles the Principle of Continuity.",
-        "Reduce experience to simpler processes, posit novelty or extend mentality to fundamentals"
-      ],
-      [
-        "What is T.H. Huxley's doctrine of \"epiphenomenalism\"?",
-        "Brain activity produces experience without reverse mental causation"
-      ],
-      [
-        "Explain Huxley's famous \"steam-whistle\" analogy for the relationship between brain activity and conscious experience.",
-        "A whistle accompanies engine operation without driving the machinery"
-      ],
-      [
-        "According to epiphenomenalism, does consciousness have any causal power over physical behavior? Why or why not?",
-        "Physical mechanisms alone determine bodily action on this view"
-      ],
-      [
-        "Why did William James strongly reject Huxley's epiphenomenalism from a Darwinian perspective?",
-        "He saw adaptive usefulness as evidence that feelings influence action"
-      ],
-      [
-        "How did William James argue that if consciousness has no causal efficacy, natural selection could never have shaped or refined it?",
-        "Selection cannot directly favor experiences that never affect reproductive outcomes"
-      ],
-      [
-        "What is an evolutionary \"adaptation,\" as distinct from a non-adaptive by-product?",
-        "A trait selected for its effects rather than incidentally accompanying another trait"
-      ],
-      [
-        "Define the term \"spandrel\" as introduced by Stephen Jay Gould and Richard Lewontin.",
-        "An incidental consequence of other structural features"
-      ],
-      [
-        "How does the concept of a spandrel connect to T.H. Huxley's epiphenomenalism?",
-        "Experience might accompany selected neural mechanisms without contributing to their function"
-      ],
-      [
-        "If consciousness were a spandrel rather than an adaptation, what would that imply about its evolutionary origin and function?",
-        "Selection for underlying neural machinery could indirectly preserve feeling"
-      ],
-      [
-        "Evaluate whether an epiphenomenalist can satisfactorily explain why pain feels bad and pleasure feels good if those feelings do not causally influence behavior.",
-        "Neural coupling might correlate valence and action but adaptive alignment remains puzzling"
+        "Which philosopher's \"fortress\" did Max Müller invoke against Darwin's empiricist allies (Locke and Hume)?",
+        "Immanuel Kant",
+        "René Descartes",
+        "Arthur Schopenhauer",
+        "Thomas Hobbes"
       ]
     ]
   },
   {
-    "title": "Dawkins, Dennett, Blackmore: memes and cultural evolution",
+    "title": "T.H. HUXLEY AND WILLIAM JAMES ON CONSCIOUSNESS",
     "items": [
       [
-        "How do Richard Dawkins, Daniel Dennett, and Susan Blackmore position themselves between Charles Darwin and Alfred Russel Wallace?",
-        "Natural selection plus a second cultural inheritance process explains distinctive mental powers"
+        "How does philosopher Thomas Nagel define consciousness?",
+        "There being \"something that it is like\" to be an organism",
+        "The ability to perform complex mathematical calculations",
+        "The capacity to use articulate, rule-governed speech",
+        "The physical firing of neurons in the cerebral cortex"
       ],
       [
-        "In what two respects do Dawkins, Dennett, and Blackmore agree with Darwin?",
-        "Shared ancestry and naturalistic selection without supernatural direction"
+        "Why does consciousness pose a puzzle for Darwin's principle of \"Natura non facit saltum\"?",
+        "Because consciousness seems to represent a sudden discontinuity rather than a gradual accumulation",
+        "Because consciousness is only found in single-celled organisms",
+        "Because Darwin denied that humans are conscious",
+        "Because consciousness leaves too many conflicting fossil records"
       ],
       [
-        "In what two respects do Dawkins, Dennett, and Blackmore agree with Wallace?",
-        "Distinctive human capacities and limits of purely gene-based explanations"
+        "Which thinker used the \"Midshipman Easy\" analogy to argue that consciousness represents a sudden jump rather than a tiny, gradual addition?",
+        "William James",
+        "T.H. Huxley",
+        "Herbert Spencer",
+        "C. Lloyd Morgan"
       ],
       [
-        "What is \"cumulative tradition,\" and why is it described as a \"second kind of heredity\" unique to humans?",
-        "Socially inherited innovations accumulate across generations"
+        "Which naturalistic theory of consciousness is associated with Herbert Spencer?",
+        "Reductionism",
+        "Epiphenomenalism",
+        "Panpsychism",
+        "Dualism"
       ],
       [
-        "How does animal social learning differ from human cumulative cultural tradition?",
-        "Many species learn socially but humans extensively build upon earlier improvements"
+        "Which thinker is associated with \"emergentism\" as an evolutionary explanation of consciousness?",
+        "C. Lloyd Morgan",
+        "Max Müller",
+        "William Paley",
+        "Noam Chomsky"
       ],
       [
-        "What is a \"meme,\" as originally coined by Richard Dawkins, and what makes it analogous to a gene?",
-        "A culturally copied variant such as a tune competes for transmission"
+        "What concept did William James discuss in relation to panpsychism?",
+        "\"Mind dust\"",
+        "\"Mental spandrels\"",
+        "\"Selfish memes\"",
+        "\"Language roots\""
       ],
       [
-        "How can memes have their own \"fitness\" that is independent of--or even contrary to--the biological fitness of their human hosts?",
-        "A celibacy doctrine can spread while reducing adherents’ reproduction"
+        "What is T.H. Huxley's position of \"epiphenomenalism\"?",
+        "Consciousness is a causally inert by-product of physical brain processes",
+        "Consciousness is the primary driving force of biological evolution",
+        "All matter in the universe possesses a tiny spark of conscious awareness",
+        "Consciousness exists completely independently of the physical body"
       ],
       [
-        "Explain Susan Blackmore's characterization of the human brain as a \"selective imitation device.\"",
-        "Brains preferentially reproduce certain observed patterns"
+        "In evolutionary biology, how is an \"adaptation\" defined?",
+        "A direct result of the pressure of natural selection",
+        "A non-adaptive by-product of another structural feature",
+        "A trait acquired during an organism's lifetime through habit",
+        "A sudden, beneficial mutation that creates a new species"
       ],
       [
-        "How does memetic theory attempt to explain the rapid expansion of the human brain and higher faculties without invoking Wallace's \"higher intelligence\"?",
-        "Successful copying may favor larger brains that support further cultural accumulation"
+        "Who introduced the architectural term \"spandrel\" to evolutionary theory to describe a non-adaptive by-product?",
+        "Stephen Jay Gould and Richard Lewontin",
+        "Richard Dawkins and Daniel Dennett",
+        "Charles Darwin and Alfred Russel Wallace",
+        "T.H. Huxley and William James"
       ],
       [
-        "In what sense does Daniel Dennett argue that words and language are themselves memes that evolved to colonize human brains?",
-        "Words propagate between minds and provide tools for further thought"
-      ],
-      [
-        "Explain Dennett's \"Inverted Darwinian Space\" diagram, contrasting the origin at (0,0,0) with (1,1,1).",
-        "Blind decentralized variation at zero versus comprehending directed design at one"
-      ],
-      [
-        "What does Dennett mean by \"termite castle\" culture, and how does it differ from \"intelligent design\" (e.g., Picasso, Bach, Einstein)?",
-        "Unplanned collective construction versus deliberate intelligent engineering"
-      ],
-      [
-        "What are the three axes of Dennett's space of cultural evolution (comprehension, bottom-up vs. top-down, and random vs. directed search)?",
-        "Understanding, locus of control and direction of variation"
-      ],
-      [
-        "Why is cultural evolution often described as following a \"Lamarckian\" model rather than a strictly Darwinian biological model?",
-        "Acquired modifications can be transmitted directly through teaching"
-      ],
-      [
-        "How does evolutionary psychology (e.g., Tooby, Cosmides, and Pinker) characterize the \"prehistoric\" or \"stone age\" mind?",
-        "Specialized information-processing mechanisms shaped by ancestral problems"
-      ],
-      [
-        "Explain Steven Pinker's quote from How the Mind Works that our minds are adapted to small foraging bands rather than modern industrial societies.",
-        "Traits suited to ancestral environments may misfire today"
-      ],
-      [
-        "What is E.O. Wilson's \"leash theory\" of sociobiology (\"Genes hold culture on a leash\") from On Human Nature (1978)?",
-        "Inherited predispositions constrain possible cultural trajectories"
-      ],
-      [
-        "How does Wilson's leash theory contrast with Blackmore's and Dennett's view of autonomous memetic evolution?",
-        "Genetic constraints versus cultural replicators pursuing partly independent transmission"
-      ],
-      [
-        "What are the main criticisms leveled against the concept of memes as discrete units of cultural inheritance?",
-        "Unclear boundaries, reconstructive transmission and difficulty measuring fidelity"
-      ],
-      [
-        "Does cultural evolution bridge the Darwin-Wallace divide, or does it merely push the mystery back to the origin of imitation and language?",
-        "Cumulative learning offers a natural bridge but its initial emergence still needs explaining"
+        "If consciousness is a \"spandrel,\" what does that imply about its evolutionary origin?",
+        "It arose as an incidental by-product of other adaptations",
+        "It was directly selected for because it helped early animals find food",
+        "It was implanted by a superior intelligence",
+        "It evolved solely through sexual selection"
       ]
     ]
   },
   {
-    "title": "Noam Chomsky and Steven Pinker: The Challenge of Language for Darwinism",
+    "title": "MEMES AND CULTURAL EVOLUTION (DAWKINS, DENNETT, BLACKMORE)",
     "items": [
       [
-        "Why did Noam Chomsky look back to René Descartes (in Cartesian Linguistics, 1966) when characterizing the uniqueness of human language?",
-        "Cartesian creativity suggested an internal generative faculty beyond stimulus-response habits"
+        "How do Dawkins, Dennett, and Blackmore bridge the old dispute between Darwin and Wallace?",
+        "They agree with Darwin on continuity and naturalism, but with Wallace that biological natural selection alone cannot explain higher human faculties",
+        "They reject both Darwin and Wallace in favor of Lamarckian genetics",
+        "They agree with Wallace on divine intervention, but with Darwin on sexual selection",
+        "They argue that there is no divide between human minds and the minds of other animals"
       ],
       [
-        "What does Descartes's passage in Discourse on the Method claim about the linguistic capacity of even the \"dull-witted\" or deaf humans compared to animals?",
-        "Humans flexibly express novel thoughts in ways machines and animals appeared unable to"
+        "What did Julian Huxley call the \"second kind of heredity\" unique to humans?",
+        "Cumulative tradition",
+        "Genetic drift",
+        "Epiphenomenal awareness",
+        "Universal grammar"
       ],
       [
-        "In Chomsky's biolinguistic perspective, what is an \"I-language,\" and what do the three aspects of \"I\" (internalist, individual, intensional) mean?",
-        "Internal, individual and intensional computational system"
+        "In \"The Selfish Gene\" (1976), what did Richard Dawkins coin the term \"meme\" to describe?",
+        "A unit of cultural transmission or imitation",
+        "A specific gene responsible for human language",
+        "A humorous image shared exclusively on the internet",
+        "An ancient linguistic root common to all human tribes"
       ],
       [
-        "What is \"Universal Grammar\" (UG), and how does the \"Principles and Parameters\" (P&P) framework reformulate it?",
-        "Shared innate principles constrain variation set through experience"
+        "What does Dawkins mean by the \"selfish meme\"?",
+        "A cultural trait that evolves simply because it is advantageous to its own replication",
+        "A cultural trait that encourages humans to act greedily toward one another",
+        "A meme that cannot be shared with other people",
+        "A biological gene that suppresses cultural learning"
       ],
       [
-        "What are the \"three factors in language design\" identified by Chomsky in Biolinguistics and the Human Capacity?",
-        "Genetic endowment, experience and general computational principles"
+        "According to Susan Blackmore, what crucial capacity created a second replicator in human evolution?",
+        "Widespread generalized imitation",
+        "Bipedal walking",
+        "Tool-making with flint",
+        "Abstract mathematical reasoning"
       ],
       [
-        "Explain Chomsky's \"third factor\" (principles of structural architecture and computational efficiency) and how it shifts the explanatory burden away from natural selection.",
-        "Efficient computation and structural constraints need not be language-specific adaptations"
+        "Why does Susan Blackmore use the example of a \"recipe for pumpkin soup\"?",
+        "To show that memes are abstract information that can be transmitted in many different ways",
+        "To prove that cooking was the first human cultural adaptation",
+        "To argue that memes are strictly biological and stored in DNA",
+        "To demonstrate that cultural traits never mutate when copied"
       ],
       [
-        "What is the primitive computational operation \"Merge,\" and how does it generate \"discrete infinity\"?",
-        "Recursively combining two objects into a set yields unbounded discrete structures"
+        "According to Daniel Dennett, what important design feature accomplishes the \"digitalization of the auditory sphere\" for human speech?",
+        "Phonemes",
+        "Vocal cords",
+        "Inarticulate cries",
+        "Written alphabets"
       ],
       [
-        "How does Chomsky explain the evolutionary emergence of language through the \"Great Leap Forward\" (citing Ian Tattersall and Jared Diamond)?",
-        "A small neural change may have enabled recursive thought relatively abruptly"
+        "In Dennett's view, how does human cultural evolution itself evolve over time?",
+        "From bottom-up Darwinian \"termite castle\" culture to top-down comprehension and intelligent design",
+        "From top-down intelligent design to blind biological natural selection",
+        "It remains permanently blind and never involves human comprehension",
+        "It stops completely once a species develops written language"
       ],
       [
-        "Why is Chomsky's account of the origin of Merge described as \"saltationist\" rather than gradualist?",
-        "A single computational innovation rather than many intermediate grammars"
+        "How does Susan Blackmore suggest sexual selection might amplify \"memetic drive\"?",
+        "Females benefit by mating with males who are best at imitating currently important memes",
+        "Males stop imitating memes once they find a mate",
+        "Sexual selection eliminates all harmful or \"virus-like\" memes from a population",
+        "Memes prevent humans from engaging in sexual selection altogether"
       ],
       [
-        "According to Chomsky (citing François Jacob and Salvador Luria), was language primarily evolved for communication or for internal symbolic thought?",
-        "Primarily a tool for thought with communication through later externalization"
-      ],
-      [
-        "How does Chomsky suggest that the human mathematical capacity (which troubled Alfred Russel Wallace) might arise from a restrictive case of Merge?",
-        "Recursive structure building could also support natural-number generation"
-      ],
-      [
-        "In what ways does Chomsky's skepticism toward gradualist Darwinian explanations of language echo Max Müller's nineteenth-century critique?",
-        "Both question gradual transitions from calls to conceptual syntax"
-      ],
-      [
-        "What is Steven Pinker's central thesis in The Language Instinct regarding the evolutionary origin of human language?",
-        "An evolved biological capacity shaped by selection for communication"
-      ],
-      [
-        "Why does Pinker argue that natural selection is the only scientific explanation capable of accounting for the complex adaptive design of human language?",
-        "Complex coordinated functional design calls for cumulative selection in his account"
-      ],
-      [
-        "How far back in hominid history does Pinker suggest the first traces of language could have appeared (e.g., Australopithecus afarensis)?",
-        "Possibly australopithecines several million years ago, a speculative proposal"
-      ],
-      [
-        "Explain Pinker's concept of a \"cognitive arms race\" among social competitors and how it could propel a linguistic arms race.",
-        "Better inference and persuasion favor rivals with still more sophisticated social skills"
-      ],
-      [
-        "Why does Pinker argue that social persuasion and outwitting peers make greater demands on cognition than mastering rocks or berries?",
-        "Competitors continually adapt their strategies unlike many physical obstacles"
-      ],
-      [
-        "Clearly define and distinguish three evolutionary categories used in the language debate: adaptation, spandrel, and exaptation.",
-        "Selected function, incidental consequence and co-option for a new use"
-      ],
-      [
-        "Compare Chomsky's view of language (as a sudden rewiring / spandrel-like by-product of physical/computational laws) with Pinker's view (as a gradual adaptation).",
-        "Abrupt computation supporting thought versus gradual communicative adaptation"
-      ],
-      [
-        "How does the Chomsky-Pinker debate illustrate the broader tension between structural constraints (\"tinkering\" vs. \"laws of form\") and adaptationism in evolutionary biology?",
-        "General constraints on possible forms versus selection tailoring traits to functions"
+        "How does Edward O. Wilson characterize cultural evolution compared to biological evolution?",
+        "Cultural evolution is Lamarckian and very fast, while biological evolution is Darwinian and usually very slow",
+        "Cultural evolution is Darwinian and slow, while biological evolution is Lamarckian and fast",
+        "Both cultural and biological evolution operate at the exact same speed",
+        "Cultural evolution is completely independent of biological natural selection"
       ]
     ]
   },
   {
-    "title": "Consciousness and evolution: Daniel Dennett and Thomas Nagel",
+    "title": "THE CHALLENGE OF LANGUAGE FOR DARWINISM (CHOMSKY AND PINKER)",
     "items": [
       [
-        "What is the central philosophical disagreement between Daniel Dennett and Thomas Nagel regarding consciousness and evolution?",
-        "Can functional evolutionary explanations fully capture subjective experience?"
+        "What did René Descartes find remarkable about human language compared to animals?",
+        "Even dull-witted or deaf humans can arrange words or signs to express thoughts, whereas no animal can",
+        "Parrots can arrange words to express complex thoughts just as well as humans",
+        "Animals possess rational language, but choose not to use it around humans",
+        "Only highly educated humans are capable of forming grammatical utterances"
       ],
       [
-        "In \"What is it like to be a bat?\" (1974), why does Thomas Nagel choose bats to illustrate the problem of subjective experience?",
-        "Echolocation makes a familiar mammal’s sensory perspective deeply unfamiliar"
+        "Which thinker described language as involving \"the infinite use of finite means\"?",
+        "Wilhelm von Humboldt",
+        "Max Müller",
+        "Steven Pinker",
+        "John Maynard Smith"
       ],
       [
-        "What does Nagel mean by the distinction between the \"subjective point of view\" and the \"objective, third-person view\" of physical science?",
-        "Experience from a particular standpoint versus description independent of a standpoint"
+        "In Noam Chomsky's view, what do all human children possess innately?",
+        "A Language Acquisition Device (LAD) and a grasp of Universal Grammar (UG)",
+        "A complete vocabulary of predicative roots inherited from their parents",
+        "A blank slate that learns language solely through general imitation",
+        "A set of musical courtship songs inherited from early primates"
       ],
       [
-        "Why does Nagel argue that physicalist reductionism cannot currently explain the qualitative feel (\"qualia\") of conscious experience?",
-        "Physical accounts lack a bridge to the felt character of experience"
+        "What evolutionary explanation does Chomsky favor for the emergence of the human language faculty?",
+        "A recent \"Great Leap Forward\" (saltationism), perhaps a slight mutation rewiring the brain for Merge",
+        "Gradual accumulation of slight variations over 4 million years",
+        "A social \"cognitive arms race\" among early hominids",
+        "Purely cultural evolution driven by selfish memes"
       ],
       [
-        "How does Nagel's skepticism about Neo-Darwinian materialism extend to consciousness, cognition, and value in his later work (Mind and Cosmos)?",
-        "He also questions accounts of reason, cognition and objective value"
+        "Roughly how recently does Chomsky suggest the \"human capacity\" crystallized?",
+        "A little over 50,000 years ago",
+        "About 4 million years ago",
+        "About 2,000 years ago",
+        "Roughly 100 million years ago"
       ],
       [
-        "What does Nagel mean by arguing that a purely materialist evolutionary account fails to explain why conscious minds exist at all?",
-        "Selection for behavior alone leaves the existence of experience unexplained"
+        "In contrast to gradualist \"bricolage,\" what natural phenomena does Chomsky compare the sudden emergence of language to?",
+        "Snowflakes, phyllotaxis, or cell division into spheres",
+        "The gradual lengthening of a giraffe's neck",
+        "The slow erosion of a canyon by a river",
+        "The selective breeding of domestic dogs"
       ],
       [
-        "What is Daniel Dennett's \"Multiple Drafts\" model of consciousness, and what traditional picture of the mind (the \"Cartesian Theater\") does it reject?",
-        "Distributed parallel revisions replace a single Cartesian theater"
+        "What does Chomsky suggest was the earliest function of language?",
+        "An internal tool of thought",
+        "Social persuasion and political argument",
+        "Warning tribe members of approaching predators",
+        "Courtship and mate attraction"
       ],
       [
-        "How does Dennett's \"heterophenomenology\" propose to study consciousness scientifically from a third-person perspective?",
-        "Treat subjective reports as data without assuming infallible introspection"
+        "How does Steven Pinker's view of language evolution differ from Chomsky's?",
+        "Pinker argues the language instinct evolved gradually through Darwinian natural selection",
+        "Pinker argues language is a purely cultural invention with no biological basis",
+        "Pinker agrees with Max Müller that language is an uncrossable supernatural Rubicon",
+        "Pinker believes language emerged instantaneously 50,000 years ago"
       ],
       [
-        "Why does Dennett argue that \"qualia\"--understood as ineffable, intrinsic, private properties--are an illusion or a philosophical confusion?",
-        "He challenges whether supposedly private intrinsic properties can be coherently isolated"
+        "What evolutionary driver does Pinker highlight as potentially propelling a linguistic arms race?",
+        "A \"cognitive arms race\" among social competitors mediated by persuasion and argument",
+        "Mastering the physical environment, like rocks and berries",
+        "Random genetic mutations unrelated to social interaction",
+        "The need to imitate the sounds of surrounding wildlife"
       ],
       [
-        "Explain Dennett's metaphor of \"Darwin's dangerous idea\" as a \"universal acid\" and how he applies it to the human mind.",
-        "Selection transforms explanations of design across biology and culture"
-      ],
-      [
-        "What is the difference between \"skyhooks\" and \"cranes\" in Dennett's philosophy of evolution?",
-        "Unexplained top-down interventions versus mechanisms built from simpler natural processes"
-      ],
-      [
-        "Why would Dennett accuse thinkers like Wallace or Nagel of searching for \"skyhooks\" to explain consciousness?",
-        "He suspects appeals to special principles bypass constructive evolutionary steps"
-      ],
-      [
-        "How does Dennett use the concept of \"competence without comprehension\" to explain how mindless evolutionary processes produce mindful organisms?",
-        "Processes can perform useful tasks long before understanding their operation"
-      ],
-      [
-        "How does Dennett's evolutionary account of consciousness incorporate both biological natural selection and cultural/memetic evolution?",
-        "Evolved brains acquire culturally transmitted thinking tools through language"
-      ],
-      [
-        "In what way does Dennett's \"user-illusion\" metaphor explain how the brain simplifies its own complex operations for the conscious agent?",
-        "A simplified interface hides distributed underlying computation"
-      ],
-      [
-        "Why does Nagel contend that Dennett's approach \"explains consciousness away\" rather than genuinely explaining it?",
-        "Functional capacities may be explained while felt subjectivity is omitted"
-      ],
-      [
-        "How does Nagel's critique of Neo-Darwinian explanations of consciousness compare to Alfred Russel Wallace's nineteenth-century critique?",
-        "Both question selection’s sufficiency, but Nagel seeks natural alternatives to supernatural guidance"
-      ],
-      [
-        "What alternative naturalistic possibilities (such as panpsychism or natural teleology) does Nagel consider when rejecting materialist reductionism?",
-        "Fundamental mental aspects or natural tendencies toward mind without a designer"
-      ],
-      [
-        "Compare how Dennett and Nagel each view the Principle of Continuity (Natura non facit saltum) in relation to the emergence of subjectivity.",
-        "Dennett builds gradual functional transitions, Nagel questions the adequacy of the material starting point"
-      ],
-      [
-        "Assess the broader stakes of the Dennett-Nagel debate: does consciousness require a radical revision of our current scientific worldview, or can it be fully accommodated within Darwinian naturalism?",
-        "Whether to extend evolutionary functionalism or revise the basic conception of nature"
+        "Why did biologist John Maynard Smith find Chomsky's views on evolution \"completely baffling\"?",
+        "Because if the ability to learn language is innate and genetically programmed, it must have evolved, yet Chomsky resisted thinking about how selection produced it",
+        "Because Chomsky denied that language is innate",
+        "Because Chomsky claimed that wings evolved only once, while language evolved four times",
+        "Because Chomsky insisted that apes possess Universal Grammar"
       ]
     ]
   }

@@ -1,1156 +1,1016 @@
 [
   {
-    "title": "Psychology & Cognitive Science",
+    "title": "THE NATURE OF PSYCHOLOGY & RESEARCH METHODS (QALMRI)",
     "items": [
       [
-        "How is psychology formally defined as a scientific discipline, and what distinguishes it from everyday folk psychology?",
-        "Systematic empirical study of behavior and mental processes"
+        "Which historical figure established the first psychology laboratory in Leipzig in 1879?",
+        "Wilhelm Wundt",
+        "William James",
+        "Sigmund Freud",
+        "John B. Watson"
       ],
       [
-        "Define cognitive psychology and explain what is meant by \"internal mental processes.\"",
-        "How information is perceived, stored and used internally"
+        "The contemporary cognitive perspective differs from nineteenth-century mentalism primarily because it:",
+        "Studies observable behaviors objectively and infers underlying mental processes.",
+        "Relies exclusively on trained introspection to map conscious experience.",
+        "Rejects the computer analogy in favor of purely biological reductionism.",
+        "Focuses only on unconscious conflicts and early childhood dreams."
       ],
       [
-        "What is the primary focus of developmental psychology, and how does it intersect with cognitive psychology?",
-        "Lifespan change, including the emergence of reasoning"
+        "Which contemporary perspective explains behavior by linking it to neural activity, genetics, and brain structures?",
+        "Biological perspective",
+        "Behavioral perspective",
+        "Subjectivist perspective",
+        "Psychoanalytic perspective"
       ],
       [
-        "Distinguish between social psychology and personality psychology in terms of their core research questions.",
-        "Situational influence versus enduring individual differences"
+        "What is reductionism in psychology?",
+        "Explaining complex psychological phenomena in terms of simpler, lower-level biological or physical processes.",
+        "Simplifying a research hypothesis so it can be tested with a single variable.",
+        "Reducing the number of participants in an experiment to control for confounding variables.",
+        "Grouping different mental disorders into a single diagnostic category."
       ],
       [
-        "Define structuralism and identify the primary method it used to study conscious experience.",
-        "Breaking consciousness into elements through trained introspection"
+        "A psychologist argues that a child cannot remember early infancy because they lacked the language skills to organize those memories. This illustrates the:",
+        "Cognitive perspective",
+        "Psychoanalytic perspective",
+        "Behavioral perspective",
+        "Structuralist perspective"
       ],
       [
-        "Define functionalism and explain how it differed from structuralism in its view of the mind.",
-        "How mental activities support adaptation"
+        "Which school of psychology emphasized that \"the whole is different from the sum of its parts\"?",
+        "Gestalt psychology",
+        "Structuralism",
+        "Functionalism",
+        "Behaviorism"
       ],
       [
-        "What is behaviorism, and why did early behaviorists reject the study of internal mental states?",
-        "Observable behavior, since private states resisted public measurement"
+        "What does the \"A\" stand for in the QALMRI method for reading scientific papers?",
+        "Alternatives",
+        "Analysis",
+        "Assumptions",
+        "Applications"
       ],
       [
-        "Define Gestalt psychology and explain the meaning of its core maxim regarding the whole and its parts.",
-        "Organized wholes have properties beyond isolated elements"
+        "In the QALMRI framework, the \"L\" (Logic) section asks the reader to identify:",
+        "The logical link between the hypothesis and the predicted experimental outcome.",
+        "The statistical formulas used to calculate the p-value.",
+        "The chronological order in which the authors conducted the literature review.",
+        "Whether the study was funded by an independent institution."
       ],
       [
-        "What is the psychodynamic perspective, and what role does the unconscious play in it?",
-        "Unconscious motives and conflicts shape behavior"
+        "Roger Sperry won a Nobel Prize in 1981 for research demonstrating:",
+        "The links between specific brain regions and particular thought and behavioral processes.",
+        "That unconscious dreams reflect repressed wishes.",
+        "That classical conditioning applies to human emotional responses.",
+        "The exact capacity limits of human short-term memory."
       ],
       [
-        "Define reductionism in psychology and give an example of explaining a psychological phenomenon at a biological level.",
-        "Explaining a higher level through components, such as fear through neural circuits"
+        "Which research method allows a psychologist to establish a cause-and-effect relationship?",
+        "Experiment",
+        "Naturalistic observation",
+        "Case study",
+        "Correlational study"
       ],
       [
-        "Explain how the cognitive revolution challenged the dominance of strict behaviorism in the mid-20th century.",
-        "Information processing models made hidden mechanisms testable"
+        "The behavioral perspective views maladaptive behaviors primarily as:",
+        "The result of learned associations and reinforcement histories.",
+        "Symptoms of unresolved unconscious conflicts.",
+        "Direct consequences of neurotransmitter imbalances alone.",
+        "Distorted interpretations of ambiguous social situations."
       ],
       [
-        "Describe the five major contemporary perspectives in psychology: biological, behavioral, cognitive, psychoanalytic, and subjectivist.",
-        "Brain, learning, information processing, unconscious conflict and subjective experience"
+        "Which perspective emphasizes that human behavior is driven by how people personally construct and interpret their own reality?",
+        "Subjectivist perspective",
+        "Behavioral perspective",
+        "Biological perspective",
+        "Functionalist perspective"
       ],
       [
-        "How does the subjectivist perspective explain why two people can react differently to the exact same objective situation?",
-        "Personal interpretations shape responses to shared events"
+        "In an experiment, the variable that the researcher actively manipulates is the:",
+        "Independent variable",
+        "Dependent variable",
+        "Confounding variable",
+        "Control variable"
       ],
       [
-        "Explain the relationship between psychological explanations and biological explanations: are they mutually exclusive or complementary?",
-        "Different levels can explain the same event together"
+        "The psychoanalytic perspective, as illustrated by dream analysis, emphasizes:",
+        "Unconscious desires and conflicts.",
+        "Observable stimulus-response pairings.",
+        "Information-processing models modeled after computers.",
+        "Evolutionary adaptations of sensory organs."
       ],
       [
-        "What is cognitive science, and which academic disciplines contribute to it alongside psychology?",
-        "Interdisciplinary study of mind spanning AI, linguistics, philosophy, neuroscience and anthropology"
+        "In the QALMRI method, what is evaluated under \"Inferences\"?",
+        "What the results tell us about the original question and broader theory.",
+        "The specific equipment and sample size used in the lab.",
+        "The exact wording of the survey questions given to participants.",
+        "The list of references cited in the introduction."
       ],
       [
-        "Explain the concept of a scientific theory in psychology. How are theories born, tested, and revised?",
-        "An explanatory framework revised through prediction and evidence"
+        "A strong positive correlation between two variables (e.g., ice cream sales and drowning) proves that:",
+        "The two variables tend to increase together, but causality cannot be assumed.",
+        "Variable A causes Variable B.",
+        "Variable B causes Variable A.",
+        "There is no third variable influencing the relationship."
       ],
       [
-        "Distinguish between a hypothesis and a theory, providing an example of each.",
-        "A specific prediction, such as rehearsal improving recall, versus a broader memory model"
+        "Which early school of psychology focused on analyzing the basic elements of consciousness through introspection?",
+        "Structuralism",
+        "Behaviorism",
+        "Psychoanalysis",
+        "Cognitive neuroscience"
       ],
       [
-        "What is falsifiability, and why is it considered a foundational criterion for scientific theories in psychology?",
-        "Some possible observation must count against the claim"
+        "Functionalism, associated with William James, was primarily concerned with:",
+        "Understanding the purpose and adaptive value of mental processes and behavior.",
+        "Mapping the exact anatomical regions of the visual cortex.",
+        "Eliminating all references to the mind from scientific psychology.",
+        "Measuring reaction times to basic sensory stimuli in a dark room."
       ],
       [
-        "Explain the QALMRI method for reading and analyzing empirical research articles. What does each letter stand for?",
-        "Question, alternatives, logic, method, results, inferences"
+        "In the Kramer et al. (2014) Facebook study discussed in the QALMRI seminar, researchers investigated:",
+        "Emotional contagion through the manipulation of news feed content.",
+        "Whether social media use reduces working memory span.",
+        "How online anonymity increases confirmation bias in political debates.",
+        "The effect of screen brightness on circadian rhythms."
       ],
       [
-        "Why is operationalization necessary when studying abstract cognitive constructs such as memory or attention?",
-        "Concrete measures make abstract constructs testable and reproducible"
-      ],
-      [
-        "Illustrate how a single behavior (e.g., exam anxiety) could be explained differently from the biological, behavioral, and cognitive perspectives.",
-        "Arousal, learned fear and catastrophic thoughts about failure"
-      ],
-      [
-        "Provide a practical example of how an independent variable and a dependent variable are defined in a cognitive experiment.",
-        "Manipulate study time and measure words recalled"
-      ],
-      [
-        "Why do psychologists use random assignment in experiments, and what problem does it solve?",
-        "Balance potential confounds across groups in expectation"
-      ],
-      [
-        "Give an example of a confounding variable in a study measuring the effect of sleep deprivation on reaction time.",
-        "Different caffeine consumption across sleep groups"
-      ],
-      [
-        "Explain the difference between a correlational study and an experimental study using a concrete psychological example.",
-        "Observe sleep and grades versus assign sleep schedules and test performance"
-      ],
-      [
-        "Why does correlation not imply causation? Illustrate with the third-variable problem and the directionality problem.",
-        "A third factor may cause both, or either variable may influence the other"
-      ],
-      [
-        "Provide an example of a naturalistic observation study and discuss one strength and one limitation of this method.",
-        "Observe playground interactions in context with limited causal control"
-      ],
-      [
-        "How do case studies contribute to cognitive psychology, particularly in neuropsychology?",
-        "Rare lesions reveal dissociations between cognitive functions"
-      ],
-      [
-        "Illustrate how introspection fails as a reliable scientific method for studying rapid cognitive processes.",
-        "Word recognition unfolds too quickly to report each step"
-      ],
-      [
-        "Give an example of how cognitive psychology findings are applied to real-world domains such as education or human-computer interaction.",
-        "Use spaced retrieval in classroom revision"
-      ],
-      [
-        "Critically evaluate the claim that all psychological phenomena will eventually be fully replaced by neurobiological explanations.",
-        "Neural accounts can leave goals and social context unexplained"
-      ],
-      [
-        "What are the main limitations of relying exclusively on self-report measures in cognitive research?",
-        "Limited awareness, recall errors and social desirability"
-      ],
-      [
-        "Critically assess the computer metaphor of the mind: in what ways is it useful, and where does it break down?",
-        "Processing stages help model cognition but can neglect emotion and embodiment"
-      ],
-      [
-        "Why is replication essential in psychological science, and what does a failed replication tell us about an original study?",
-        "Repeating tests assesses robustness, with failures prompting scrutiny of methods and context"
-      ],
-      [
-        "Evaluate the trade-off between internal validity (laboratory control) and external/ecological validity (real-world generalizability).",
-        "Tighter causal control can reduce real-world generalization"
-      ],
-      [
-        "How can experimenter expectancy effects and demand characteristics distort the results of a psychological study?",
-        "Researcher cues and participants guessing the aim can alter behavior"
-      ],
-      [
-        "Why must researchers consider alternative explanations (the \"A\" in QALMRI) before accepting a study's primary conclusion?",
-        "Rival accounts may predict identical observations"
-      ],
-      [
-        "Critically compare cross-sectional and longitudinal designs in studying cognitive abilities across the lifespan.",
-        "Age groups risk cohort effects, repeated tracking risks attrition and practice"
-      ],
-      [
-        "What ethical principles must be upheld when conducting cognitive experiments with human participants?",
-        "Informed consent, withdrawal, privacy, harm minimization and debriefing"
-      ],
-      [
-        "Explain how interdisciplinary approaches (e.g., cognitive neuroscience, evolutionary psychology) have reshaped modern psychological theory.",
-        "Brain mechanisms and adaptive functions constrain models of cognition"
+        "Cognitive psychology relies heavily on an analogy between the human mind and a:",
+        "Computer",
+        "Steam engine",
+        "Telephone switchboard",
+        "Blank slate"
       ]
     ]
   },
   {
-    "title": "Sensing & Psychophysics",
+    "title": "SENSORY PROCESSES & PSYCHOPHYSICS",
     "items": [
       [
-        "Distinguish between sensation and perception at both the psychological and biological levels.",
-        "Receptor detection versus neural organization and interpretation"
+        "What is the primary difference between sensation and perception?",
+        "Sensation is the registration of raw physical energy, while perception is its interpretation.",
+        "Sensation occurs only in the visual cortex, while perception occurs in the sense organs.",
+        "Sensation requires conscious attention, whereas perception is always automatic.",
+        "There is no functional difference; the terms are interchangeable in psychophysics."
       ],
       [
-        "List the major human sensory modalities, including the skin senses and body senses.",
-        "Sight, hearing, taste, smell, touch, temperature, pain, body position, balance and internal sensations"
+        "The process by which physical energy from the environment is converted into neural impulses is called:",
+        "Transduction",
+        "Adaptation",
+        "Accommodation",
+        "Assimilation"
       ],
       [
-        "Define psychophysics and explain its central goal.",
-        "Quantify relations between physical stimulation and experience"
+        "What is the correct order of the five-stage sensory transduction sequence?",
+        "Signal -> Collection -> Transduction -> Processing -> Action",
+        "Signal -> Transduction -> Collection -> Processing -> Action",
+        "Collection -> Signal -> Processing -> Transduction -> Action",
+        "Signal -> Collection -> Processing -> Action -> Transduction"
       ],
       [
-        "Define the absolute threshold and explain how it is operationally measured (the 50% detection rule).",
-        "Intensity detected on half the trials under specified conditions"
+        "The minimum amount of physical energy needed to detect a stimulus 50% of the time is the:",
+        "Absolute threshold",
+        "Difference threshold",
+        "Sensory adaptation point",
+        "Signal-to-noise ratio"
       ],
       [
-        "Define the difference threshold, also known as the just noticeable difference (JND).",
-        "Smallest reliably discriminable stimulus change"
+        "What is a \"just noticeable difference\" (JND)?",
+        "The smallest detectable difference between two stimuli.",
+        "The weakest stimulus a person can detect in complete darkness.",
+        "The time it takes for a neuron to fire after a stimulus appears.",
+        "The point at which a stimulus becomes painful."
       ],
       [
-        "What is meant by \"suprathreshold\" stimuli in psychophysics?",
-        "Intensities above detection threshold"
+        "According to Weber's Law, the size of the difference threshold is:",
+        "Proportional to the intensity of the original stimulus.",
+        "A fixed, constant amount regardless of the original stimulus intensity.",
+        "Inversely related to the participant's level of motivation.",
+        "Determined entirely by the wavelength of the light source."
       ],
       [
-        "Define sensory transduction and explain where it occurs in a sensory system.",
-        "Receptors convert physical energy into electrical activity"
+        "In Signal Detection Theory, saying a signal is present when no signal was actually presented is a:",
+        "False alarm",
+        "Hit",
+        "Miss",
+        "Correct rejection"
       ],
       [
-        "In Signal Detection Theory (SDT), what is the scientific meaning of \"signal\" and \"noise\"?",
-        "Target information against variable background activity"
+        "In Signal Detection Theory, failing to detect a signal that was actually present is called a:",
+        "Miss",
+        "False alarm",
+        "Response bias",
+        "Negative hit"
       ],
       [
-        "Define the four possible outcomes in a Signal Detection Theory matrix: hit, miss, false alarm, and correct rejection.",
-        "Signal present with yes or no, then signal absent with yes or no"
+        "Signal Detection Theory separates an observer's performance into which two independent components?",
+        "Sensitivity and response bias",
+        "Acuity and constancy",
+        "Threshold and adaptation",
+        "Encoding and retrieval"
       ],
       [
-        "Define sensory adaptation and explain its functional benefit for an organism.",
-        "Reduced response to constant input emphasizes change"
+        "A radiologist who is extremely cautious and flags almost every faint shadow on an X-ray as a tumor has a:",
+        "Liberal response criterion (bias toward saying \"yes\")",
+        "Conservative response criterion (bias toward saying \"no\")",
+        "Higher absolute threshold",
+        "Complete lack of sensory sensitivity"
       ],
       [
-        "State the Weber-Fechner law and explain the relationship between stimulus intensity and the size of the JND.",
-        "JND scales with baseline intensity, implying logarithmic sensation under Fechner’s assumptions"
+        "Which cells in the retina are responsible for converting light into electrical signals?",
+        "Photoreceptors (rods and cones)",
+        "Ganglion cells",
+        "Bipolar cells",
+        "Mirror neurons"
       ],
       [
-        "What is the Weber fraction (k), and what does a smaller Weber fraction indicate about a sensory modality?",
-        "JND divided by baseline, smaller means finer relative discrimination"
+        "Which photoreceptors are most sensitive to dim light and do not mediate color vision?",
+        "Rods",
+        "Cones",
+        "Foveal cells",
+        "Feature detectors"
       ],
       [
-        "Explain Stevens' power law and how it describes the relationship between physical intensity and perceived magnitude.",
-        "Perceived magnitude equals a constant times intensity raised to a modality-specific power"
+        "Sensory adaptation refers to:",
+        "The gradual decrease in sensory sensitivity to a constant, unchanging stimulus.",
+        "The eye's ability to adjust its lens to focus on nearby objects.",
+        "The brain's tendency to fill in missing visual information.",
+        "An increase in perceptual accuracy after repeated training."
       ],
       [
-        "In Stevens' power law, what does an exponent less than 1.0 (concave down) indicate? Give a sensory example.",
-        "Compressive growth, as with brightness"
+        "Which branch of psychology specifically studies the relationship between physical stimulus properties and psychological experience?",
+        "Psychophysics",
+        "Psycholinguistics",
+        "Neuropsychology",
+        "Behavioral genetics"
       ],
       [
-        "In Stevens' power law, what does an exponent greater than 1.0 (concave up) indicate? Why is this adaptive for pain?",
-        "Accelerating growth highlights increasingly damaging stimulation"
+        "In Signal Detection Theory, correctly reporting that no signal is present on a noise-only trial is a:",
+        "Correct rejection",
+        "Hit",
+        "Miss",
+        "False alarm"
       ],
       [
-        "Explain how Signal Detection Theory decomposes stimulus detection into two independent parameters: sensitivity (d) and response bias (criterion).",
-        "Evidence distribution separation versus the cutoff for saying yes"
+        "Increasing the intensity of background noise in a detection task primarily reduces:",
+        "The signal-to-noise ratio",
+        "The observer's response bias",
+        "The absolute threshold of the ear",
+        "The speed of neural conduction"
       ],
       [
-        "How does the difference between the hit rate and the false alarm rate reflect an observer's sensitivity?",
-        "More hits at a fixed false alarm rate imply better discrimination"
+        "Cones in the human retina are concentrated primarily in the:",
+        "Fovea",
+        "Blind spot",
+        "Optic nerve",
+        "Peripheral retina"
       ],
       [
-        "Explain how receptors and neural pathways code the intensity of a stimulus.",
-        "Firing frequency and number of recruited neurons"
+        "Which of the following best illustrates a difference threshold?",
+        "Noticing that a friend turned up the music volume slightly.",
+        "Hearing a wristwatch tick from 20 feet away in a quiet room.",
+        "Failing to notice a gorilla walking through a basketball game.",
+        "Recognizing a familiar face in a crowded airport."
       ],
       [
-        "Explain how sensory systems code the qualitative characteristics of a stimulus (e.g., color, pitch, or taste quality).",
-        "Which pathways fire and their spatial or temporal patterns"
+        "Why can two people with identical sensory sensitivity perform differently on a Signal Detection task?",
+        "They have different response biases or expectations about the costs of errors.",
+        "One person has more rods than cones in their fovea.",
+        "Weber's Law only applies to auditory stimuli.",
+        "Sensory transduction occurs at different speeds in different people."
       ],
       [
-        "Describe the basic pathway of visual information from light collection in the eye to neural processing in the cortex.",
-        "Retina through optic nerve and thalamic LGN to primary visual cortex"
-      ],
-      [
-        "Use a practical example involving weights or lighting to illustrate Weber's law in everyday life.",
-        "Doubling the load roughly doubles the noticeable weight increment"
-      ],
-      [
-        "Apply Signal Detection Theory to a radiologist examining noisy X-ray scans for a malignant tumor. What constitutes a hit, miss, false alarm, and correct rejection?",
-        "Detect tumor, overlook tumor, flag healthy scan, clear healthy scan"
-      ],
-      [
-        "In the radiologist example, how would a shift toward a more liberal response bias affect the rates of hits and false alarms?",
-        "Both hits and false alarms increase"
-      ],
-      [
-        "Provide an example of a situation where a conservative response bias is preferable to a liberal response bias.",
-        "When a false accusation carries an especially high cost"
-      ],
-      [
-        "Illustrate the concept of \"noise\" in a non-auditory modality, such as vision or touch.",
-        "Random speckles masking a faint visual target"
-      ],
-      [
-        "Give an everyday example of sensory adaptation in olfaction or temperature perception.",
-        "A room’s odor fades from awareness after entry"
-      ],
-      [
-        "How do expectations and payoffs (rewards for hits, penalties for false alarms) shift an observer's decision criterion in SDT?",
-        "Likely targets and rewarded hits lower the cutoff, costly false alarms raise it"
-      ],
-      [
-        "Explain why a faint star is easier to see in dark-adapted peripheral vision than in central foveal vision.",
-        "Rod-rich peripheral retina is more sensitive in dim light"
-      ],
-      [
-        "Illustrate how identical physical energy can fail to produce a sensation if it falls below the absolute threshold or outside a receptor's sensitivity range.",
-        "Infrared radiation falls outside normal visual receptor sensitivity"
-      ],
-      [
-        "Provide a practical example of how psychophysical functions are used in designing warning signals or audio equipment.",
-        "Map volume control steps to similar perceived loudness changes"
-      ],
-      [
-        "Why did Signal Detection Theory replace classical threshold theory as a more accurate model of human detection?",
-        "Variable evidence and decision bias explain inconsistent detection"
-      ],
-      [
-        "Critically compare Fechner's logarithmic law and Stevens' power law: why is Stevens' law considered more general?",
-        "Variable powers accommodate accelerating as well as compressive growth"
-      ],
-      [
-        "Under what extreme conditions (very low or very high stimulus intensities) does Weber's law tend to break down?",
-        "Near detection limits or receptor saturation"
-      ],
-      [
-        "Explain why \"percentage correct\" alone is an inadequate measure of sensory sensitivity when an observer has a strong response bias.",
-        "Base rates and response preference can inflate raw accuracy"
-      ],
-      [
-        "How can an experimenter empirically separate a change in an observer's actual sensory sensitivity from a change in their motivation or caution?",
-        "Compare hit and false alarm rates to estimate d-prime and criterion separately"
-      ],
-      [
-        "Critically evaluate the claim that human senses act as passive, objective cameras recording physical reality.",
-        "Selective filtering and context shape sensory representations"
-      ],
-      [
-        "Why is transduction considered the critical bridge between the physical world and the psychological world?",
-        "Physical inputs must become signals usable by neurons"
-      ],
-      [
-        "How does the concept of \"internal noise\" in the nervous system explain why an observer sometimes reports a false alarm even in a quiet environment?",
-        "Spontaneous fluctuations can cross the decision boundary"
-      ],
-      [
-        "Compare the evolutionary advantages of having a compressive psychophysical function (exponent < 1) for brightness versus an expansive function (exponent > 1) for electric shock or pain.",
-        "Compressing light spans a broad range while expanding pain emphasizes danger"
-      ],
-      [
-        "Evaluate how psychophysical methods (e.g., method of limits, method of constant stimuli) balance measurement precision against participant fatigue.",
-        "Random fixed levels need many trials, ordered limits are faster but invite anticipation"
+        "Fechner's Law suggests that as physical stimulus intensity increases geometrically, perceived sensation increases:",
+        "Logarithmically (in smaller, equal steps)",
+        "Exponentially",
+        "At a 1-to-1 linear ratio",
+        "Randomly depending on attention"
       ]
     ]
   },
   {
-    "title": "Perception",
+    "title": "PERCEPTION",
     "items": [
       [
-        "What are the two overarching goals of the perceptual system in processing raw sensory information?",
-        "Identify objects and locate them for action"
+        "Which cortical visual pathway is known as the \"where\" stream and mediates object localization?",
+        "Dorsal stream",
+        "Ventral stream",
+        "Anterior stream",
+        "Subcortical stream"
       ],
       [
-        "List and briefly define the five major functions of perception: attention, localization, recognition, abstraction, and constancy.",
-        "Select, locate, recognize, abstract and maintain stable percepts"
+        "The ventral visual pathway is primarily responsible for:",
+        "Object recognition (\"what\" an object is)",
+        "Guiding hand movements in space",
+        "Detecting rapid motion in the peripheral visual field",
+        "Regulating pupil dilation"
       ],
       [
-        "Define figure-ground organization and explain why it is considered the most elementary form of perceptual organization.",
-        "Separate a focal object from its background"
+        "Seeing either two faces or a white vase in Rubin's ambiguous image demonstrates:",
+        "Figure-ground organization",
+        "Size constancy",
+        "Binocular disparity",
+        "Illusory conjunction"
       ],
       [
-        "Define the Gestalt principles of grouping: proximity, similarity, good continuation, and closure.",
-        "Group by nearness, likeness, smooth paths and completion"
+        "According to Gestalt psychology, our tendency to perceive incomplete figures as complete, whole objects is called:",
+        "Closure",
+        "Proximity",
+        "Similarity",
+        "Good continuation"
       ],
       [
-        "What is the \"many-to-one problem\" in visual perception, particularly regarding depth?",
-        "Many 3D scenes yield the same retinal image"
+        "Which of the following is a binocular depth cue?",
+        "Binocular disparity",
+        "Linear perspective",
+        "Relative size",
+        "Interposition (occlusion)"
       ],
       [
-        "Distinguish between monocular depth cues and binocular depth cues.",
-        "One eye suffices versus comparing both views"
+        "Recognizing a loaf of bread in a kitchen more easily than in a street scene illustrates:",
+        "Global-to-local processing",
+        "Feature-integration failure",
+        "Stroboscopic motion",
+        "Bottom-up geon matching"
       ],
       [
-        "List six monocular depth cues (e.g., relative size, interposition, relative height, linear perspective, shading, motion parallax) and define each.",
-        "Size, overlap, height, perspective, texture gradient and motion parallax"
+        "Bottom-up perceptual processing is driven primarily by:",
+        "Raw sensory input from the environment",
+        "Prior knowledge and expectations",
+        "Emotional states and motivation",
+        "Cultural schemas stored in long-term memory"
       ],
       [
-        "Define binocular disparity and explain how the brain uses it to compute depth.",
-        "Differences between retinal views indicate relative depth"
+        "In Biederman's recognition-by-components theory, simple 3D geometric building blocks (like cylinders and wedges) are called:",
+        "Geons",
+        "Primitives",
+        "Phonemes",
+        "Schemas"
       ],
       [
-        "Distinguish between bottom-up (data-driven) and top-down (conceptually driven) perceptual processing.",
-        "Sensory evidence versus knowledge and expectations"
+        "The McGurk effect demonstrates that:",
+        "Visual lip movements can alter our auditory perception of spoken syllables.",
+        "Color constancy fails under dim lighting.",
+        "Face recognition uses the exact same mechanism as object recognition.",
+        "People cannot perceive motion when looking at still images."
       ],
       [
-        "Define perceptual constancy and name its four main forms: lightness, color, shape, and size constancy.",
-        "Stable lightness, color, shape and size despite changing input"
+        "What is perceptual constancy?",
+        "Keeping the perceived appearance of an object stable despite changes in retinal input.",
+        "Maintaining attention on a single task for an extended period.",
+        "The tendency to group nearby objects together.",
+        "The inability to see an object outside its usual context."
       ],
       [
-        "Explain how the visual cortex operates according to the principle of division of labor (Mishkin, Ungerleider, & Macko, 1983).",
-        "Specialized visual areas process features such as motion and color concurrently"
+        "According to the size-distance invariance principle, as an object moves farther away:",
+        "Its retinal image shrinks, but increased perceived distance compensates to maintain size constancy.",
+        "Both its retinal size and perceived distance decrease.",
+        "Its retinal image stays the same while perceived size shrinks.",
+        "Perceptual constancy breaks down completely beyond 10 meters."
       ],
       [
-        "Contrast the dorsal (\"where\" / localization) pathway and the ventral (\"what\" / recognition) pathway in the visual cortex.",
-        "Parietal guidance of action versus temporal object identification"
+        "The Müller-Lyer illusion is often explained by:",
+        "Misapplied size constancy and depth cues from inward/outward-pointing fins.",
+        "Damage to the ventral visual stream.",
+        "Failure of binocular disparity in the left eye.",
+        "Sensory adaptation in the fovea."
       ],
       [
-        "How does feature-based object recognition propose that complex natural objects are recognized using simple geometric forms (geons)?",
-        "Combine elementary features into structured object descriptions"
+        "Watching a rapid sequence of slightly different still images (like a movie) creates:",
+        "Stroboscopic motion",
+        "Induced motion",
+        "Real motion",
+        "Motion parallax"
       ],
       [
-        "Explain how face recognition differs from general object recognition in terms of featural versus configural processing.",
-        "Faces rely heavily on holistic spatial configurations"
+        "When the moon appears to race behind moving clouds, you are experiencing:",
+        "Induced motion",
+        "Stroboscopic motion",
+        "Size-distance invariance",
+        "Color constancy"
       ],
       [
-        "Describe the size-distance invariance principle and explain how it accounts for size constancy.",
-        "Apparent size scales with retinal angle and inferred distance"
+        "How does face recognition appear to differ from general object recognition?",
+        "Face recognition relies more heavily on overall configuration than isolated features.",
+        "Face recognition is purely a bottom-up process.",
+        "Face recognition occurs exclusively in the dorsal stream.",
+        "Face recognition does not develop until adolescence."
       ],
       [
-        "How do lightness constancy and color constancy depend on the relationship between an object and its background?",
-        "Surrounding surfaces help estimate and discount illumination"
+        "In a connectionist network model of letter recognition, an inhibitory connection between a feature and a letter means:",
+        "The feature is not part of that letter.",
+        "The feature is a required part of that letter.",
+        "The letter cannot be recognized in a word context.",
+        "The network has failed to bind color and shape."
       ],
       [
-        "Explain how top-down context effects reduce the amount of sensory input needed to recognize a letter or word.",
-        "Predictions narrow plausible identities under degraded input"
+        "Why does the moon look larger near the horizon than high in the sky?",
+        "Terrain depth cues make the horizon moon seem farther away, triggering size-distance scaling.",
+        "Its retinal image is physically larger at the horizon.",
+        "Atmospheric moisture magnifies the light rays.",
+        "Top-down expectations suppress cone activity near the horizon."
       ],
       [
-        "What is perceptual abstraction, and why is it more efficient than storing exact pixel-by-pixel copies of objects?",
-        "Keep diagnostic properties across views instead of exact images"
+        "Which Gestalt principle explains why we group objects that look alike together?",
+        "Similarity",
+        "Proximity",
+        "Closure",
+        "Continuity"
       ],
       [
-        "Describe the methods of preferential looking and habituation used to study perceptual capacities in infants.",
-        "Compare gaze preferences or renewed looking after familiarization"
+        "Top-down processing is most likely to dominate perception when:",
+        "The sensory input is sparse, degraded, or ambiguous.",
+        "The sensory input is clear, bright, and unambiguous.",
+        "An object is viewed through a microscope.",
+        "The observer has no prior experience with the scene."
       ],
       [
-        "Summarize the developmental timeline of visual acuity, depth perception, and perceptual constancies during the first year of life.",
-        "Early limited acuity improves, stereopsis emerges over months and some constancies appear early"
-      ],
-      [
-        "Use Rubin's vase/faces or the young/old woman ambiguous figure to demonstrate that figure-ground organization occurs in the mind, not in the stimulus.",
-        "Alternating interpretations arise from unchanged contours"
-      ],
-      [
-        "Provide an example of how Gestalt grouping principles (such as proximity and similarity) operate in audition, such as when listening to music.",
-        "Nearby menu items with similar styling appear related"
-      ],
-      [
-        "Explain Scott Murray's hallway spheres illusion: why does the sphere at the back of the hallway appear larger than the identical sphere at the front?",
-        "Perspective implies a farther sphere, so equal retinal size suggests greater physical size"
-      ],
-      [
-        "Illustrate how the size-distance invariance principle explains classic geometric illusions such as the Ponzo illusion or the Müller-Lyer illusion.",
-        "Converging rails make the farther-looking equal line seem longer"
-      ],
-      [
-        "Give a practical example of motion parallax experienced while riding in a train or car.",
-        "Nearby poles sweep by faster than distant hills"
-      ],
-      [
-        "Provide a real-world example of a top-down context effect in reading messy handwriting or hearing speech in a noisy room.",
-        "Sentence meaning resolves ambiguous handwritten letters"
-      ],
-      [
-        "Illustrate why turning a photograph of a face upside down (the face inversion effect) disrupts recognition more than inverting a photograph of a house.",
-        "Inversion disrupts familiar relations among facial features"
-      ],
-      [
-        "Give an example of shape constancy when observing a door opening and closing.",
-        "The door stays rectangular despite a changing projection"
-      ],
-      [
-        "How do artists use monocular depth cues on a flat 2-D canvas to create a compelling illusion of 3-D space?",
-        "Overlap, diminishing textures and converging lines imply distance"
-      ],
-      [
-        "Illustrate how perceptual abstraction allows a person to recognize a caricatured drawing of a celebrity faster than a neutral photograph.",
-        "Exaggerated diagnostic features preserve identity"
-      ],
-      [
-        "Describe the experimental design, procedure, and main findings of Gibson and Walk's (1960) \"Visual Cliff\" study.",
-        "Crawling infants generally avoided an apparent drop beneath glass"
-      ],
-      [
-        "What did Gibson and Walk (1960) conclude about the nature versus nurture debate in depth perception?",
-        "Early depth sensitivity across species suggests biological preparedness"
-      ],
-      [
-        "Critically evaluate Gibson and Walk (1960): why could they only test human infants who were already crawling, and what limitation does this create for claims of innateness?",
-        "Crossing requires locomotion, so prior experience cannot be excluded"
-      ],
-      [
-        "Explain the contribution of Gibson and Walk (1960) to subsequent developmental research on perceptual and emotional development.",
-        "Later work separated depth sensitivity from learned avoidance"
-      ],
-      [
-        "Critically assess purely bottom-up models of object recognition: what empirical phenomena (e.g., word superiority effect, ambiguous figures) do they fail to explain?",
-        "Ambiguous figures and context-dependent recognition require prior knowledge"
-      ],
-      [
-        "Critically assess purely top-down models of perception: why can we still perceive completely novel objects or visual illusions even when we consciously know they are illusions?",
-        "Unexpected unfamiliar features still constrain perception"
-      ],
-      [
-        "What neuropsychological evidence (e.g., prosopagnosia vs. object agnosia) supports the claim that face recognition and object recognition rely on partially separate mechanisms?",
-        "Selective face versus object deficits suggest partially distinct systems"
-      ],
-      [
-        "Evaluate the empirical evidence from brain-damaged patients supporting the separation of the dorsal and ventral visual streams.",
-        "Some patients can grasp accurately despite impaired shape judgments and others show the reverse"
-      ],
-      [
-        "Why do visual illusions provide valuable evidence about the normal, adaptive functioning of the visual system rather than mere \"glitches\"?",
-        "Ordinarily useful assumptions mislead under unusual stimulus conditions"
-      ],
-      [
-        "Critically discuss the extent to which perceptual capacities are inborn versus learned through early visual experience.",
-        "Early sensitivities are refined through visual and motor experience"
+        "Lightness constancy refers to the fact that an object appears equally light:",
+        "Regardless of how much light it actually reflects into the eye.",
+        "Only when viewed under natural sunlight.",
+        "Only when its shape remains unchanged.",
+        "Regardless of its distance from the observer."
       ]
     ]
   },
   {
-    "title": "Attention",
+    "title": "ATTENTION",
     "items": [
       [
-        "Define selective attention and explain its primary functional purpose for the human brain.",
-        "Prioritize relevant inputs under limited processing capacity"
+        "What is the \"binding problem\" in attention and perception?",
+        "How activity in different brain regions (e.g., color and shape) is combined into a coherent object.",
+        "How the visual system maintains a stable perception despite changes in lighting.",
+        "How the brain filters out irrelevant auditory input in a noisy room.",
+        "How memories are transferred from short-term to long-term storage."
       ],
       [
-        "Distinguish between overt attention and covert attention in terms of eye movements, control, and effort.",
-        "Moving the eyes versus shifting focus without moving them"
+        "Briefly viewing a red circle and a blue square and mistakenly reporting a \"blue circle\" is an example of:",
+        "Illusory conjunction",
+        "Change blindness",
+        "Inattentional blindness",
+        "Weapon focus"
       ],
       [
-        "Define the orienting reflex (Pavlov's \"what-is-it?\" response) and explain its connection to bottom-up attention.",
-        "Novel stimulation automatically redirects attention"
+        "According to Treisman's Feature-Integration Theory, primitive features like color and orientation are initially registered:",
+        "Pre-attentively and in parallel",
+        "Only after conscious focal attention is applied",
+        "Through serial, one-by-one scanning",
+        "Exclusively by the anterior attention system"
       ],
       [
-        "Define saccades and fixations, including their typical durations during reading or scene viewing.",
-        "Rapid jumps around 20–40 ms separated by pauses around 200–300 ms"
+        "In a visual search task, searching for a target defined by a single unique feature (e.g., a red X among blue Xs) is typically:",
+        "Fast and relatively independent of the number of distractors (\"pop-out\").",
+        "Slow and heavily dependent on the number of distractors.",
+        "Impossible without eye movements.",
+        "Slower than searching for a conjunction of two features."
       ],
       [
-        "What is the cocktail party effect, and what does it reveal about auditory selective attention?",
-        "Follow one speaker in noise while salient unattended cues can break through"
+        "Searching for a red X among red Os and blue Xs is an example of:",
+        "Conjunction search",
+        "Feature search",
+        "Shadowing",
+        "Global processing"
       ],
       [
-        "Define shadowing and dichotic listening as experimental paradigms in auditory attention research.",
-        "Repeat one stream aloud while different streams enter each ear"
+        "The \"cocktail party effect\" illustrates:",
+        "Selective auditory attention, where we tune into one voice while still noticing personally relevant cues like our own name.",
+        "Our inability to process any auditory information in a noisy room.",
+        "That visual attention is always stronger than auditory attention.",
+        "The complete decay of sensory memory within 50 milliseconds."
       ],
       [
-        "Define visual saliency and explain what stimulus properties make an object salient.",
-        "Local contrast in color, intensity or motion attracts attention"
+        "In a dichotic listening \"shadowing\" task, participants are asked to:",
+        "Repeat aloud the message presented to one ear while ignoring the other ear.",
+        "Listen to both ears equally and write down every word.",
+        "Identify the exact pitch of background noise.",
+        "Watch a speaker's lips while listening to a mismatched audio track."
       ],
       [
-        "Define visual crowding and explain how it limits object recognition in peripheral vision.",
-        "Nearby flankers impair peripheral identification"
+        "Early-selection theories of attention propose that unattended information is filtered out:",
+        "At a perceptual stage, before its meaning is fully processed.",
+        "After full semantic meaning has been analyzed.",
+        "Only after it reaches long-term memory.",
+        "During the motor response stage."
       ],
       [
-        "Define inattentional blindness and explain why it occurs.",
-        "Focused engagement prevents noticing an unexpected visible event"
+        "Failing to notice a large, unexpected object (like a person in a gorilla suit) right in front of you while focused on a task is:",
+        "Inattentional blindness",
+        "Change blindness",
+        "Visual agnosia",
+        "Selective adaptation"
       ],
       [
-        "Define change blindness and explain how it differs from, yet relates to, inattentional blindness.",
-        "Missing a difference across views requires failure to compare them"
+        "Failing to notice that a person you are talking to has been swapped with someone else after a brief visual interruption is:",
+        "Change blindness",
+        "Illusory conjunction",
+        "Priming",
+        "Cocktail party effect"
       ],
       [
-        "Explain Kahneman's capacity model of attention, including the roles of arousal, available capacity, and allocation policy.",
-        "Arousal affects available effort distributed across competing demands"
+        "What are saccades?",
+        "Rapid, jerky eye movements from one fixation point to another.",
+        "Brief pauses where the eye remains still to take in visual detail.",
+        "Involuntary pupil dilations in response to bright light.",
+        "Neurons in the visual cortex that detect line orientation."
       ],
       [
-        "In Kahneman's capacity model, how do enduring dispositions and momentary intentions influence the allocation of attention?",
-        "Automatic priorities and current goals guide resource allocation"
+        "During visual exploration of a scene, our eyes tend to fixate most frequently on:",
+        "The most informative and unusual regions of the scene.",
+        "Blank, uniform areas of the background.",
+        "The exact geometric center of the image.",
+        "Randomly selected points with equal probability."
       ],
       [
-        "Explain the dual-task method and how it is used to measure attentional capacity and interference.",
-        "Compare simultaneous performance against separate baselines"
+        "What is the \"weapon focus\" effect?",
+        "Attention narrows onto a weapon during a crime, reducing memory for other details like the perpetrator's face.",
+        "Eyewitnesses remember a perpetrator's face more clearly when a weapon is present.",
+        "People detect weapons faster than neutral objects in a feature search.",
+        "A form of top-down processing that turns neutral objects into weapons."
       ],
       [
-        "Distinguish between interference in sensors/effectors (structural interference) and interference in central processing capacity.",
-        "Shared input or output channels versus competing mental resources"
+        "Which brain attention system selects objects based on location, shape, or color?",
+        "Posterior attention system",
+        "Anterior attention system",
+        "Hippocampal system",
+        "Limbic system"
       ],
       [
-        "Compare early-selection and late-selection theories of selective attention. Where does the \"filter\" operate in each?",
-        "Physical filtering before meaning versus selection after semantic analysis"
+        "The anterior attention system is primarily responsible for:",
+        "Guiding attention based on the viewer's goals and intentions.",
+        "Detecting basic color contrasts in the retina.",
+        "Storing auditory echoes for two seconds.",
+        "Reflexive blinking when an object approaches the eye."
       ],
       [
-        "Explain how our ability to selectively attend is mediated by both early physical cues (direction, voice pitch) and late semantic processing.",
-        "Location and pitch guide selection while meaningful words can capture it"
+        "Late-selection theories of attention argue that:",
+        "Both attended and unattended inputs are processed for meaning before selection occurs.",
+        "Unattended messages are blocked at the ear before reaching the brain.",
+        "Attention is only needed for visual, not auditory, stimuli.",
+        "Selection happens before feature detection."
       ],
       [
-        "Outline Treisman's Feature Integration Theory (FIT): distinguish between the preattentive stage and the focused-attention stage.",
-        "Parallel feature registration followed by focused integration"
+        "Why do illusory conjunctions occur when stimuli are flashed very briefly?",
+        "There is not enough time for focal attention to bind the separate features together.",
+        "The eye cannot detect color in under 100 milliseconds.",
+        "The dorsal stream overrides the ventral stream.",
+        "Working memory is completely empty."
       ],
       [
-        "In Feature Integration Theory, what is the \"binding problem,\" and what happens when attention is overloaded (illusory conjunctions)?",
-        "Unattended features may combine into illusory conjunctions"
+        "In visual search experiments, as the number of distractors increases, reaction time in a conjunction search:",
+        "Increases linearly.",
+        "Stays completely flat.",
+        "Decreases steadily.",
+        "Drops to zero."
       ],
       [
-        "Describe the two brain systems mediating visual attention: the posterior system and the anterior system.",
-        "Posterior orienting and anterior executive control"
+        "Why is attentional \"screening\" necessary for everyday tasks?",
+        "Without it, irrelevant sensory information would overwhelm the brain.",
+        "Our retinas can only process one object at a time.",
+        "Long-term memory has a strict limit of 7 items.",
+        "Sensation cannot occur without conscious awareness."
       ],
       [
-        "What do PET and neuroimaging studies show happens to neural activity in posterior visual regions when an observer attends to a specific attribute (e.g., color or location)?",
-        "Attending enhances activity in relevant visual areas"
-      ],
-      [
-        "Provide a practical example illustrating the difference between covert bottom-up attention and overt top-down attention while studying in a library.",
-        "A flash draws peripheral focus versus intentionally monitoring a doorway without looking"
-      ],
-      [
-        "Explain how eye-tracking studies show that eye fixations cluster on the most informative or unusual parts of a scene.",
-        "Gaze samples task-relevant regions such as a speaker’s eyes"
-      ],
-      [
-        "Describe how the dual-task interference principle explains the dangers of using a mobile phone while driving a car.",
-        "Conversation competes with hazard processing even hands-free"
-      ],
-      [
-        "What would be the practical consequences of driving in a city if humans completely lacked the ability to attend selectively?",
-        "Irrelevant signs and movement would overwhelm hazard prioritization"
-      ],
-      [
-        "Design a simple experiment to test the hypothesis that selective visual attention can shift from one location to another while the eyes remain completely still.",
-        "Maintain fixation and compare target response times after valid versus invalid peripheral cues"
-      ],
-      [
-        "Give a real-world example of the cocktail party effect and explain what happens to information from the unattended conversation.",
-        "Follow a friend in a crowd yet notice your name elsewhere"
-      ],
-      [
-        "Illustrate how cataracts and artificial rigid lenses demonstrate the brain's ability to switch attention between different sets of visual input.",
-        "Attention can prioritize near or distant detail even with fixed optical focus"
-      ],
-      [
-        "Provide an everyday example of inattentional blindness (e.g., missing an unexpected object while focused on a demanding task).",
-        "Counting passes leads observers to miss a costumed gorilla"
-      ],
-      [
-        "Explain why a person might fail to notice a major change in a movie scene across a camera cut (change blindness).",
-        "A cut masks transients and details may never have been stored"
-      ],
-      [
-        "Illustrate the difference between a fast \"pop-out\" visual search (single feature) and a slow serial search (conjunction of features) when looking for a friend in a crowd.",
-        "A unique color stands out while a color-shape combination often requires more inspection"
-      ],
-      [
-        "Describe the procedure and findings of Simons and Levin's (1998) \"door study\" on change blindness at Cornell University.",
-        "A door concealed a speaker swap that many pedestrians missed"
-      ],
-      [
-        "In Simons and Levin (1998), what manipulation substantially reduced the change-blindness effect, and what does this imply about memory for unattended details?",
-        "Students noticed peer swaps more than worker swaps, consistent with deeper in-group encoding"
-      ],
-      [
-        "Critically evaluate strict early-selection models of attention in light of the cocktail party effect (hearing one's own name in an unattended ear).",
-        "Personally meaningful unattended words challenge an absolute physical filter"
-      ],
-      [
-        "Critically evaluate strict late-selection models of attention: if all unattended messages are fully analyzed for meaning, why do we remember almost nothing from them?",
-        "Load-dependent distractor processing argues against universal full semantic analysis"
-      ],
-      [
-        "Assess Kahneman's single-capacity model: can it explain why two tasks using different modalities (e.g., listening to music while driving) interfere less than two tasks in the same modality?",
-        "Less interference across modalities suggests partially separate resources"
-      ],
-      [
-        "Evaluate the empirical evidence from dichotic listening studies regarding hemispheric specialization for speech (e.g., right-ear advantage and Wernicke's area).",
-        "Verbal stimuli often show a right-ear advantage modulated by attention"
-      ],
-      [
-        "Why does change blindness challenge the intuitive belief that we maintain a rich, complete, detailed internal picture of our visual environment?",
-        "Scene gist can persist without a detailed comparable record"
-      ],
-      [
-        "Critically discuss the relationship between attention and memory: is it true that we can only remember what we attend to?",
-        "Selection supports encoding but some unattended information leaves implicit traces"
-      ],
-      [
-        "Evaluate how Feature Integration Theory accounts for visual search asymmetries and reaction-time slopes as set size increases.",
-        "Feature presence can stand out more than absence, and search efficiency varies continuously"
-      ],
-      [
-        "Compare bottom-up saliency models and top-down goal-directed models in predicting where a person will fixate their eyes in a complex real-world scene.",
-        "Contrast predicts some fixations while current tasks redirect gaze"
+        "PET studies of visual attention show that once an object is selected, brain activity is:",
+        "Amplified in posterior regions relevant to the attended attribute.",
+        "Suppressed across the entire cortex.",
+        "Shifted entirely to the cerebellum.",
+        "Identical to when the object is ignored."
       ]
     ]
   },
   {
-    "title": "Memory",
+    "title": "MEMORY",
     "items": [
       [
-        "Define the three fundamental stages of memory: encoding, storage, and retrieval.",
-        "Transform input, maintain it and access it later"
+        "What are the three fundamental stages of memory?",
+        "Encoding, storage, and retrieval",
+        "Sensation, perception, and action",
+        "Rehearsal, chunking, and recall",
+        "Acquisition, extinction, and recovery"
       ],
       [
-        "Distinguish between sensory memory, short-term (working) memory, and long-term memory in terms of capacity and duration.",
-        "Brief modality traces, limited active workspace and durable knowledge"
+        "According to the Atkinson-Shiffrin model, information enters short-term memory from sensory store via:",
+        "Attention",
+        "Elaboration",
+        "Retrieval",
+        "Consolidation"
       ],
       [
-        "Define rehearsal and elaboration, and explain how they differ in transferring information to long- term memory.",
-        "Repetition maintains activation while elaboration builds meaningful links"
+        "George Sperling's (1960) partial-report experiment demonstrated that visual sensory memory has:",
+        "Large capacity but very brief duration.",
+        "Small capacity and long duration.",
+        "Unlimited capacity and permanent duration.",
+        "A capacity of exactly 7 plus or minus 2 items."
       ],
       [
-        "Distinguish between explicit (declarative) memory and implicit (non-declarative) memory, giving an example of each.",
-        "Conscious recollection versus performance effects without awareness"
+        "In Di Lollo's temporal-integration task, increasing the interval between two dot-matrix frames causes performance to decline because of:",
+        "The rapid decay of visible persistence.",
+        "Interference from long-term memory.",
+        "Failure of the phonological loop.",
+        "Displacement in the episodic buffer."
       ],
       [
-        "Define chunking and explain how it expands the effective capacity of working memory beyond 7 ± 2 individual items.",
-        "Recode many units into fewer familiar groups"
+        "According to George Miller (1956), the typical capacity of working memory (phonological loop) is:",
+        "7 ± 2 items",
+        "3 ± 1 items",
+        "12 ± 2 items",
+        "Unlimited"
       ],
       [
-        "Define the span of apprehension and the partial-report procedure.",
-        "Immediate report capacity and cueing a subset after display offset"
+        "How can we increase the total amount of information held in working memory?",
+        "By using chunking to group items into larger meaningful units.",
+        "By avoiding all forms of rehearsal.",
+        "By relying exclusively on sensory memory.",
+        "By suppressing activity in the prefrontal cortex."
       ],
       [
-        "Define constructive and reconstructive memory processes.",
-        "Interpret during encoding and rebuild during recall"
+        "In Baddeley and Hitch's working memory model, which component holds and manipulates visual and spatial information (e.g., mental rotation)?",
+        "Visuospatial sketchpad",
+        "Phonological loop",
+        "Central executive",
+        "Acoustic store"
       ],
       [
-        "Define a schema and explain how schemas influence both encoding and retrieval.",
-        "Organized prior knowledge directs attention and fills gaps"
+        "Which component of Baddeley's model directs attention and coordinates the \"slave systems\"?",
+        "Central executive",
+        "Episodic buffer",
+        "Articulatory loop",
+        "Hippocampus"
       ],
       [
-        "Define source monitoring and flashbulb memory.",
-        "Judging information origins and vivid memories of learning surprising news"
+        "What is the main function of the episodic buffer in Baddeley's updated working memory model?",
+        "Binding together different aspects of a memory (e.g., name and face) and linking them to long-term memory.",
+        "Repeating speech sounds silently to prevent decay.",
+        "Storing motor skills like riding a bicycle.",
+        "Filtering out irrelevant sensory noise before encoding."
       ],
       [
-        "Define amnesia (anterograde vs. retrograde) and explain what a mnemonic system is.",
-        "Impaired new learning versus lost past memories, with mnemonics as organized retrieval aids"
+        "In Saul Sternberg's (1966) high-speed memory scanning experiment, decision time increased linearly with set size for both \"yes\" and \"no\" responses. This suggests:",
+        "A serial, exhaustive search of working memory.",
+        "A parallel search of all items at once.",
+        "A serial search that stops immediately upon finding the target.",
+        "That working memory retrieval is instantaneous."
       ],
       [
-        "Outline the Atkinson-Shiffrin (1968) multi-store model of memory, including its three stores and control processes.",
-        "Sensory registers feed a short-term store linked to long-term storage"
+        "Which brain structure is critical for consolidating new explicit long-term memories, while leaving working memory intact when damaged?",
+        "Hippocampus",
+        "Cerebellum",
+        "Visual cortex",
+        "Brainstem"
       ],
       [
-        "Explain Sperling's (1960) partial-report experiment and what it proved about the capacity and decay rate of iconic (visual sensory) memory.",
-        "Post-display tone cues revealed a rich rapidly fading visual trace"
+        "Brain-scanning studies of long-term memory indicate that encoding primarily activates regions in the ______, whereas retrieval activates regions in the ______.",
+        "Left hemisphere; right hemisphere",
+        "Right hemisphere; left hemisphere",
+        "Cerebellum; prefrontal cortex",
+        "Occipital lobe; parietal lobe"
       ],
       [
-        "Explain Di Lollo's (1980, 2001) temporal-integration task (overlapping dot frames) and how it measures visible persistence.",
-        "Two dot frames form a single pattern only within a brief integration window"
+        "Remembering how to ride a bike or tie your shoes is an example of:",
+        "Implicit (non-declarative) memory",
+        "Explicit (declarative) memory",
+        "Episodic memory",
+        "Semantic memory"
       ],
       [
-        "Describe the sensory response magnitude function (Busey & Loftus, 1994): what do the area under the curve and the height of the curve represent?",
-        "Integrated sensory activity over time versus instantaneous response strength"
+        "According to Tulving, general world knowledge (e.g., knowing that Paris is the capital of France) is stored in:",
+        "Semantic memory",
+        "Episodic memory",
+        "Procedural memory",
+        "Sensory store"
       ],
       [
-        "Outline Baddeley and Hitch's (1974) working memory model, detailing the central executive, phonological loop (articulatory loop + acoustic store), and visuospatial sketchpad.",
-        "Executive coordination of verbal rehearsal and visuospatial storage"
+        "Repeating a phone number over and over just to keep it active until you dial it is:",
+        "Maintenance rehearsal",
+        "Elaborative rehearsal",
+        "Semantic encoding",
+        "Source monitoring"
       ],
       [
-        "Explain why Baddeley (2000) added the episodic buffer to the working memory model and describe its two main functions.",
-        "A limited multimodal workspace binds features with long-term knowledge"
+        "In free-recall experiments, better recall for the first few words on a list (primacy effect) occurs because those words:",
+        "Received more rehearsal and were transferred to long-term memory.",
+        "Are still sitting in sensory memory.",
+        "Were encoded visually rather than acoustically.",
+        "Are immune to retrieval interference."
       ],
       [
-        "Contrast the three possible search mechanisms in short-term memory retrieval: parallel search, serial self-terminating search, and serial exhaustive search.",
-        "Simultaneous comparison, sequential stopping at a match or scanning every item"
+        "Frederic Bartlett's (1932) \"War of the Ghosts\" study demonstrated that memory is:",
+        "Constructive and shaped by cultural schemas.",
+        "A literal, video-like recording of past events.",
+        "Permanently stored in the phonological loop.",
+        "Unaffected by repeated retelling."
       ],
       [
-        "Summarize the biological evidence for the distinction between working memory and long-term memory, focusing on the hippocampus.",
-        "Preserved immediate span despite impaired durable learning after medial temporal damage"
+        "Why does forgetting in long-term memory frequently occur?",
+        "Retrieval failures caused by interference from items sharing the same cue.",
+        "Long-term memory runs out of storage space.",
+        "Information decays completely after 20 seconds.",
+        "The articulatory loop stops rehearsing."
       ],
       [
-        "What do neuroimaging studies reveal about hemispheric asymmetry during long-term memory encoding (left hemisphere) versus retrieval (right hemisphere)?",
-        "Classic HERA findings emphasize left frontal encoding and right frontal episodic retrieval"
+        "Neurons in which brain area act like a computer's RAM to hold information temporarily for current use?",
+        "Prefrontal lobes",
+        "Medulla",
+        "Primary auditory cortex",
+        "Amygdala"
       ],
       [
-        "Explain how post-event information, inferences, and social stereotypes can produce memory illusions.",
-        "Later suggestions and stereotyped expectations become incorporated into recollection"
-      ],
-      [
-        "Illustrate how chunking helps a student remember a long string of letters or a 10-digit phone number.",
-        "Group phone digits into familiar blocks"
-      ],
-      [
-        "Give a practical example of how the phonological loop and the visuospatial sketchpad operate independently when performing two concurrent tasks.",
-        "Repeat directions verbally while picturing a route"
-      ],
-      [
-        "Provide a real-world example of how elaborative rehearsal leads to better exam performance than rote maintenance rehearsal.",
-        "Relating a concept to personal experience adds retrieval cues"
-      ],
-      [
-        "Illustrate how a schema for \"visiting a restaurant\" can lead a person to falsely remember an event that did not actually occur.",
-        "Recall ordering from a menu even when none was provided"
-      ],
-      [
-        "Give an example of a source-monitoring error in everyday life or eyewitness testimony.",
-        "Mistake a friend’s story for personal experience"
-      ],
-      [
-        "Explain how post-event memory reconstruction can distort an eyewitness's memory of a car accident when leading questions are asked.",
-        "Leading wording about a crash changes remembered details"
-      ],
-      [
-        "Provide an example of implicit memory operating normally in a patient with severe amnesia who cannot form new explicit memories.",
-        "Mirror tracing improves without recollection of practice"
-      ],
-      [
-        "Illustrate a mnemonic system (e.g., method of loci or peg-word method) and explain why it improves retrieval.",
-        "Place vivid images at familiar locations and mentally retrace the route"
-      ],
-      [
-        "Give a practical example of how working memory is used during mental arithmetic or reading comprehension.",
-        "Retain intermediate sums while computing the next step"
-      ],
-      [
-        "Illustrate how different memory stages (encoding, storage, retrieval) produce different types of everyday forgetting errors.",
-        "Inattention prevents registration, traces weaken, or a cue fails to access them"
-      ],
-      [
-        "Describe the experimental paradigm and main findings of Sternberg's (1966) \"High-Speed Scanning in Human Memory\" study.",
-        "Probe decisions slowed roughly linearly with memorized set size"
-      ],
-      [
-        "In Sternberg (1966), why did the parallel slopes for \"yes\" and \"no\" responses lead him to conclude that STM search is serial and exhaustive?",
-        "Equal slopes suggest checking the entire set even when a match exists"
-      ],
-      [
-        "Critically evaluate Sternberg's (1966) conclusion: what alternative models (such as limited-capacity parallel search) can also produce linear reaction-time functions?",
-        "Capacity-limited parallel comparisons can mimic linear response times"
-      ],
-      [
-        "Describe the method and findings of Bartlett's (1932) \"War of the Ghosts\" study on repeated reproduction.",
-        "Repeated retellings shortened and culturally normalized an unfamiliar story"
-      ],
-      [
-        "How did Bartlett's (1932) findings challenge the view of memory as a literal, passive recording device, and what was his contribution to schema theory?",
-        "Systematic schema-driven changes contradict literal playback"
-      ],
-      [
-        "Critically evaluate Baddeley's (2000) episodic buffer: what empirical anomalies in the original 1974 model (e.g., prose recall exceeding phonological span, binding multimodal features) did it resolve?",
-        "Integrated prose recall exceeds what separate verbal and spatial stores predict"
-      ],
-      [
-        "Critically compare the Atkinson-Shiffrin multi-store model with Baddeley's working memory model: why did working memory largely replace the unitary STM store?",
-        "A unitary short-term stage versus multiple interacting active components"
-      ],
-      [
-        "Assess the empirical evidence on flashbulb memories: are they actually more accurate over time than ordinary memories, or merely held with higher confidence?",
-        "Confidence and vividness persist even as consistency declines"
-      ],
-      [
-        "Critically evaluate the Atkinson-Shiffrin claim that simple maintenance rehearsal automatically transfers information into long-term memory.",
-        "Time spent repeating alone need not create durable semantic encoding"
-      ],
-      [
-        "Explain how studies of amnesic patients (e.g., hippocampal damage) provide a double dissociation supporting multiple memory systems.",
-        "Impaired new episodic learning with intact span contrasts with selective short-term deficits"
+        "Vivid, emotionally charged memories of dramatic public events (which people feel highly confident about, even if inaccurate) are called:",
+        "Flashbulb memories",
+        "Implicit memories",
+        "Iconic memories",
+        "Echoic memories"
       ]
     ]
   },
   {
-    "title": "Learning & Conditioning",
+    "title": "LEARNING & CONDITIONING",
     "items": [
       [
-        "Define learning in psychology and clearly state what behavioral changes are excluded (e.g., maturation, fatigue, illness, drug-induced states).",
-        "Lasting change through experience excluding maturation and temporary fatigue"
+        "A decrease in behavioral response to a repeated, harmless stimulus is called:",
+        "Habituation",
+        "Sensitization",
+        "Extinction",
+        "Generalization"
       ],
       [
-        "Distinguish between non-associative learning and associative learning.",
-        "Changed response to one stimulus versus learning relations between events"
+        "In Pavlov's classic experiment, the dog's salivation to the sound of the bell (after conditioning) is the:",
+        "Conditioned response (CR)",
+        "Unconditioned stimulus (UCS)",
+        "Unconditioned response (UCR)",
+        "Conditioned stimulus (CS)"
       ],
       [
-        "Define habituation and sensitization, and explain how they differ in terms of stimulus type and behavioral response.",
-        "Declining response to repetition versus heightened reactivity after stimulation"
+        "In classical conditioning, what happens during extinction?",
+        "The CS is repeatedly presented without the UCS, causing the CR to weaken.",
+        "The UCS is paired with a brand-new neutral stimulus.",
+        "The organism responds to stimuli similar to the CS.",
+        "The CR permanently disappears and can never return."
       ],
       [
-        "Distinguish between unconscious (implicit) learning and intentional (explicit) learning.",
-        "Incidental acquisition without awareness versus deliberate acquisition"
+        "The sudden reappearance of a previously extinguished conditioned response after a rest period is called:",
+        "Spontaneous recovery",
+        "Sensitization",
+        "Second-order conditioning",
+        "Shaping"
       ],
       [
-        "In classical conditioning, define the unconditioned stimulus (US), unconditioned response (UR), conditioned stimulus (CS), and conditioned response (CR).",
-        "Natural trigger and response, learned cue and elicited response"
+        "According to Thorndike's Law of Effect, behaviors followed by satisfying consequences:",
+        "Become more likely to occur in the future.",
+        "Become less likely to occur in the future.",
+        "Are only learned through classical conditioning.",
+        "Cannot be extinguished."
       ],
       [
-        "Define stimulus generalization and stimulus discrimination in conditioning.",
-        "Responding to similar cues versus distinguishing them"
+        "In operant conditioning, removing an unpleasant stimulus (like fastening a seatbelt to stop a loud beep) to increase a behavior is:",
+        "Negative reinforcement",
+        "Positive reinforcement",
+        "Positive punishment",
+        "Negative punishment"
       ],
       [
-        "Define extinction and spontaneous recovery in classical conditioning.",
-        "Cue alone weakens responding, which can return after rest"
+        "Giving a child a detention to decrease talking in class is an example of:",
+        "Positive punishment",
+        "Negative reinforcement",
+        "Extinction",
+        "Classical conditioning"
       ],
       [
-        "Define instrumental (operant) conditioning and explain how it differs fundamentally from classical conditioning.",
-        "Actions change through consequences rather than pairing two stimuli"
+        "Which reinforcement schedule produces a high, steady rate of responding and is most resistant to extinction (e.g., slot machines)?",
+        "Variable-ratio",
+        "Fixed-interval",
+        "Fixed-ratio",
+        "Continuous reinforcement"
       ],
       [
-        "Distinguish between positive reinforcement, negative reinforcement, positive punishment, and negative punishment.",
-        "Add or remove consequences to increase or decrease behavior respectively"
+        "Edward Tolman's experiments with rats in mazes demonstrated that animals can form:",
+        "Cognitive maps without immediate reinforcement.",
+        "Only rigid stimulus-response chains.",
+        "Conditioned taste aversions in a single trial.",
+        "Phonological loops for spatial navigation."
       ],
       [
-        "Define social (observational) learning and distinguish between non-imitative social learning and true imitation (Whiten & Ham, 1992).",
-        "Learning from others may direct attention or involve copying actions"
+        "Learning by watching and imitating the behavior of others is known as:",
+        "Observational learning",
+        "Latent learning",
+        "Habituation",
+        "Instrumental shaping"
       ],
       [
-        "Outline the core assumptions of the early behaviorist perspective on learning (external causes, simple associations, universal laws across species).",
-        "Observable environmental associations governed by general learning principles"
+        "What is long-term potentiation (LTP)?",
+        "A lasting increase in synaptic strength following high-frequency stimulation, thought to underlie learning.",
+        "The tendency for older memories to interfere with new learning.",
+        "A technique for increasing working memory span beyond 9 items.",
+        "The gradual weakening of a conditioned response over time."
       ],
       [
-        "Explain how Pavlov's experiments demonstrated the basic mechanism of classical conditioning.",
-        "After tone-food pairings the tone elicited salivation alone"
+        "The \"testing effect\" refers to the finding that:",
+        "Taking practice tests improves long-term retention more than simply restudying the material.",
+        "Frequent exams increase anxiety and impair memory consolidation.",
+        "Students remember more when tested in the same room where they studied.",
+        "Multiple-choice tests are easier than free-recall tests."
       ],
       [
-        "Explain the cognitive factor in classical conditioning: why is contingency (predictiveness of the CS for the US) more important than mere temporal contiguity?",
-        "A cue must provide information beyond background outcome probability"
+        "What is the overjustification effect?",
+        "Giving external rewards for an already enjoyable activity can reduce intrinsic motivation.",
+        "People justify their bad habits by ignoring base-rate statistics.",
+        "Over-rehearsing a list of words leads to false memories.",
+        "Punishing a behavior too harshly causes spontaneous recovery."
       ],
       [
-        "Explain how ethologists' concept of a genetically determined \"behavioral blueprint\" imposes biological constraints on learning.",
-        "Inherited species-specific tendencies constrain learnable associations"
+        "Rats easily learn to associate a sweet taste with nausea, but struggle to associate a flashing light with nausea. This illustrates:",
+        "Biological preparedness (ethological constraints on learning)",
+        "Stimulus generalization",
+        "The Law of Effect",
+        "Functional fixedness"
       ],
       [
-        "Contrast taste-aversion learning in rats (taste + sickness vs. light + sickness) with taste-aversion learning in birds (light + sickness vs. taste + sickness).",
-        "Rats link flavor to illness more readily than light, unlike some visually guided species"
+        "Top-down processing in human associative learning shows that learners:",
+        "Combine prior beliefs about a relationship with objective input to estimate its strength.",
+        "Ignore prior beliefs and rely only on raw statistical input.",
+        "Cannot learn new associations after childhood.",
+        "Learn only through trial-and-error reinforcement."
       ],
       [
-        "Explain how operant conditioning shapes behavior through consequences and schedules of reinforcement.",
-        "Reinforcement timing and frequency shape response patterns"
+        "Responding to a tone that is slightly different from the original conditioned tone is an example of:",
+        "Generalization",
+        "Discrimination",
+        "Extinction",
+        "Sensitization"
       ],
       [
-        "How does learning theory explain the two forms of social learning: non-imitative social learning via classical conditioning (Mineka & Cook, 1988) and true imitation via discriminated operant learning (Miller & Dollard, 1941)?",
-        "Others highlight opportunities or provide an action sequence to reproduce"
+        "Which of the following is an example of innate behavior rather than learning?",
+        "A bird weaving a species-typical nest without ever being taught.",
+        "A dog sitting on command for a treat.",
+        "A student using a mnemonic to study for an exam.",
+        "A London taxi driver navigating city streets."
       ],
       [
-        "What is complex learning, and how does it go beyond the simple formation of stimulus-response associations?",
-        "Internal representations support planning and flexible inference"
+        "Sensitization differs from habituation because sensitization involves:",
+        "An increased behavioral response following a strong or noxious stimulus.",
+        "A decreased response to a neutral, repeated stimulus.",
+        "Pairing two neutral stimuli together.",
+        "Conscious reflection on past mistakes."
       ],
       [
-        "Explain how maladaptive behavior patterns (such as phobias or compulsions) can be acquired through learning and corrected in therapy.",
-        "Fear can be conditioned and avoidance maintained by relief"
+        "In operant conditioning, \"shaping\" involves:",
+        "Reinforcing successive approximations toward a target behavior.",
+        "Punishing every incorrect response until the target behavior appears.",
+        "Allowing an animal to observe another animal perform the task.",
+        "Pairing a bell with food until salivation occurs."
       ],
       [
-        "Explain the behaviorist view of individual differences in personality and behavior.",
-        "Different reinforcement histories establish different habits"
-      ],
-      [
-        "Provide an everyday example of habituation and an everyday example of sensitization (e.g., reacting to a car horn in different contexts).",
-        "Tune out a clock but startle easily after a scare"
-      ],
-      [
-        "Illustrate classical conditioning in everyday human life, identifying the US, UR, CS, and CR (e.g., dental anxiety or advertising).",
-        "Dental pain causes fear and the paired drill sound later evokes fear"
-      ],
-      [
-        "Give a practical example of how stimulus generalization and discrimination training work in an animal or human setting.",
-        "A dog responds to similar whistles then learns only one earns food"
-      ],
-      [
-        "Provide a clear example of negative reinforcement and explain why students frequently confuse it with punishment.",
-        "Buckling up stops a buzzer and increases future buckling"
-      ],
-      [
-        "Illustrate how operant conditioning principles are applied in classroom management or workplace motivation.",
-        "Award tokens for completing tasks and exchange them for privileges"
-      ],
-      [
-        "Give an example of taste-aversion learning in humans (e.g., becoming nauseous after eating a specific food) and note how it differs from standard conditioning in terms of delay and number of trials.",
-        "Illness after a meal produces avoidance even after a long delay"
-      ],
-      [
-        "Provide a real-world example of observational learning leading to cultural transmission in humans or non-human animals.",
-        "Children acquire local tool techniques by watching elders"
-      ],
-      [
-        "Illustrate how systematic desensitization or exposure therapy uses extinction principles to treat a conditioned phobia.",
-        "Repeated safe encounters build expectations of safety"
-      ],
-      [
-        "Give an example of a behavioral change that looks like learning on the surface but is actually due to biological maturation.",
-        "Slower responding from temporary exhaustion"
-      ],
-      [
-        "Illustrate how partial (intermittent) reinforcement makes a behavior more resistant to extinction than continuous reinforcement.",
-        "Occasional slot payouts sustain play through long losing streaks"
-      ],
-      [
-        "Describe the procedure, stimuli, and results of Watson and Rayner's (1920) \"Little Albert\" study on conditioned emotional reactions.",
-        "A loud noise paired with a white rat was followed by fear of the rat"
-      ],
-      [
-        "In Watson and Rayner (1920), how did Little Albert demonstrate stimulus generalization, and what were the major methodological and ethical flaws of the study?",
-        "Fear reportedly extended to other furry objects"
-      ],
-      [
-        "Explain the historical contribution of Watson and Rayner (1920) to behaviorism and to clinical theories of phobia acquisition.",
-        "Suggested learned emotional responses despite weak controls and serious ethical issues"
-      ],
-      [
-        "Critically evaluate the early behaviorist assumption that the laws of learning are identical across all species and all stimulus combinations.",
-        "Species and ecological niches alter which cues are learned readily"
-      ],
-      [
-        "How do studies of biological preparedness and taste aversion force a revision of pure equipotentiality in classical conditioning?",
-        "Evolved predispositions favor some associations despite delays"
-      ],
-      [
-        "Critically assess whether classical conditioning can occur without cognitive awareness of the CS-US contingency.",
-        "Some conditioned responses emerge without reportable knowledge, though awareness measures matter"
-      ],
-      [
-        "Evaluate the argument (Whiten & Ham, 1992) that because classical and operant learning can explain social learning across species, there is little need to posit special \"social learning instincts\" in humans.",
-        "Widespread individual learning does not by itself establish widespread true imitation"
-      ],
-      [
-        "Critically compare classical conditioning and operant conditioning: can real-world complex behaviors usually be reduced to just one of them?",
-        "A learned alarm can evoke fear and reinforce escape simultaneously"
-      ],
-      [
-        "Assess the effectiveness and unintended side effects of punishment compared to positive reinforcement in modifying human behavior.",
-        "Suppression may produce avoidance while rewarding alternatives teaches replacements"
-      ],
-      [
-        "How has the contemporary analysis of learning integrated behaviorist principles with cognitive factors and biological constraints?",
-        "Modern accounts combine consequences with expectations, neural mechanisms and evolved constraints"
+        "London taxi drivers who memorize the city's complex street layout show enlarged volume in the:",
+        "Posterior hippocampus",
+        "Primary visual cortex",
+        "Broca's area",
+        "Medulla oblongata"
       ]
     ]
   },
   {
-    "title": "Thinking, Categorization, Decision-Making & Problem Solving",
+    "title": "THINKING — CONCEPTS, REASONING, DECISION-MAKING & PROBLEM SOLVING",
     "items": [
       [
-        "Define a concept and explain why categorization is essential for cognitive economy.",
-        "Group similar entities to reuse knowledge and reduce processing"
+        "According to Prototype Theory (Rosch & Mervis, 1975), category membership is determined by:",
+        "Similarity to a central prototype (family resemblance).",
+        "A strict checklist of necessary and sufficient defining features.",
+        "The exact alphabetical order of stored exemplars.",
+        "Deductive logical rules applied to sensory input."
       ],
       [
-        "Distinguish between the classical (defining-features) view of concepts and the prototype view of concepts.",
-        "Necessary and sufficient criteria versus resemblance to a typical member"
+        "Which of the following is a \"well-defined\" concept with a clear core definition?",
+        "Grandmother",
+        "Bird",
+        "Chair",
+        "Game"
       ],
       [
-        "Define a prototype and explain what is meant by \"graded membership\" or typicality effects in a category.",
-        "A central representation with varying degrees of resemblance"
+        "A concept like \"bird\" or \"fruit\" (where boundaries are unclear, e.g., tomato) is described as:",
+        "Fuzzy",
+        "Well-defined",
+        "Deductive",
+        "Algorithmic"
       ],
       [
-        "Define the three hierarchical levels of categorization in Rosch's (1978) framework: superordinate, basic, and subordinate.",
-        "Broad superordinate, everyday basic and specific subordinate categories"
+        "In categorization, what is the \"typicality gradient\"?",
+        "The ranking of category members from most typical (e.g., robin) to least typical (e.g., penguin).",
+        "The finding that all members of a category are recognized at the exact same speed.",
+        "The neural pathway connecting concepts to motor actions.",
+        "The rule that superordinate categories have more features than basic-level categories."
       ],
       [
-        "Distinguish between deductive reasoning and inductive reasoning.",
-        "Necessary conclusions from premises versus probable generalizations"
+        "Classifying a new dog by comparing it to specific dogs you have met and stored in long-term memory uses the:",
+        "Exemplar strategy",
+        "Rule-based strategy",
+        "Algorithm strategy",
+        "Deductive strategy"
       ],
       [
-        "Define a heuristic and contrast it with an algorithm in judgment and problem solving.",
-        "Efficient fallible shortcut versus guaranteed procedure for applicable problems"
+        "A major function of concepts is \"predictive power,\" which means they allow us to:",
+        "Infer unperceived properties of an object once we categorize it (e.g., an apple has seeds).",
+        "Predict the exact future behavior of other people.",
+        "Remember every single detail of a visual scene.",
+        "Solve deductive syllogisms without making errors."
       ],
       [
-        "Define the framing effect in decision-making.",
-        "Equivalent descriptions alter preferences"
+        "In deductive reasoning, an argument is valid if:",
+        "It is impossible for the conclusion to be false if the premises are true.",
+        "The conclusion is probable given the premises.",
+        "The premises are based on real-world observations.",
+        "A single counterexample supports the general rule."
       ],
       [
-        "Define metacognition and explain what the Dunning-Kruger effect refers to.",
-        "Monitoring cognition, with weaker performers sometimes overestimating relative ability"
+        "Inductive reasoning moves from:",
+        "Specific observations to general conclusions.",
+        "General rules to specific cases.",
+        "True premises to 100% certain conclusions.",
+        "Heuristics to guaranteed algorithms."
       ],
       [
-        "Define a well-defined problem versus an ill-defined problem.",
-        "Explicit goals and operations versus ambiguous constraints or success criteria"
+        "Why are inductive conclusions never 100% certain?",
+        "A single counterexample (like a black swan) can falsify the general conclusion.",
+        "They rely on deductive logic.",
+        "They are processed only in the right hemisphere.",
+        "They ignore all observable evidence."
       ],
       [
-        "Define functional fixedness and mental set (Einstellung) as obstacles to problem solving.",
-        "Usual object uses and habitual strategies block alternatives"
+        "Brain-imaging studies (e.g., Osherson et al., 1998) comparing deductive and inductive reasoning found that:",
+        "Different neural patterns are activated, supporting two distinct reasoning mechanisms.",
+        "Both tasks activate the exact same brain regions identically.",
+        "Inductive reasoning does not involve the frontal cortex.",
+        "Deductive reasoning occurs exclusively in the hippocampus."
       ],
       [
-        "Explain Rosch's (1978) two basic principles of categorization: cognitive economy and perceived world structure.",
-        "Maximize information with minimal effort by exploiting correlated real-world attributes"
+        "Judging the probability of an event based on how easily examples come to mind is the:",
+        "Availability heuristic",
+        "Representativeness heuristic",
+        "Framing effect",
+        "Conjunction fallacy"
       ],
       [
-        "Why is the basic level of categorization (e.g., \"chair\" or \"dog\") psychologically privileged over superordinate and subordinate levels?",
-        "Distinctive shared shapes and actions yield useful information at low cost"
+        "Believing that \"Linda is a bank teller and active in the feminist movement\" is more probable than \"Linda is a bank teller\" is the:",
+        "Conjunction fallacy",
+        "Base-rate fallacy",
+        "Gambler's fallacy",
+        "Overjustification effect"
       ],
       [
-        "Compare prototype theory and exemplar theory as models of how concepts are represented in memory.",
-        "An abstract average versus stored individual instances"
+        "Tversky and Kahneman's (1981) framing effect demonstrates that people's choices change depending on:",
+        "Whether the exact same outcomes are described as gains or losses.",
+        "How much time they have to think unconsciously.",
+        "Whether they use prototypes or exemplars.",
+        "The brightness of the room during decision-making."
       ],
       [
-        "Explain Prospect Theory's core concepts of reference dependence, loss aversion, and risk-seeking in the domain of losses versus risk-aversion in the domain of gains.",
-        "Gains and losses relative to a baseline, steeper losses and nonlinear probability weights"
+        "According to Dijksterhuis (2004), when making complex decisions (like choosing an apartment), participants who were distracted for a few minutes (\"unconscious thought\"):",
+        "Made better decisions and were more satisfied than those who deliberated consciously.",
+        "Made the worst decisions due to interference.",
+        "Performed identically to those who decided immediately.",
+        "Forgot all the attributes of the apartments."
       ],
       [
-        "Explain how the availability heuristic and the representativeness heuristic simplify judgment but can lead to systematic biases.",
-        "Ease of recall versus resemblance to a typical case"
+        "In problem solving, a step-by-step procedure that guarantees a correct solution if followed properly is an:",
+        "Algorithm",
+        "Heuristic",
+        "Mental set",
+        "Schema"
       ],
       [
-        "Explain the dual-deficit hypothesis proposed by Kruger and Dunning (1999) to account for inflated self-assessments among low performers.",
-        "Poor task skills may also impair recognition of errors"
+        "In Duncker's (1945) candle problem, most participants failed to use the tack box as a candle holder because of:",
+        "Functional fixedness",
+        "Availability bias",
+        "Retroactive interference",
+        "Base-rate neglect"
       ],
       [
-        "In Kruger and Dunning (1999), why do high performers sometimes slightly underestimate their relative standing (the false-consensus effect)?",
-        "Assuming others find the task similarly easy lowers estimated rank"
+        "Functional fixedness is a specific form of:",
+        "Mental set",
+        "Inductive reasoning",
+        "Subjective utility",
+        "Deductive validity"
       ],
       [
-        "Describe the problem-space theory of problem solving (initial state, goal state, operators, and problem constraints).",
-        "Search permissible transformations from starting conditions to a target"
+        "Why did more participants solve Duncker's candle problem when the tacks were placed next to the box rather than inside it?",
+        "The empty box was less strongly perceived only as a container.",
+        "They had more tacks available to use.",
+        "It reduced the load on their phonological loop.",
+        "It activated their dorsal visual stream."
       ],
       [
-        "Explain means-ends analysis as a general-purpose problem-solving heuristic.",
-        "Reduce the largest current discrepancy through subgoals"
+        "Brain research on conceptual representation suggests that artifacts (like tools) rely more on ______ regions, whereas animals rely more on ______ regions.",
+        "Functional/motor; perceptual",
+        "Perceptual; motor",
+        "Auditory; olfactory",
+        "Hippocampal; cerebellar"
       ],
       [
-        "Contrast analytical (step-by-step) problem solving with insight problem solving (restructuring).",
-        "Incremental operations versus sudden restructuring"
-      ],
-      [
-        "Provide an example of a natural category (e.g., \"bird\" or \"furniture\") and show why a robin is verified faster as a bird than a penguin.",
-        "Penguins are birds despite lacking typical flight"
-      ],
-      [
-        "Give a concrete example of a superordinate, basic, and subordinate taxonomy for an everyday object.",
-        "Vehicle, car, sedan"
-      ],
-      [
-        "Illustrate the framing effect in a medical or public-health context (e.g., describing a treatment in terms of survival rates vs. mortality rates).",
-        "Equivalent survival and mortality rates elicit different choices"
-      ],
-      [
-        "Provide a practical example of how the availability heuristic distorts people's perception of risk (e.g., fear of flying vs. driving).",
-        "Vivid crash coverage inflates perceived flight risk"
-      ],
-      [
-        "Give an everyday example of the Dunning-Kruger effect in an academic, workplace, or skill-based domain.",
-        "A novice misses errors and predicts a high class rank"
-      ],
-      [
-        "Illustrate how confirmation bias affects reasoning when evaluating political news or scientific claims.",
-        "Seek supportive reports and discount contradictory sources"
-      ],
-      [
-        "Provide an example of functional fixedness (such as Duncker's candle problem) and explain how overcoming it leads to a solution.",
-        "Reinterpret a tack box as a candle platform"
-      ],
-      [
-        "Give a practical example of using means-ends analysis to solve a multi-step everyday problem (e.g., planning a trip or writing a thesis).",
-        "Plan a trip by resolving transport, lodging and timing gaps"
-      ],
-      [
-        "Illustrate how analogical reasoning helps experts transfer a solution from a familiar source problem to a novel target problem.",
-        "Map water flow relationships onto electric circuits"
-      ],
-      [
-        "Provide an example of a deductive syllogism where belief bias leads people to accept an invalid conclusion because it sounds believable.",
-        "All dogs breathe and all mammals breathe, so all dogs are mammals is believable but invalid"
-      ],
-      [
-        "Describe the \"Asian Disease Problem\" from Tversky and Kahneman (1981) and explain how identical expected outcomes produced opposite choice preferences.",
-        "For 600 threatened lives, saving versus dying wording shifted preferences from certainty toward risk"
-      ],
-      [
-        "How did Tversky and Kahneman (1981) challenge the invariance axiom of rational choice theory (expected utility theory)?",
-        "Logically equivalent options produced preference reversals"
-      ],
-      [
-        "Explain the contribution of Tversky and Kahneman (1981) to behavioral economics, public policy, and subsequent decision-making research.",
-        "Showed that policy wording influences decisions beyond objective outcomes"
-      ],
-      [
-        "Describe the experimental domains, methods, and main findings of Kruger and Dunning's (1999) \"Unskilled and Unaware of It\" study.",
-        "Humor, logic and grammar tests revealed large overestimates among bottom scorers"
-      ],
-      [
-        "In Kruger and Dunning (1999), what happened when low-performing participants were given training to improve their logical reasoning skills?",
-        "Logic training improved recognition of previous errors"
-      ],
-      [
-        "Critically evaluate the Dunning-Kruger effect: what statistical artifacts (e.g., regression to the mean, better-than-average effect) have subsequent researchers proposed as partial explanations?",
-        "Regression to the mean and bounded scales can exaggerate apparent miscalibration"
-      ],
-      [
-        "Explain the contribution of Rosch (1978) to cognitive psychology: how did her work overturn the classical Aristotelian view of categories?",
-        "Typicality and privileged basic categories challenged rigid defining features"
-      ],
-      [
-        "Critically assess prototype theory: how well does it explain ad-hoc, goal-derived categories (e.g., \"things to take out of a burning house\")?",
-        "Goal-dependent membership can shift without a stable average"
-      ],
-      [
-        "Critically evaluate the debate between heuristics-and-biases researchers (emphasizing irrationality) and ecological rationality researchers (emphasizing adaptive fast-and-frugal heuristics).",
-        "Shortcuts create systematic errors in some tasks but exploit useful environmental structure in others"
-      ],
-      [
-        "Assess the role of expertise in problem solving: how do experts differ from novices in representing problems and using heuristics?",
-        "Experts organize by underlying principles and recognize useful solution patterns"
+        "Heuristics are best described as:",
+        "Mental shortcuts or rules of thumb that are fast but can lead to systematic errors.",
+        "Formal mathematical rules that guarantee optimal decisions.",
+        "Unconscious wishes that distort perception.",
+        "Step-by-step instructions stored in procedural memory."
       ]
     ]
   }

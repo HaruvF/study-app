@@ -1,1016 +1,771 @@
 [
   {
-    "title": "Foundations, Historiography, & Persistent Questions",
+    "title": "FOUNDATIONS, HISTORIOGRAPHY & PERSISTENT QUESTIONS",
     "items": [
       [
-        "Who famously stated in 1908 that \"Psychology has a long past, yet its real history is short\"?",
-        "Hermann Ebbinghaus",
-        "Wilhelm Wundt",
-        "William James",
-        "Edward Titchener"
+        "What did Hermann Ebbinghaus mean by saying psychology has a \"long past, yet its real history is short\"?",
+        "Philosophical questions about the mind are ancient, while scientific psychology is recent.",
+        "Early psychologists rarely recorded their laboratory experiments until the late 19th century.",
+        "Ancient Greek thinkers used experimental methods that were forgotten during the Middle Ages.",
+        "Psychology began as a medical specialty before separating from neurology in 1879."
       ],
       [
-        "Which event is conventionally regarded as the beginning of scientific psychology as a distinct academic discipline?",
-        "Wilhelm Wundt establishing the first experimental psychology laboratory in Leipzig in 1879",
+        "Evaluating historical psychological theories strictly by modern scientific standards is called:",
+        "Presentism",
+        "Historicism",
+        "Naturalistic history",
+        "Externalist historiography"
+      ],
+      [
+        "Which historiographical approach emphasizes the \"Zeitgeist,\" or spirit of the times, over heroic individuals?",
+        "Naturalistic history",
+        "Personalistic history",
+        "Internalist history",
+        "Presentist history"
+      ],
+      [
+        "An \"external history\" of psychology focuses primarily on:",
+        "Social, political, economic, and institutional contexts that shaped psychological ideas.",
+        "The evolution of laboratory equipment and statistical formulas inside university departments.",
+        "Biographical accounts of famous theorists and their personal rivalries.",
+        "The internal logical progression of a single school of thought over time."
+      ],
+      [
+        "How did Edwin Boring's 1929 history text contribute to an \"origin myth\" about Wilhelm Wundt?",
+        "He filtered Wundt's system through Edward Titchener's structuralism.",
+        "He credited Wundt with inventing psychoanalysis before Freud.",
+        "He claimed Wundt rejected all laboratory experimentation in favor of philosophy.",
+        "He argued that William James, rather than Wundt, founded the 1879 Leipzig lab."
+      ],
+      [
+        "According to Laurel Furumoto, \"new history\" of psychology tends to be:",
+        "Historicist, external, and naturalistic",
+        "Presentist, internal, and personalistic",
+        "Biographical, celebratory, and strictly chronological",
+        "Focused exclusively on laboratory breakthroughs in Western Europe"
+      ],
+      [
+        "Which event is conventionally cited as the formal birth of experimental psychology?",
+        "Wilhelm Wundt establishing his Leipzig laboratory in 1879",
         "William James publishing The Principles of Psychology in 1890",
-        "Hippocrates arguing that epilepsy had a natural cause around 400 BCE",
+        "Sigmund Freud publishing The Interpretation of Dreams in 1900",
         "John B. Watson publishing the Behaviorist Manifesto in 1913"
       ],
       [
-        "What did William James’s 1890 publication of The Principles of Psychology accomplish?",
-        "It consolidated psychology intellectually by linking philosophy, physiology, and the study of the mind.",
-        "It established the first clinical psychology clinic in the United States.",
-        "It introduced the method of systematic introspection to break consciousness into basic elements.",
-        "It formally separated psychology from biology."
-      ],
-      [
-        "According to historian Laurel Furumoto, \"old history\" of psychology tends to be:",
-        "Presentist, internal, and personalistic",
-        "Historicist, external, and naturalistic",
-        "Idiographic, qualitative, and holistic",
-        "External, contextual, and critical"
-      ],
-      [
-        "Evaluating past psychological theories strictly by modern scientific standards is known as:",
-        "Presentism",
-        "Historicism",
-        "Naturalism",
-        "Determinism"
-      ],
-      [
-        "A historian who examines how World War II, funding policies, and cultural shifts shaped the rise of clinical psychology is taking which approach?",
-        "Externalist",
-        "Internalist",
-        "Personalistic",
-        "Presentist"
-      ],
-      [
-        "The \"Great Person\" approach to history, which attributes major breakthroughs primarily to the unique genius of individuals, is called:",
-        "Personalistic history",
-        "Naturalistic history",
-        "Historicism",
-        "External history"
-      ],
-      [
-        "Emphasizing the Zeitgeist (\"spirit of the times\") to explain why similar discoveries often occur simultaneously is characteristic of:",
-        "Naturalistic history",
-        "Personalistic history",
-        "Presentism",
-        "Internalism"
-      ],
-      [
-        "Why is Norman Triplett’s 1898 cycling study often cited as an example of an \"origin myth\" in psychology?",
-        "It is retrospectively credited with launching experimental social psychology, even though Triplett was simply curious about bicycle racing.",
-        "The study was never actually published.",
-        "Triplett was actually a philosopher who opposed experimentation.",
-        "It was conducted in 1920, not 1898."
-      ],
-      [
-        "Which modern interdisciplinary field studies the psychological ideas and practices of ancient peoples (such as early interpretations of dreams and emotions)?",
-        "Cognitive archaeology",
-        "Psychophysics",
-        "Evolutionary psychiatry",
-        "Historiography"
-      ],
-      [
-        "René Descartes’s view that the mind and body are distinct essences that directly influence one another is known as:",
-        "Dualistic interactionism",
+        "Rene Descartes's solution to the mind-body problem is best described as:",
+        "Interactive dualism",
+        "Materialist monism",
         "Psychophysical parallelism",
-        "Subjective idealism",
-        "Materialist monism"
+        "Idealist monism"
       ],
       [
-        "According to the \"Cartesian dichotomy,\" how do humans differ from non-human animals?",
-        "Humans have a rational mind/soul in addition to a machinelike body, whereas animals are pure machines.",
-        "Animals possess innate ideas, whereas humans are born as blank slates.",
-        "Humans operate solely on reflex action, whereas animals use reason.",
-        "There is no fundamental difference between human and animal minds."
+        "Which philosophical tradition argues that knowledge comes primarily from sensory experience?",
+        "Empiricism",
+        "Rationalism",
+        "Nativism",
+        "Vitalism"
       ],
       [
-        "Who is considered the founder of British Empiricism and argued that the mind at birth is like a \"blank piece of paper\" written on by experience?",
-        "John Locke",
-        "René Descartes",
-        "George Berkeley",
-        "David Hume"
+        "John Locke's concept of the mind at birth as a \"tabula rasa\" aligns most closely with which side of a persistent debate?",
+        "Nurture / empiricism",
+        "Nature / nativism",
+        "Hard determinism",
+        "Radical rationalism"
       ],
       [
-        "John Locke distinguished between primary qualities (such as extension) and secondary qualities (such as color). How did George Berkeley respond to this?",
-        "He rejected the distinction and proposed subjective idealism, arguing we cannot be sure of the reality of objects except through God, the Permanent Perceiver.",
-        "He expanded the list of primary qualities.",
-        "He argued that all qualities are strictly biological reflexes.",
-        "He agreed with Locke and applied the distinction to visual depth perception."
+        "How did John Stuart Mill's \"mental chemistry\" differ from his father James Mill's \"mental physics\"?",
+        "J. S. Mill proposed that combined ideas can produce new qualities not present in the individual elements.",
+        "J. S. Mill argued that complex ideas are simply the mechanical sum of smaller sensory parts.",
+        "J. S. Mill rejected empiricism altogether in favor of innate rational categories.",
+        "J. S. Mill believed mental events could only be explained through brain anatomy and neural pathways."
       ],
       [
-        "David Hume distinguished between impressions (from sensation) and ideas (faint copies of impressions), and argued regarding causality that:",
-        "We cannot know causality absolutely; we only observe that certain events occur together regularly.",
-        "We can know absolute causal laws through pure reason.",
-        "Causality is an innate category of the human mind.",
-        "Causality only applies to the physical body, not the mind."
+        "Which persistent question asks whether human behavior is the product of free choice or knowable causes?",
+        "Freedom-determinism",
+        "Mind-body",
+        "Universalism-relativism",
+        "Objective-subjective reality"
       ],
       [
-        "How did John Stuart Mill’s view of complex ideas differ from the mechanical, atomistic model of earlier empiricists (like his father, James Mill)?",
-        "He used a holistic \"mental chemistry\" metaphor, arguing that complex ideas are greater than the sum of their individual simple ideas.",
-        "He argued that complex ideas are simply the literal sum of simple ideas.",
-        "He rejected empiricism entirely in favor of Cartesian rationalism.",
-        "He argued that simple ideas do not exist."
+        "Why is the simultaneous discovery of natural selection by Charles Darwin and Alfred Russel Wallace often cited by historians?",
+        "It illustrates the naturalistic view that the Zeitgeist makes certain ideas ready to emerge.",
+        "It proves that personalistic history is the only accurate way to study science.",
+        "It demonstrates that archival records from the 19th century are largely unreliable.",
+        "It shows that psychology developed independently of evolutionary biology."
       ],
       [
-        "Which early school of psychology, founded by Edward Titchener at Cornell in 1892, aimed to break consciousness down into its basic elements?",
-        "Structuralism",
-        "Functionalism",
-        "Behaviorism",
-        "Gestalt psychology"
+        "Which of the following is considered a primary source in historical research?",
+        "Original laboratory notebooks and personal letters stored in an archive",
+        "A modern textbook summarizing 19th-century German psychology",
+        "A biographical encyclopedia entry written fifty years after a theorist's death",
+        "A contemporary review article comparing Wundt and James"
       ],
       [
-        "Unlike structuralism, American functionalism (influenced by William James and John Dewey’s 1896 reflex arc paper) focused on:",
-        "What consciousness and mental processes are for (their adaptive purpose)",
-        "The anatomy of the nervous system",
-        "Unconscious sexual and aggressive drives",
-        "Purely observable stimulus–response reflexes"
-      ],
-      [
-        "Which of the following is NOT one of the recurring \"persistent questions\" highlighted in the History of Psychology course?",
-        "Capitalism versus socialism",
-        "Mind–body problem",
-        "Nature versus nurture",
-        "Freedom versus determinism"
-      ],
-      [
-        "What is historiography?",
-        "The writing of history, including historical methodology and theory",
-        "The study of ancient brain anatomy",
-        "A statistical method for measuring reaction time",
-        "The classification of psychiatric disorders"
+        "What does the universalism-relativism debate in psychology concern?",
+        "Whether psychological truths apply to all humans or depend on cultural and individual perspectives",
+        "Whether mind and body are made of the same physical substance",
+        "Whether animal research can be generalized to human emotional development",
+        "Whether introspection is more reliable than behavioral observation"
       ]
     ]
   },
   {
-    "title": "Classical Psychoanalysis — Sigmund Freud",
+    "title": "CLASSICAL PSYCHOANALYSIS — SIGMUND FREUD",
     "items": [
       [
-        "What is the central premise of Freud’s classical psychoanalysis regarding human behavior?",
-        "Unconscious conflicts, repressed memories, and instinctual drives powerfully influence behavior.",
-        "Behavior is entirely controlled by conscious rational choice.",
-        "Behavior is solely the product of environmental reinforcement.",
-        "Mental illness is exclusively caused by genetic brain defects."
-      ],
-      [
-        "In Freud’s structural model of personality (developed in the early 1920s), which subsystem operates on the pleasure principle?",
+        "In Freud's structural model of personality, which component operates according to the \"pleasure principle\"?",
         "Id",
         "Ego",
         "Superego",
         "Preconscious"
       ],
       [
-        "Which subsystem of personality mediates between instinctual desires, moral standards, and the external world, operating on the reality principle?",
-        "Ego",
-        "Id",
-        "Superego",
-        "Thanatos"
+        "What is the primary role of the ego in classical psychoanalysis?",
+        "Mediating between the demands of the id, the superego, and external reality",
+        "Storing internalized moral standards and societal rules learned from parents",
+        "Generating unconscious aggressive and sexual drives from birth",
+        "Producing manifest dream symbols without any censorship or distortion"
       ],
       [
-        "The internalized moral rules, ideals, and conscience of society are represented in Freud’s model by the:",
-        "Superego",
-        "Id",
-        "Ego",
-        "Libido"
+        "According to Freud, what is the \"royal road to the unconscious\"?",
+        "Dream analysis",
+        "Hypnosis",
+        "Reaction-time testing",
+        "Behavioral conditioning"
       ],
       [
-        "After witnessing the brutality of World War I, Freud published Beyond the Pleasure Principle (1920), introducing a duality between:",
-        "Eros (life/sexual drive) and Thanatos (aggressive/death drive)",
-        "Conscious and preconscious",
-        "Introversion and extraversion",
-        "Inferiority and superiority"
+        "In Freudian dream theory, the hidden psychological meaning of a dream is called its:",
+        "Latent content",
+        "Manifest content",
+        "Ego ideal",
+        "Secondary revision"
       ],
       [
-        "In Freudian theory, why does the ego deploy defense mechanisms?",
-        "To manage anxiety caused by unacceptable thoughts, impulses, and internal conflicts",
-        "To maximize immediate instinctual gratification",
-        "To eliminate the superego",
-        "To speed up cognitive processing"
-      ],
-      [
-        "Channeling unacceptable impulses into socially valued activities (such as art or athletics) is an example of which defense mechanism?",
-        "Sublimation",
-        "Projection",
+        "Which defense mechanism involves pushing distressing thoughts or memories out of conscious awareness?",
         "Repression",
+        "Projection",
+        "Sublimation",
+        "Reaction formation"
+      ],
+      [
+        "A person who attributes their own unacceptable aggressive impulses to someone else is using:",
+        "Projection",
+        "Displacement",
+        "Rationalization",
         "Regression"
       ],
       [
-        "Pushing distressing memories or unacceptable desires out of conscious awareness is known as:",
-        "Repression",
+        "Which defense mechanism did Freud view as the healthiest way to channel unacceptable impulses into socially valued achievements?",
         "Sublimation",
-        "Rationalization",
-        "Projection"
-      ],
-      [
-        "Attributing one’s own unacceptable thoughts or feelings to someone else is called:",
-        "Projection",
         "Denial",
-        "Displacement",
+        "Repression",
         "Intellectualization"
       ],
       [
-        "According to Freud, what happens when a child experiences unresolved conflicts (undergratification or overgratification) during a psychosexual stage?",
-        "Fixation",
-        "Extinction",
-        "Self-actualization",
-        "Counterconditioning"
+        "What are \"parapraxes\" (commonly called Freudian slips)?",
+        "Everyday slips of the tongue or memory that reveal unconscious wishes",
+        "Deliberate lies told by patients to resist the analyst's interpretations",
+        "Physical symptoms of hysteria caused by nerve exhaustion",
+        "Recurring nightmares experienced during the phallic stage"
       ],
       [
-        "What is the correct chronological order of Freud’s five psychosexual stages?",
-        "Oral, Anal, Phallic, Latency, Genital",
-        "Oral, Phallic, Anal, Latency, Genital",
-        "Anal, Oral, Latency, Phallic, Genital",
-        "Oral, Anal, Latency, Phallic, Genital"
+        "In psychoanalytic therapy, what is \"transference\"?",
+        "The patient redirecting feelings from early significant figures onto the analyst",
+        "Shifting a patient from hypnosis to free association during treatment",
+        "The therapist's emotional reaction to the patient's childhood memories",
+        "The gradual disappearance of neurotic symptoms after emotional catharsis"
       ],
       [
-        "During which psychosexual stage (approximately 0–1 year) is the mouth the primary erogenous zone?",
+        "Why did Freud eventually abandon hypnosis in favor of free association?",
+        "Not all patients could be hypnotized, and symptom relief was often temporary.",
+        "Hypnosis was banned by the Austrian medical association in the 1890s.",
+        "Free association took far less time and required only a few clinical sessions.",
+        "Hypnosis prevented patients from recalling any childhood memories whatsoever."
+      ],
+      [
+        "According to Freud's psychosexual theory, the Oedipus complex occurs during which stage?",
+        "Phallic stage",
         "Oral stage",
         "Anal stage",
-        "Phallic stage",
         "Latency stage"
       ],
       [
-        "According to Freud, fixation during the anal stage (1–3 years), centered on bowel and bladder control, can lead an adult to become:",
-        "Orderly, stingy, perfectionistic, and a collector",
-        "Overly dependent and gullible",
-        "Uninterested in romantic relationships",
-        "Prone to castration anxiety"
+        "In Freud's later drive theory, \"Thanatos\" refers to:",
+        "The death and destructive drive",
+        "The life and sexual drive",
+        "The conscious drive for self-actualization",
+        "The social drive to conform to cultural norms"
       ],
       [
-        "The Oedipal conflict and castration anxiety are central features of which psychosexual stage (approximately 3–6 years)?",
-        "Phallic stage",
-        "Oral stage",
-        "Anal stage",
-        "Genital stage"
+        "Which early case, treated by Josef Breuer and discussed by Freud, became famous for the \"talking cure\"?",
+        "Anna O.",
+        "Little Hans",
+        "Rat Man",
+        "Dora"
       ],
       [
-        "Which psychosexual stage (6 years to puberty) is characterized by the temporary absence of a primary erogenous zone as sexual impulses are repressed?",
-        "Latency stage",
-        "Phallic stage",
-        "Genital stage",
-        "Oral stage"
+        "According to philosopher of science Karl Popper, why is classical psychoanalysis difficult to classify as a science?",
+        "Its core claims are too flexible to be falsified by empirical evidence.",
+        "It relies exclusively on animal experiments rather than human case studies.",
+        "It ignores the role of early childhood experiences in adult personality.",
+        "It focuses only on observable behavior and denies internal mental states."
       ],
       [
-        "The genital stage begins at puberty and is oriented toward:",
-        "Mature sexuality and relationships with others",
-        "Toilet training",
-        "Total repression of drives",
-        "Oral gratification"
-      ],
-      [
-        "Freud’s famous quote, \"the child is father to the man,\" reflects his belief that:",
-        "Adult personality and neuroses are heavily shaped by early childhood experiences.",
-        "Children have more rational egos than adults.",
-        "Fathers are the only important figures in child development.",
-        "Personality does not begin to form until adolescence."
-      ],
-      [
-        "Why did many academic psychologists remain skeptical of classical psychoanalysis?",
-        "Its concepts were difficult to test empirically and falsify scientifically.",
-        "It had no influence on popular culture.",
-        "It focused too heavily on laboratory animal experiments.",
-        "It ignored the role of early childhood."
-      ],
-      [
-        "Which of the following Freudian ideas is considered to have enduring influence in contemporary psychology?",
-        "Unconscious mental processing, defense mechanisms, and the importance of the therapeutic relationship",
-        "The literal anatomy of the Oedipal complex",
-        "The claim that all dreams are strictly wish-fulfillments of repressed sexual desires",
-        "The theory of the wandering womb"
-      ],
-      [
-        "Contemporary psychodynamic psychotherapy is best described as:",
-        "An evolved, research-supported descendant of Freud’s work effective for depressive, anxiety, personality, and somatic symptom disorders",
-        "Identical to 1890s classical Freudian analysis",
-        "A branch of radical behaviorism",
-        "A purely pharmacological treatment"
+        "Which aspect of Freud's work remains most widely supported in modern evidence-based psychodynamic therapy?",
+        "The importance of unconscious processes, defense mechanisms, and early relational patterns",
+        "Strict biological drive theory and the exact sequence of psychosexual stages",
+        "The claim that all dreams represent disguised childhood sexual wishes",
+        "The use of the couch as the sole method for achieving catharsis"
       ]
     ]
   },
   {
-    "title": "Post-Freudian Theories",
+    "title": "POST-FREUDIAN THEORIES (PSYCHOANALYSIS II)",
     "items": [
       [
-        "What was the overarching shift in Post-Freudian theories compared to Freud’s classical psychoanalysis?",
-        "A shift away from purely biological drives and intrapsychic conflict toward relationships, culture, social context, and life goals",
-        "A shift toward biological determinism and instinctual drives",
-        "A complete rejection of the therapeutic relationship",
-        "A return to introspection and structuralism"
+        "What overarching shift characterized most post-Freudian theories compared to classical psychoanalysis?",
+        "Moving away from biological drives toward relationships, culture, and life goals",
+        "Replacing all talk therapy with strict laboratory conditioning protocols",
+        "Focusing exclusively on dream interpretation and infantile sexuality",
+        "Rejecting the existence of unconscious mental processes altogether"
       ],
       [
-        "How did Ego Psychology revise Freud’s original view of the ego?",
-        "It viewed the ego not merely as a weak mediator of conflict, but as an active, developing, and adaptive system.",
-        "It eliminated the ego altogether.",
-        "It argued that the ego is entirely unconscious.",
-        "It claimed the ego only develops in late adulthood."
-      ],
-      [
-        "Who systematized defense mechanisms, pioneered child analysis, and introduced concepts such as altruistic surrender and identification with the aggressor?",
-        "Anna Freud",
-        "Melanie Klein",
-        "Karen Horney",
-        "Mary Ainsworth"
-      ],
-      [
-        "Heinz Hartmann contributed to ego psychology by proposing the \"conflict-free ego sphere,\" which means:",
-        "Certain ego functions (like perception, thinking, learning, and motor control) are partly autonomous and not solely products of conflict with the id.",
-        "Humans never experience internal conflict.",
-        "The id and superego are always in harmony.",
-        "Defense mechanisms are unnecessary in healthy adults."
-      ],
-      [
-        "Erik Erikson extended ego psychology across the entire lifespan by proposing:",
-        "Eight psychosocial stages, highlighting concepts like identity formation and the \"identity crisis\"",
-        "Five psychosexual stages",
-        "A hierarchy of five basic needs",
-        "Three interpersonal neurotic trends"
-      ],
-      [
-        "Carl Gustav Jung founded which school of thought?",
+        "Anna Freud is most closely associated with which branch of post-Freudian psychology?",
+        "Ego psychology",
         "Analytical psychology",
         "Individual psychology",
-        "Object relations theory",
-        "Self psychology"
+        "Behaviorism"
       ],
       [
-        "How did Carl Jung redefine libido compared to Sigmund Freud?",
-        "As a broader, general psychic energy rather than primarily sexual energy",
-        "As exclusively aggressive energy",
-        "As a conditioned reflex",
-        "As a purely conscious thought process"
+        "Melanie Klein was a pioneer of \"object relations theory,\" which emphasizes:",
+        "How internalized mental representations of early caregivers shape later relationships",
+        "How physical objects in a child's bedroom influence cognitive development",
+        "How collective ancestral myths determine adult career choices",
+        "How birth order creates lifelong feelings of inferiority"
       ],
       [
-        "In Jungian theory, the collective unconscious contains universal, inherited predispositions and symbols known as:",
-        "Archetypes (such as the persona, shadow, and anima/animus)",
-        "Defense mechanisms",
-        "Intervening variables",
-        "Conditions of worth"
+        "Carl Jung's approach to psychology is known as:",
+        "Analytical psychology",
+        "Individual psychology",
+        "Ego psychology",
+        "Existential analysis"
       ],
       [
-        "Which major personality dimension was introduced by Carl Jung?",
-        "Introversion–extraversion",
-        "Neuroticism–psychoticism",
-        "Openness–conscientiousness",
-        "Internal–external locus of control"
+        "How did Carl Jung's concept of the \"collective unconscious\" differ from Freud's unconscious?",
+        "Jung viewed it as a deeper layer of shared, inherited human patterns and archetypes.",
+        "Jung believed it was formed entirely through repressed personal childhood traumas.",
+        "Jung argued it only existed in adults who had completed formal psychoanalysis.",
+        "Jung defined it as the conscious social norms shared by a specific cultural group."
       ],
       [
-        "Alfred Adler founded Individual Psychology, arguing that a universal human experience that motivates us to strive for mastery and superiority is:",
-        "Feelings of inferiority",
-        "Castration anxiety",
-        "The death instinct (Thanatos)",
-        "Basic mistrust"
+        "In Jungian theory, the \"shadow\" archetype represents:",
+        "The unacknowledged, darker, or repressed aspects of the self",
+        "The social mask a person wears in public",
+        "The feminine aspect within a man's psyche",
+        "The ultimate goal of psychological wholeness in late adulthood"
       ],
       [
-        "Unlike Freud’s emphasis on past unconscious conflicts, Alfred Adler viewed human behavior as primarily:",
-        "Goal-directed and future-oriented",
-        "Mechanically conditioned by the environment",
-        "Driven by archetypes",
-        "Fixed at age five"
+        "What did Carl Jung mean by \"individuation\"?",
+        "The lifelong process of integrating conscious and unconscious parts of the psyche",
+        "Breaking away from one's family during early adolescence",
+        "Developing a strictly introverted personality to avoid social conformity",
+        "Competing with siblings to achieve superiority within the family"
       ],
       [
-        "According to Alfred Adler, what is a core sign of psychological health?",
-        "Social interest (concern for the welfare of others and community)",
-        "Complete independence from society",
-        "Total repression of inferiority feelings",
-        "Dominance over siblings"
+        "Which pair of personality dimensions, still prominent in modern trait psychology, was popularized by Carl Jung?",
+        "Introversion and extraversion",
+        "Neuroticism and agreeableness",
+        "Optimism and pessimism",
+        "Internal and external locus of control"
       ],
       [
-        "Which Post-Freudian theorist emphasized family constellation (birth order and perceived position in the family)?",
-        "Alfred Adler",
-        "Carl Jung",
-        "Heinz Kohut",
-        "Jacques Lacan"
+        "Alfred Adler's system is called \"Individual Psychology\" primarily because it views the person as:",
+        "An indivisible, unified whole striving toward future goals",
+        "Isolated from society and driven solely by selfish instincts",
+        "Determined entirely by genetic inheritance and brain chemistry",
+        "Divided into three warring internal structures: id, ego, and superego"
       ],
       [
-        "Karen Horney’s major critique of Sigmund Freud centered on:",
-        "His male bias, biological determinism, and underemphasis on culture and gender",
-        "His failure to use laboratory rats",
-        "His overemphasis on social interest",
-        "His rejection of the unconscious"
+        "According to Alfred Adler, what is a central motivating force in human life?",
+        "Overcoming feelings of inferiority by striving for mastery and competence",
+        "Discharging unconscious sexual energy through dream symbolism",
+        "Avoiding all social contact to preserve personal autonomy",
+        "Resolving the Oedipus complex before age six"
       ],
       [
-        "In Karen Horney’s theory, basic anxiety arises from:",
-        "Insecure early relationships that leave a child feeling isolated and helpless in a potentially hostile world",
-        "Unresolved Oedipal desires",
-        "Failure to achieve self-actualization",
-        "Classical conditioning of fear"
+        "What did Adler mean by \"social interest\" (Gemeinschaftsgefühl)?",
+        "An innate potential for empathy, cooperation, and contributing to the community",
+        "A neurotic need to win approval from authority figures at any cost",
+        "The tendency to imitate aggressive models observed in one's environment",
+        "A preference for extraverted social gatherings over solitary reflection"
       ],
       [
-        "According to Karen Horney, people cope with basic anxiety through three interpersonal strategies (neurotic trends):",
-        "Moving toward people, moving against people, or moving away from people",
-        "Fight, flight, or freeze",
-        "Repression, projection, or sublimation",
-        "Assimilation, accommodation, or equilibration"
+        "Which concept did Alfred Adler introduce to explain how a child's position among siblings shapes personality?",
+        "Family constellation",
+        "Archetypal inheritance",
+        "Object constancy",
+        "Basic anxiety"
       ],
       [
-        "Which theorist pioneered Object Relations theory, focusing on early caregiver bonds and internal representations of others?",
-        "Melanie Klein",
-        "Erich Fromm",
-        "Erik Erikson",
-        "Alfred Adler"
+        "On what grounds did Karen Horney most strongly critique Sigmund Freud?",
+        "His biological and gender determinism, including the concept of penis envy",
+        "His overemphasis on social and cultural factors at the expense of biology",
+        "His refusal to acknowledge the role of early childhood in neurosis",
+        "His reliance on statistical personality tests rather than clinical interviews"
       ],
       [
-        "Who introduced the concepts of the \"good-enough mother\" and the \"true vs. false self\"?",
-        "Donald Winnicott",
-        "John Bowlby",
-        "Heinz Kohut",
-        "Jacques Lacan"
+        "According to Karen Horney, \"basic anxiety\" arises when a child feels:",
+        "Isolated and helpless in a potentially hostile or insecure world",
+        "Overstimulated by too many sensory experiences in infancy",
+        "Genetically predisposed to melancholia and low energy",
+        "Torn between the demands of the id and the collective unconscious"
       ],
       [
-        "John Bowlby and Mary Salter Ainsworth are best known for developing:",
-        "Attachment theory and the Strange Situation test",
-        "Self psychology",
-        "Linguistic psychoanalysis",
-        "Analytical psychology"
-      ],
-      [
-        "Which theorist is associated with a linguistic \"return to Freud,\" and which is associated with freedom and alienation?",
-        "Jacques Lacan (linguistic return); Erich Fromm (freedom and alienation)",
-        "Heinz Kohut (linguistic return); Melanie Klein (freedom and alienation)",
-        "Erich Fromm (linguistic return); Jacques Lacan (freedom and alienation)",
-        "Anna Freud (linguistic return); Donald Winnicott (freedom and alienation)"
+        "Which of the following correctly lists Karen Horney's three neurotic interpersonal strategies?",
+        "Moving toward, moving against, and moving away from people",
+        "Repression, projection, and sublimation",
+        "Assimilation, accommodation, and equilibration",
+        "Attention, retention, and reproduction"
       ]
     ]
   },
   {
-    "title": "Historical Approaches to Mental Illness & Diagnosis",
+    "title": "HISTORICAL APPROACHES TO MENTAL ILLNESS & DIAGNOSIS",
     "items": [
       [
-        "Throughout history, explanations of mental illness have fallen into which three major competing traditions?",
+        "Which three broad explanatory traditions have competed throughout the history of mental illness?",
         "Supernatural, biological, and psychological",
-        "Structural, functional, and behavioral",
-        "Empiricist, rationalist, and existential",
-        "Clinical, experimental, and industrial"
+        "Structural, functional, and cognitive",
+        "Rationalist, empiricist, and existential",
+        "Individual, collective, and behavioral"
       ],
       [
-        "Around 400 BCE, Hippocrates challenged the supernatural model by arguing that epilepsy (\"the sacred disease\"):",
-        "Had a natural cause located in the brain",
-        "Was caused by demonic possession",
-        "Was a form of moral weakness",
-        "Could only be cured by exorcism"
+        "Hippocrates challenged supernatural explanations of mental illness by proposing that disorders resulted from:",
+        "Imbalances among four bodily fluids, or humors",
+        "Unresolved unconscious conflicts from early childhood",
+        "Poor moral education and lack of self-discipline",
+        "Genetic mutations inherited across generations"
       ],
       [
-        "In 19th-century Ireland, unusual behavior was sometimes linked to fairy or changeling beliefs. This illustrates:",
-        "The persistence of supernatural explanations shaped by culture",
-        "The biological/medical model",
+        "Which historical reform movement emphasized humane care, structured routines, and respectful environments in asylums?",
         "Moral treatment",
-        "Early psychopharmacology"
+        "Somatic psychiatry",
+        "Mesmerism",
+        "Eugenics"
       ],
       [
-        "Which of the following is NOT listed as one of the five historically recurring signs of \"abnormality\"?",
-        "High socioeconomic status",
-        "Harmful behavior",
-        "Unusual beliefs or perceptions",
-        "Deviation from cultural expectations"
+        "Philippe Pinel and the York Retreat are famously associated with:",
+        "Pioneering moral treatment and reducing physical restraints",
+        "Developing electroconvulsive therapy in the 1930s",
+        "Creating the first standardized IQ test for hospital patients",
+        "Conducting witch trials in medieval Europe"
       ],
       [
-        "The medical model of mental illness assumes that abnormal behavior results from:",
-        "Malfunctioning of some aspect of the body, usually the brain (e.g., brain damage, biochemical abnormalities, or heredity)",
-        "Unresolved childhood conflicts",
-        "Poor environmental reinforcement",
-        "Loss of existential meaning"
+        "Why is Lightner Witmer considered a foundational figure in clinical psychology?",
+        "He opened the first psychological clinic in 1896.",
+        "He wrote the first edition of the Diagnostic and Statistical Manual (DSM).",
+        "He discovered chlorpromazine for treating schizophrenia.",
+        "He invented the Rorschach inkblot test for psychiatric diagnosis."
       ],
       [
-        "What was moral treatment, which emerged in the late 18th century?",
-        "A humane psychological approach emphasizing kind care, structured environments, and removing chains/restraints",
-        "Punishing patients for immoral behavior",
-        "Treating mental illness exclusively with medication",
-        "Using hypnosis to recover repressed memories"
+        "What modern framework integrates biological, psychological, and social factors in understanding mental health?",
+        "The biopsychosocial model",
+        "The medical model",
+        "The humoral model",
+        "The psychogenic model"
       ],
       [
-        "Who established the first psychological clinic in 1896, marking an early milestone in clinical psychology?",
-        "Lightner Witmer",
-        "Emil Kraepelin",
-        "Sigmund Freud",
-        "Philippe Pinel"
+        "Which historical diagnosis was once blamed on a \"wandering womb\" and later redistributed into modern somatic, dissociative, and functional neurological disorders?",
+        "Hysteria",
+        "Melancholia",
+        "Dementia praecox",
+        "Drapetomania"
       ],
       [
-        "Emil Kraepelin, a former student of Wundt, made a major contribution to psychiatric classification in 1883 by distinguishing between:",
-        "Dementia praecox (later schizophrenia) and manic-depressive psychosis (later bipolar disorder)",
-        "Hysteria and melancholia",
-        "Neurosis and borderline personality",
-        "Oral and anal fixations"
-      ],
-      [
-        "What is the modern name for the historical diagnosis melancholia?",
-        "Depression (depressive disorders)",
+        "Emil Kraepelin's historical diagnosis \"dementia praecox\" corresponds most closely to which modern disorder?",
         "Schizophrenia",
+        "Major depressive disorder",
         "Bipolar disorder",
-        "Dissociative identity disorder"
+        "Borderline personality disorder"
       ],
       [
-        "What was drapetomania, a 19th-century pseudo-psychiatric diagnosis?",
-        "A fabricated diagnosis used to pathologize enslaved people who attempted to flee captivity, illustrating how social values shape diagnoses",
-        "An extreme fear of open spaces",
-        "An early term for epilepsy",
-        "A form of hysteria linked to the nervous system"
+        "\"Drapetomania,\" a 19th-century label for enslaved people who fled captivity, is used by historians to illustrate:",
+        "How cultural and political values can be disguised as medical diagnoses",
+        "An early biological discovery of anxiety disorders",
+        "The success of moral treatment in American asylums",
+        "A universal psychiatric syndrome found across all historical eras"
       ],
       [
-        "When did the American Psychiatric Association publish the first edition of the Diagnostic and Statistical Manual of Mental Disorders (DSM-I)?",
-        "1952",
-        "1883",
-        "1917",
-        "1980"
+        "What major change occurred in the DSM in 1973?",
+        "Homosexuality was removed as a mental disorder.",
+        "Hysteria was added as a formal personality disorder.",
+        "Schizophrenia was renamed dementia praecox.",
+        "All personality disorders were merged into a single category."
       ],
       [
-        "The contemporary integrated framework that combines biological, psychological, and social/cultural factors to understand mental illness is called the:",
-        "Biopsychosocial model",
-        "Medical model",
-        "Humoral model",
-        "Somatic model"
+        "According to John Gunderson's history of Borderline Personality Disorder (BPD), how did the term \"borderline\" originate?",
+        "As a vague psychoanalytic label for patients seen as falling between neurosis and psychosis",
+        "As a neurological diagnosis for patients with mild frontal-lobe injuries",
+        "As a wartime term for soldiers experiencing shell shock near the front lines",
+        "As a statistical label for people scoring near the cutoff on intelligence tests"
       ],
       [
-        "The historical diagnosis of hysteria (from Greek hystera = uterus) originally attributed symptoms in women to:",
-        "A \"wandering womb\"",
-        "Genetic mutations",
-        "Classical conditioning",
-        "Lack of self-actualization"
-      ],
-      [
-        "What eventually happened to the diagnosis of hysteria in modern psychiatry?",
-        "It was reclassified and redistributed across functional neurological, dissociative, and somatic symptom disorders.",
-        "It remained unchanged in DSM-5.",
-        "It was renamed schizophrenia.",
-        "It was proven to be caused by a virus."
-      ],
-      [
-        "The removal of homosexuality as a general mental disorder from the DSM in 1973 is a classic example of:",
-        "Depathologization",
-        "Reclassification",
-        "Dimensional revision",
-        "Medicalization"
-      ],
-      [
-        "How did the ICD-11 revise the diagnosis of personality disorders?",
-        "It shifted away from multiple rigid, fixed categories toward a dimensional model focused on severity and personality-trait dimensions.",
-        "It eliminated personality disorders entirely.",
-        "It returned to Kraepelin’s 1883 system.",
-        "It classified them as purely supernatural."
-      ],
-      [
-        "According to John Gunderson’s history of Borderline Personality Disorder (BPD), how did the term \"borderline\" originate?",
-        "As a vague psychoanalytic label for patients who seemed stuck on the border between neurosis and psychosis",
-        "As a neurological term for brain tumors",
-        "As a behaviorist term for unconditioned reflexes",
-        "As a 19th-century term for epilepsy"
-      ],
-      [
-        "In which edition of the DSM did Borderline Personality Disorder officially enter as a recognized diagnosis with empirical criteria?",
+        "In which edition of the DSM did Borderline Personality Disorder first enter as a formal diagnosis?",
         "DSM-III (1980)",
         "DSM-I (1952)",
         "DSM-II (1968)",
         "DSM-5 (2013)"
       ],
       [
-        "Regarding the central course question—\"Are psychiatric diagnoses discovered or socially constructed?\"—what does the historical evidence suggest?",
-        "They are both: shaped by evolving scientific knowledge, clinical utility, and changing social values and norms.",
-        "They are purely discovered biological facts untouched by culture.",
-        "They are purely arbitrary social inventions with no clinical reality.",
-        "They have never changed since Hippocrates."
+        "How does the ICD-11 approach personality disorders differently from traditional categorical systems?",
+        "It shifts toward dimensional models of severity and traits.",
+        "It eliminates personality disorders from the manual entirely.",
+        "It classifies all personality disorders as strictly genetic brain diseases.",
+        "It requires psychoanalytic evaluation before any diagnosis can be made."
       ],
       [
-        "Why do supernatural and medical explanations of mental illness still coexist in some communities today?",
-        "Because psychological questions and understandings of distress are shaped by culture and religion as well as science",
-        "Because medical science has been completely rejected worldwide",
-        "Because the DSM still includes demonic possession as a primary diagnosis",
-        "Because Hippocrates advocated for supernatural healing"
+        "Which 20th-century critic argued that \"mental illness is a myth\" and that psychiatric labels pathologize \"problems in living\"?",
+        "Thomas Szasz",
+        "Emil Kraepelin",
+        "Lightner Witmer",
+        "Jean-Martin Charcot"
+      ],
+      [
+        "What is the central takeaway from studying changing diagnoses like hysteria, homosexuality, and BPD?",
+        "Diagnoses evolve at the intersection of scientific evidence, clinical utility, and social values.",
+        "Psychiatric diagnoses are purely arbitrary inventions with no clinical value.",
+        "Psychiatric diagnoses are fixed biological entities that never change over time.",
+        "Only supernatural explanations have varied across different historical periods."
       ]
     ]
   },
   {
-    "title": "Behaviorism — Classical, Neobehaviorism, & Radical",
+    "title": "BEHAVIORISM (EARLY BEHAVIORISM & NEOBEHAVIORISM)",
     "items": [
       [
-        "What was the central claim of behaviorism as a school of psychology?",
-        "Psychology should be the objective science of observable behavior.",
-        "Psychology should be the science of the unconscious mind.",
-        "Psychology should rely primarily on trained introspection.",
-        "Psychology should focus exclusively on free will and meaning."
+        "In his 1913 \"Behaviorist Manifesto,\" John B. Watson argued that psychology's goal should be:",
+        "The prediction and control of observable behavior",
+        "The cataloging of conscious mental elements through introspection",
+        "The uncovering of repressed unconscious childhood conflicts",
+        "The philosophical analysis of free will and human meaning"
       ],
       [
-        "Which 1913 publication officially launched the behaviorist movement in the United States?",
-        "John B. Watson’s Behaviorist Manifesto",
-        "B. F. Skinner’s The Behavior of Organisms",
-        "Ivan Pavlov’s Conditioned Reflexes",
-        "Edward Thorndike’s Animal Intelligence"
+        "Which method did John B. Watson completely reject as unscientific?",
+        "Introspection",
+        "Animal experimentation",
+        "Classical conditioning",
+        "Direct behavioral observation"
       ],
       [
-        "What intellectual trends paved the way for the emergence of behaviorism?",
-        "19th-century positivism (Comte), Darwin’s theory of evolution and animal psychology, and dissatisfaction with structuralism and functionalism",
-        "Romanticism, existentialism, and phenomenology",
-        "Medieval demonology and humoral theory",
-        "Freud’s structural model of personality"
+        "In Ivan Pavlov's classical conditioning experiments, the bell that initially produced no salivation before pairing with food was the:",
+        "Neutral stimulus (NS)",
+        "Unconditioned stimulus (US)",
+        "Conditioned response (CR)",
+        "Unconditioned response (UR)"
       ],
       [
-        "In Ivan Pavlov’s classical conditioning, a previously neutral stimulus (e.g., a bell or logo) that comes to elicit a learned reaction after being paired with an unconditioned stimulus is called the:",
-        "Conditioned Stimulus (CS)",
-        "Unconditioned Stimulus (UCS)",
-        "Unconditioned Response (UCR)",
-        "Operant Reinforcer"
+        "In classical conditioning, what happens during \"extinction\"?",
+        "The conditioned stimulus is repeatedly presented without the unconditioned stimulus, weakening the conditioned response.",
+        "The organism begins responding to stimuli that are similar to the original conditioned stimulus.",
+        "A previously learned response suddenly returns after a long period of rest.",
+        "An unconditioned reflex is permanently erased from the organism's nervous system."
       ],
       [
-        "Salivating at the sight of the Angelato ice cream logo is an example of a:",
-        "Conditioned Response (CR)",
-        "Unconditioned Response (UCR)",
-        "Positive Punisher",
-        "Neutral Stimulus"
+        "Edward Thorndike's \"Law of Effect\" states that behaviors followed by satisfying consequences are:",
+        "More likely to be repeated in the same situation",
+        "Less likely to be repeated in the same situation",
+        "Automatically transformed into innate reflexes",
+        "Forgotten unless paired with a neutral stimulus"
       ],
       [
-        "Edward Thorndike’s experiments with cats in puzzle boxes led him to formulate the Law of Effect, which states that:",
-        "Behaviors followed by satisfying consequences are more likely to be repeated, while those followed by annoying consequences are less likely to occur.",
-        "All learning occurs through pairing two stimuli together.",
-        "Animals learn exclusively by watching other animals.",
-        "Punishment is more effective than reward."
-      ],
-      [
-        "In the famous \"Little Albert\" study, John B. Watson and Rosalie Rayner demonstrated that:",
-        "Emotional reactions such as fear can be classically conditioned in humans and generalized to similar stimuli.",
-        "Phobias are caused by repressed Oedipal conflicts.",
-        "Children are born with an innate fear of white rats.",
-        "Operant conditioning can cure bed-wetting."
-      ],
-      [
-        "Who pioneered early behavior therapy by using counterconditioning to successfully eliminate a young boy’s (Peter’s) fear of rabbits?",
-        "Mary Cover Jones",
-        "Rosalie Rayner",
-        "Anna Freud",
-        "Dorothea Ross"
-      ],
-      [
-        "How did O. Hobart and Willie M. Mowrer (1938) challenge psychoanalytic explanations of bed-wetting?",
-        "They created a conditioning crib pad (bell-and-pad) to train children to recognize bladder tension cues, arguing conditioning was both the problem and the solution.",
-        "They used dream analysis to cure it.",
-        "They prescribed psychopharmacological drugs.",
-        "They argued bed-wetting was purely genetic."
-      ],
-      [
-        "Joseph Wolpe applied classical conditioning principles to develop a therapeutic technique for treating intense fears (phobias) by:",
-        "Breaking the association between the conditioned stimulus and the fearful response",
-        "Increasing punishment",
-        "Exploring early childhood fixations",
-        "Using token economies"
-      ],
-      [
-        "Which two major Neobehaviorists of the 1930s–1950s built formal learning models and reintroduced \"intervening variables\" between stimulus and response?",
-        "Edward Tolman and Clark Hull",
-        "Ivan Pavlov and John B. Watson",
-        "B. F. Skinner and Albert Bandura",
-        "Carl Rogers and Abraham Maslow"
-      ],
-      [
-        "In The Behavior of Organisms (1938), B. F. Skinner distinguished between Type S (Pavlovian) conditioning and Type R conditioning. What does \"Type R\" refer to?",
-        "Operant conditioning, where a consequence is associated with an emitted response",
-        "Reflexive conditioning",
-        "Rational conditioning",
-        "Repressed conditioning"
-      ],
-      [
-        "Why did Skinner choose the term operant to describe voluntary behavior?",
-        "Because the behavior \"operates\" on the environment to produce predictable consequences",
-        "Because it requires surgical operation",
-        "Because it is elicited by an automatic biological stimulus",
-        "Because it only occurs in laboratory chambers"
-      ],
-      [
-        "Like Watson, Skinner believed that psychology should have two primary goals:",
-        "The prediction and control of behavior",
-        "Introspection and interpretation",
-        "Self-actualization and empathy",
-        "Diagnosis and medication"
-      ],
-      [
-        "What did Clark Hull nickname Skinner’s controlled experimental apparatus (the operant chamber)?",
-        "The Skinner box",
+        "What apparatus did Edward Thorndike famously use to study trial-and-error learning in cats?",
         "The puzzle box",
-        "The conditioning cage",
-        "The reflex arc"
+        "The Skinner box",
+        "The elevated maze",
+        "The Bobo doll"
       ],
       [
-        "A child who is afraid of dogs takes a step toward a calm dog, and their parent praises them. As a result, the child approaches dogs more often. This is an example of:",
-        "Positive reinforcement",
-        "Negative reinforcement",
-        "Positive punishment",
-        "Classical conditioning"
+        "What was the primary aim of Watson and Rayner's 1920 \"Little Albert\" study?",
+        "To show that a fear response could be classically conditioned in a human infant",
+        "To demonstrate that infants possess innate fears of white rats and rabbits",
+        "To test whether verbal praise could eliminate phobias in toddlers",
+        "To prove that intelligence is determined entirely by early environment"
       ],
       [
-        "A child who is afraid of dogs crosses the street to avoid one, immediately feeling relief from anxiety. This relief makes the child more likely to cross the street next time. This is an example of:",
-        "Negative reinforcement",
-        "Positive reinforcement",
-        "Punishment",
-        "Extinction"
+        "How did Mary Cover Jones's 1924 study with \"Peter\" advance behaviorism?",
+        "It showed that conditioned fears could be systematically unlearned through counterconditioning.",
+        "It proved that classical conditioning only works on animals, not humans.",
+        "It introduced the concept of cognitive maps in maze learning.",
+        "It demonstrated that punishment is more effective than reinforcement in parenting."
       ],
       [
-        "In operant conditioning, what is extinction?",
-        "The gradual decrease and suppression of a learned behavior when reinforcement is completely withdrawn",
-        "Applying an electric shock to stop a behavior",
-        "Generalizing a response to a new stimulus",
-        "Learning a new behavior through observation"
+        "Which 19th-century philosophical movement strongly influenced behaviorism's insistence on objective, observable data?",
+        "Positivism",
+        "Romanticism",
+        "Idealism",
+        "Existentialism"
       ],
       [
-        "In classical conditioning, what is discrimination?",
-        "Learning to respond only to a specific conditioned stimulus and not to similar, unreinforced stimuli",
-        "Responding to all similar stimuli in the same way",
-        "Forgetting a conditioned response",
-        "Pairing two unconditioned stimuli"
+        "Why is Edward Thorndike often described as a transitional figure between functionalism and behaviorism?",
+        "He studied observable animal learning objectively while still using terms like \"satisfying\" and \"annoying.\"",
+        "He worked in Wundt's Leipzig laboratory before moving to Watson's department.",
+        "He rejected Darwin's theory of evolution while supporting introspection.",
+        "He founded both structuralism and radical behaviorism in the United States."
       ],
       [
-        "How did Skinner view the role of innate tendencies in his Experimental Analysis of Behavior?",
-        "While recognizing that behaviors are influenced by innate tendencies, he focused primarily on how behaviors are shaped by the environment and immediate consequences.",
-        "He denied that biology existed.",
-        "He argued that 100% of behavior is genetically predetermined.",
-        "He focused exclusively on brain imaging."
+        "How did neobehaviorists like Edward Tolman and Clark Hull differ from Watson's strict early behaviorism?",
+        "They allowed intervening variables and formal theoretical models between stimulus and response.",
+        "They abandoned animal research in favor of clinical case studies.",
+        "They returned to Titchener's trained introspection to measure conscious sensations.",
+        "They argued that learning occurs entirely without any environmental input."
+      ],
+      [
+        "What did Edward Tolman's \"latent learning\" maze experiments with rats demonstrate?",
+        "Learning can occur without immediate reinforcement and be stored as a \"cognitive map.\"",
+        "Rats cannot learn a maze unless they receive food on every single trial.",
+        "Classical conditioning is stronger than operant conditioning in rodents.",
+        "Biological instincts always override learned maze behaviors."
+      ],
+      [
+        "Clark Hull's neobehaviorist system is best known for its:",
+        "Formal, mathematical hypothetico-deductive theory of learning and drive reduction",
+        "Qualitative interviews about human peak experiences",
+        "Rejection of all intervening variables in favor of pure description",
+        "Focus on observational learning in children"
+      ],
+      [
+        "Beyond academia, where did John B. Watson famously apply behaviorist principles after 1920?",
+        "Popular child-rearing advice and modern advertising",
+        "Psychoanalytic private practice and dream clinics",
+        "Developing standardized intelligence tests for the military",
+        "Designing architectural layouts for mental asylums"
+      ],
+      [
+        "In Pavlovian conditioning, when a child bitten by one dog becomes afraid of all dogs, this illustrates:",
+        "Generalization",
+        "Discrimination",
+        "Extinction",
+        "Negative reinforcement"
       ]
     ]
   },
   {
-    "title": "Biological Limits of Behaviorism & The Social-Cognitive Turn",
+    "title": "FROM BEHAVIORISM TO SOCIAL-COGNITIVE APPROACHES",
     "items": [
       [
-        "What major challenge to radical behaviorism was highlighted by Marian and Keller Breland in their famous 1961 paper, \"The Misbehavior of Organisms\"?",
-        "Innate biological instincts can override and disrupt operant conditioning (e.g., raccoons rubbing/washing coins instead of dropping them into a piggy bank).",
-        "Animals cannot be trained using food rewards.",
-        "Skinner boxes were mechanically flawed.",
-        "Classical conditioning does not work on mammals."
+        "How did B. F. Skinner's \"radical behaviorism\" differ from the neobehaviorism of Tolman and Hull?",
+        "Skinner rejected intervening mental constructs and focused on functional relationships between behavior and consequences.",
+        "Skinner relied heavily on mathematical drive-reduction formulas to predict maze behavior.",
+        "Skinner argued that classical conditioning was the only valid mechanism of learning.",
+        "Skinner believed introspection was necessary to verify operant conditioning."
       ],
       [
-        "The Brelands’ findings proved that animals are NOT:",
-        "\"Blank slates\" that can be conditioned to perform any arbitrary behavior regardless of biology",
-        "Capable of learning",
-        "Motivated by food",
-        "Affected by consequences"
+        "In Skinner's operant conditioning, \"negative reinforcement\" occurs when a behavior is strengthened by:",
+        "Removing an aversive or unpleasant stimulus after the behavior",
+        "Adding an unpleasant stimulus after the behavior",
+        "Presenting a pleasant reward immediately after the behavior",
+        "Ignoring the behavior until it fades away"
       ],
       [
-        "John Garcia and Robert Koelling’s research on taste aversion challenged strict behaviorism by showing that:",
-        "Organisms are biologically prepared to associate certain stimuli (like taste with illness) much more easily than others (like lights/sounds with illness), even across long delays.",
-        "Animals cannot learn from nausea.",
-        "Reinforcement must always be immediate for any learning to occur.",
-        "Rats prefer sweet water over plain water."
+        "A child afraid of dogs crosses the street to avoid one and immediately feels less anxious, making avoidance more likely next time. This is an example of:",
+        "Negative reinforcement",
+        "Positive reinforcement",
+        "Positive punishment",
+        "Classical extinction"
       ],
       [
-        "Martin Seligman’s concept of biological preparedness helps explain why:",
-        "Humans easily develop phobias of evolutionarily relevant threats (like snakes or heights) compared to modern dangers (like electrical outlets).",
-        "All phobias are learned equally easily.",
-        "Language is learned purely through operant reinforcement.",
-        "Animals never forget conditioned responses."
+        "What did Marian and Keller Breland's \"misbehavior of organisms\" (instinctive drift) demonstrate?",
+        "Innate biological tendencies can interfere with and limit operant conditioning.",
+        "Operant conditioning can easily override any biological instinct with enough food rewards.",
+        "Animals cannot learn complex tricks without observing other animals first.",
+        "Skinner's reinforcement schedules only work in rats and pigeons, not mammals."
       ],
       [
-        "Harry Harlow’s studies with infant rhesus monkeys challenged strict drive-reduction behaviorism by demonstrating the importance of:",
-        "Contact comfort and attachment over mere feeding",
-        "Food reinforcement over all else",
-        "Classical conditioning of fear",
-        "Punishment in early development"
+        "John Garcia's taste-aversion studies challenged traditional behaviorism by showing that:",
+        "Organisms are biologically prepared to associate certain stimuli (like taste and nausea) even across long delays.",
+        "Any neutral stimulus can be paired with any unconditioned stimulus with equal ease.",
+        "Classical conditioning requires dozens of immediate pairings to produce a lasting response.",
+        "Rats rely more on visual cues than taste cues when avoiding poisoned food."
       ],
       [
-        "Which uniquely human ability posed a major problem for strict Skinnerian conditioning models?",
-        "Complex language acquisition and generative speech",
-        "Salivating at food",
-        "Pressing a lever for a reward",
-        "Avoiding physical pain"
+        "Martin Seligman's concept of \"biological preparedness\" helps explain why:",
+        "Humans more easily develop phobias of snakes or heights than of flowers or electrical outlets.",
+        "Children learn language exclusively through parental reinforcement.",
+        "Operant conditioning works identically across all species and stimuli.",
+        "People with high self-efficacy never experience conditioned fear."
       ],
       [
-        "Who spearheaded the shift from radical behaviorism to Social Learning and Social-Cognitive Theory?",
-        "Albert Bandura (working with Dorothea and Sheila Ross)",
-        "B. F. Skinner",
-        "Edward Thorndike",
-        "John B. Watson"
+        "What major challenge to radical behaviorism was highlighted by debates over human language?",
+        "Conditioning alone struggled to explain the rapid, creative generation of novel sentences.",
+        "Animals were shown to acquire human grammar faster than infants.",
+        "Language was proven to be entirely learned through classical conditioning.",
+        "Behaviorists refused to acknowledge that humans use spoken words."
       ],
       [
-        "What did the famous Bobo doll studies (Bandura, Ross, & Ross) demonstrate?",
-        "Children can acquire new behaviors simply by observing a model, without direct reinforcement.",
-        "Children only learn aggressive behavior if they are directly rewarded for it.",
-        "Aggressive behavior is purely genetic.",
-        "Watching aggressive models reduces aggression through catharsis."
+        "What did Albert Bandura, Dorothea Ross, and Sheila Ross's \"Bobo doll\" studies demonstrate?",
+        "Children can acquire aggressive behaviors simply by observing an adult model, without direct reinforcement.",
+        "Children only imitate aggressive behavior if they are directly rewarded for it.",
+        "Watching an aggressive model reduces children's aggression through emotional catharsis.",
+        "Young children are unable to remember modeled behaviors for more than a few seconds."
       ],
       [
-        "According to Bandura’s social-cognitive theory, what four internal cognitive processes mediate between observing a behavior and performing it?",
+        "In Bandura's social-cognitive theory, what is \"vicarious reinforcement\"?",
+        "Observing a model being rewarded for a behavior, which increases the observer's likelihood of performing it",
+        "Receiving a secondary reinforcer like money instead of food",
+        "Reinforcing oneself internally after meeting a personal goal",
+        "Practicing a behavior mentally before performing it in public"
+      ],
+      [
+        "Which of the following lists Bandura's four internal cognitive processes required for observational learning?",
         "Attention, retention, reproduction, and motivation",
-        "Sensation, perception, memory, and emotion",
-        "Id, ego, superego, and defense",
-        "Stimulus, response, reinforcement, and extinction"
+        "Sensation, perception, apperception, and creative synthesis",
+        "Id, ego, superego, and reality testing",
+        "Acquisition, extinction, generalization, and discrimination"
       ],
       [
-        "In Bandura’s model, vicarious reinforcement occurs when:",
-        "A person observes a model being rewarded for a behavior, increasing the observer’s likelihood of imitating it.",
-        "A person is directly given a reward.",
-        "A behavior is extinguished.",
-        "A person punishes themselves."
+        "How did Albert Bandura define \"self-efficacy\"?",
+        "Beliefs about one's capability to execute actions needed to achieve specific goals",
+        "A person's overall sense of moral worth and unconditional self-acceptance",
+        "The innate biological drive to reach one's fullest human potential",
+        "A personality trait measuring preference for solitary versus social activities"
       ],
       [
-        "What is self-efficacy in Albert Bandura’s social-cognitive theory?",
-        "A person’s belief in their own capability to execute actions and succeed in specific situations",
-        "A measure of general intelligence",
-        "The unconscious desire for pleasure",
-        "A form of negative reinforcement"
+        "In Bandura's \"triadic reciprocal causation,\" what three factors continuously influence one another?",
+        "Personal factors, behavior, and environment",
+        "Id, ego, and superego",
+        "Genetics, brain chemistry, and early childhood trauma",
+        "Stimulus, reflex, and reinforcement schedule"
       ],
       [
-        "How did Bandura’s social-cognitive approach fundamentally change the behaviorist view of the learner?",
-        "It shifted psychology from a \"black box\" stimulus–response model to an active, thinking, social learner whose expectations and beliefs matter.",
-        "It turned the learner into a passive \"black box.\"",
-        "It eliminated all behavioral techniques from therapy.",
-        "It returned to Freudian drive theory."
+        "How does Bandura's distinction between \"learning\" and \"performance\" break with strict behaviorism?",
+        "People can learn a behavior through observation without immediately performing it until motivated.",
+        "Performance always occurs before any cognitive learning takes place.",
+        "Learning is impossible without direct physical reinforcement of the motor response.",
+        "Only performance can be influenced by social models, whereas learning is purely genetic."
       ],
       [
-        "Which modern, widely used psychotherapy directly merges behavioral learning principles with cognitive psychology?",
+        "Which modern clinical approach directly reflects the merger of behavioral principles and cognitive processes?",
         "Cognitive-Behavioral Therapy (CBT)",
         "Classical psychoanalysis",
-        "Analytical psychology",
-        "Phrenology"
+        "Moral treatment",
+        "Analytical psychology"
       ],
       [
-        "In clinical practice, exposure therapy—repeatedly approaching feared objects or situations under safe conditions—is rooted in:",
-        "Behavioral principles (extinction and counterconditioning)",
-        "Dream interpretation",
-        "Free association",
-        "The hierarchy of needs"
-      ],
-      [
-        "Behavioural activation for depression is an example of a modern clinical technique informed by:",
-        "Behaviorism and operant principles",
-        "Supernatural healing",
-        "Archetypal analysis",
-        "Structuralism"
-      ],
-      [
-        "Which applied field examines how the environment influences behavior and uses learning principles to teach skills or change observable behaviors?",
+        "Which applied intervention is a direct descendant of Skinner's operant conditioning?",
         "Applied Behavior Analysis (ABA)",
-        "Cognitive archaeology",
-        "Humanistic phenomenology",
-        "Ego psychology"
-      ],
-      [
-        "Behaviour modification is best defined as:",
-        "Using learning principles to change specific, observable behaviors",
-        "Using medication to alter brain chemistry",
-        "Exploring unconscious childhood memories",
-        "Using qualitative interviews to study meaning"
-      ],
-      [
-        "In educational settings, which modern practice is a direct descendant of operant conditioning?",
-        "Classroom management using systematic reinforcement",
         "Free association",
-        "The Q-sort technique",
-        "The Strange Situation test"
-      ],
-      [
-        "What is the key difference between learning and performance highlighted by observational learning research?",
-        "A person can learn a behavior cognitively by watching (attention and retention) without immediately performing it until motivated to do so.",
-        "Learning only happens when a behavior is physically performed.",
-        "Performance always precedes learning.",
-        "There is no difference between learning and performance."
-      ],
-      [
-        "Together, the biological limits of conditioning and the social-cognitive revolution signaled:",
-        "The end of strict radical behaviorism’s dominance and the return of cognition and biology to mainstream psychology",
-        "The total disappearance of behavioral techniques from psychology",
-        "A return to structuralist introspection",
-        "The rejection of empirical research"
+        "Dream interpretation",
+        "Client-centered reflection"
       ]
     ]
   },
   {
-    "title": "Existential & Humanistic Psychology — \"The Third Force\"",
+    "title": "EXISTENTIAL & HUMANISTIC PSYCHOLOGY (\"THE THIRD FORCE\")",
     "items": [
       [
-        "Why did Humanistic Psychology become known as psychology’s \"Third Force\" in the 1950s and 1960s?",
-        "It emerged as a revolt against the determinism and reductionism of the first two forces: psychoanalysis and behaviorism.",
-        "It was the third school founded in Germany.",
-        "It focused on the third stage of psychosexual development.",
-        "It was the third edition of the DSM."
+        "Why was humanistic psychology called the \"Third Force\" in the 1950s and 1960s?",
+        "It emerged as an alternative to the two dominant forces: psychoanalysis and behaviorism.",
+        "It was the third branch of behaviorism after Watson and Skinner.",
+        "It combined three European schools: structuralism, functionalism, and Gestalt.",
+        "It was founded at the third meeting of the American Psychological Association."
       ],
       [
-        "Which 1964 event formally crystallized and launched the Humanistic Psychology movement?",
+        "Which 1964 event helped formalize humanistic psychology as an organized movement?",
         "The Old Saybrook Conference",
-        "The Leipzig Conference",
-        "The Clark University Lectures",
-        "The Boulder Conference"
+        "The Leipzig Congress",
+        "The Boulder Conference",
+        "The Vienna Psychoanalytic Symposium"
       ],
       [
-        "How does Humanistic Psychology view the core nature of the human person?",
-        "As active, holistic, intentional agents capable of free will, choice, responsibility, and personal growth",
-        "As passive reactors shaped by unconscious drives or external conditioning",
-        "As purely biological machines",
-        "As blank slates"
+        "What core assumption of both psychoanalysis and behaviorism did humanistic psychologists reject?",
+        "That human behavior is strictly determined by unconscious drives or environmental conditioning",
+        "That early childhood experiences can have any impact on adult life",
+        "That psychologists should ever work in clinical or counseling settings",
+        "That emotions play a role in human decision-making"
       ],
       [
-        "Which three philosophical traditions form the primary roots of Humanistic Psychology?",
-        "Romanticism (Rousseau), phenomenology (Heidegger), and existentialism (Sartre)",
-        "Positivism, empiricism, and materialism",
-        "Scholasticism, rationalism, and dualism",
-        "Atomism, associationism, and behaviorism"
+        "Which philosophical traditions most strongly influenced humanistic psychology?",
+        "Phenomenology, existentialism, and Romanticism",
+        "Positivism and British associationism",
+        "Materialism and social Darwinism",
+        "Scholasticism and faculty psychology"
       ],
       [
-        "In Man’s Search for Meaning (1946), Viktor Frankl argued that even in the most horrific circumstances (such as Nazi concentration camps), the \"last of the human freedoms\" is:",
-        "The ability to choose one’s attitude and find meaning in any set of circumstances",
-        "The ability to escape physically",
-        "The ability to repress painful memories",
-        "The ability to condition others"
+        "Viktor Frankl's existential approach to psychology emphasizes that the primary human motivation is:",
+        "The search for meaning",
+        "The will to pleasure",
+        "The will to power",
+        "Drive reduction"
       ],
       [
-        "According to existential-humanistic thought, what is the relationship between freedom and anxiety?",
-        "Exercising freedom and living an authentic life inherently involves anxiety and responsibility.",
-        "Freedom eliminates all anxiety.",
-        "Anxiety only comes from biological disease.",
-        "Conformity produces the highest level of freedom."
+        "How did humanistic psychology's methodological preference differ from mainstream experimental psychology?",
+        "It favored idiographic, holistic, and qualitative methods over strictly nomothetic natural-science models.",
+        "It insisted on studying only laboratory animals to avoid human bias.",
+        "It relied exclusively on brain imaging and physiological measurements.",
+        "It rejected all forms of therapy in favor of mathematical modeling."
       ],
       [
-        "Humanistic psychology promoted an epistemological shift from nomothetic laws to idiographic understanding. What does idiographic mean?",
-        "Focusing on the deep, holistic understanding of the unique individual case",
-        "Generalizing universal laws across large populations",
-        "Measuring only observable reflexes",
-        "Studying only non-human animals"
+        "Why did Abraham Maslow choose to study psychologically healthy, thriving individuals?",
+        "He argued that studying only mentally ill people gives a distorted, incomplete view of human nature.",
+        "He believed mental illness was purely biological and could not be treated psychologically.",
+        "He wanted to prove that intelligence tests were unreliable predictors of success.",
+        "He lacked access to clinical patients during his academic career."
       ],
       [
-        "What major methodological contribution did Humanistic Psychology make to academic psychology?",
-        "It legitimized qualitative research methods, such as in-depth interviews, phenomenological analysis, and Rogers’s Q-sort technique.",
-        "It invented the Skinner box.",
-        "It banned all clinical research.",
-        "It introduced brain imaging."
+        "In Maslow's 1943 hierarchy of needs, what does \"prepotency\" mean?",
+        "Lower, more basic needs generally demand satisfaction before higher needs emerge strongly.",
+        "Higher needs like self-actualization must be satisfied before physiological needs matter.",
+        "All five levels of needs operate with equal intensity at every moment of life.",
+        "Only people who achieve peak experiences can satisfy their safety needs."
       ],
       [
-        "How did Abraham Maslow’s research strategy differ from that of Freud and traditional clinical psychologists?",
-        "Maslow chose to study psychologically healthy, thriving people rather than focusing solely on mental illness and pathology.",
-        "Maslow studied only laboratory animals.",
-        "Maslow rejected the study of motivation.",
-        "Maslow focused exclusively on infant attachment."
+        "According to Abraham Maslow, what is \"self-actualization\"?",
+        "Fulfilling one's unique potential and becoming everything one is capable of becoming",
+        "Achieving financial wealth and high social status",
+        "Eliminating all negative emotions through strict behavioral conditioning",
+        "Conforming completely to the expectations of one's family and culture"
       ],
       [
-        "In Maslow’s 1943 Hierarchy of Needs, what is the highest level of psychological development—becoming everything one is capable of becoming?",
-        "Self-actualization",
-        "Safety needs",
-        "Esteem needs",
-        "Physiological homeostasis"
+        "In Carl Rogers's theory, what is the \"organismic valuing process\"?",
+        "An innate internal guide that evaluates experiences based on whether they support growth and actualization",
+        "A learned checklist of cultural rules imposed by parents and teachers",
+        "A psychoanalytic defense mechanism that protects the ego from anxiety",
+        "A diagnostic tool used to measure the severity of personality disorders"
       ],
       [
-        "What does the concept of prepotency mean in Maslow’s hierarchy of needs?",
-        "Lower, more basic needs (like physiological and safety needs) generally demand satisfaction before higher needs emerge as primary motivators.",
-        "Higher needs (like self-actualization) must be met before physiological needs.",
-        "All needs are equally strong at all times.",
-        "Needs are determined by birth order."
+        "According to Carl Rogers, how do \"conditions of worth\" lead to psychological distress?",
+        "They cause people to value themselves only when meeting others' expectations, creating incongruence.",
+        "They prevent children from learning basic social norms and moral responsibility.",
+        "They eliminate the need for unconditional positive regard in adulthood.",
+        "They directly trigger classical conditioning of phobias in early childhood."
       ],
       [
-        "Carl Rogers transformed psychotherapy with Person-Centered (Client-Centered) Therapy, shifting the therapist’s role from:",
-        "An all-knowing expert/authority to a non-directive, warm, empathetic facilitator of the client’s own growth",
-        "A warm facilitator to a strict authority",
-        "A behavior modifier to a psychoanalyst",
-        "A researcher to a neurologist"
-      ],
-      [
-        "In Carl Rogers’s theory, what creates incongruence and psychological distress?",
-        "Internalizing other people’s \"conditions of worth,\" which disconnect us from our authentic organismic valuing process",
-        "Having too much free will",
-        "Unresolved anal fixation",
-        "Lack of positive reinforcement"
-      ],
-      [
-        "What are Carl Rogers’s three \"necessary and sufficient\" conditions for therapeutic change in Person-Centered Therapy?",
+        "Which three therapist attitudes did Carl Rogers identify as necessary and sufficient for therapeutic change?",
         "Genuineness (congruence), unconditional positive regard, and empathic understanding",
-        "Interpretation, free association, and transference",
-        "Attention, retention, and reproduction",
-        "Reinforcement, punishment, and extinction"
+        "Interpretation, free association, and dream analysis",
+        "Reinforcement, punishment, and systematic desensitization",
+        "Objectivity, neutrality, and diagnostic precision"
       ],
       [
-        "In his famous 1964 debate with B. F. Skinner, what was Carl Rogers’s main criticism of strict behaviorism?",
-        "Strict behaviorism ignores the individual’s inner phenomenal world—purposes, goals, values, choice, and personal meaning.",
-        "Behaviorism was too focused on dreams.",
-        "Behaviorism was too humanistic.",
-        "Behaviorism did not use animals."
+        "How does Carl Rogers's \"person-centered therapy\" redefine the role of the therapist?",
+        "As a non-directive facilitator who provides a supportive climate for the client's self-directed growth",
+        "As an authoritative medical expert who prescribes behavioral exercises",
+        "As a blank screen who interprets unconscious transference",
+        "As a strict coach who corrects irrational thoughts through logical debate"
       ],
       [
-        "Why is it important NOT to confuse the term humanistic with humane (or humanitarian)?",
-        "Behavior modification using positive reinforcement can be humane (compassionate), but it is not humanistic because it still treats humans as reactive beings controlled by external forces rather than self-purposive, autonomous agents.",
-        "They mean the exact same thing.",
-        "Humanistic psychology opposes compassion.",
-        "Humane approaches are strictly psychoanalytic."
+        "What was a central point of disagreement in the famous debates between Carl Rogers and B. F. Skinner?",
+        "Whether human freedom and subjective experience are real or illusions of environmental control",
+        "Whether dreams have latent content or are merely random neural firing",
+        "Whether intelligence is inherited or shaped by schooling",
+        "Whether hypnosis is an effective treatment for hysteria"
       ],
       [
-        "What does holism mean in the context of Gestalt and Humanistic psychology?",
-        "The assumption that wholes (such as human consciousness and personality) are more than the sum of their constituent parts",
-        "Breaking consciousness down into its smallest atoms",
-        "Treating mental illness with herbs",
-        "Focusing only on biological genes"
-      ],
-      [
-        "Which of the following is a common historical critique of Humanistic Psychology?",
-        "It offered an overly positive view of human nature, lacked rigorous scientific methodology, and minimized the valid contributions of behaviorism and psychoanalysis.",
-        "It was too deterministic and pessimistic.",
-        "It focused too heavily on laboratory experiments.",
-        "It ignored the concept of free will."
-      ],
-      [
-        "Which modern movement, championed by Martin Seligman, carries forward humanistic psychology’s focus on thriving and meaningful life while using more rigorous scientific methods?",
-        "Positive Psychology",
-        "Radical Behaviorism",
-        "Classical Psychoanalysis",
-        "Structuralism"
-      ],
-      [
-        "Both traditional Humanistic Psychology and modern Positive Psychology share the core belief that:",
-        "Mental health is more than the absence of mental illness; it involves living an engaging, meaningful, and fulfilling life.",
-        "Mental health is simply the absence of mental illness.",
-        "Human behavior is 100% determined by early childhood.",
-        "Subjective experience cannot be studied."
+        "Which modern movement, championed by Martin Seligman, carries forward humanistic psychology's focus on flourishing and strengths using empirical methods?",
+        "Positive psychology",
+        "Radical behaviorism",
+        "Ego psychology",
+        "Evolutionary psychology"
       ]
     ]
   }
