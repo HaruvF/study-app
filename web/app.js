@@ -44,7 +44,7 @@ function home(){
 }
 function setup(t){
  show('setup',back+`<em>${t<0?'Mixed quiz':'Topic '+(t+1)}</em><h1>${esc(title(t))}</h1>${stats(t)}
- <h2>How many questions?</h2><p class="muted">Random selection from ${pool(t).length} questions. Your first tap locks in your answer and shows the result.</p>
+ <h2>How many questions?</h2><p class="muted">Unseen questions and past mistakes come first. Your first tap locks in your answer and shows the result.</p>
  ${state.active?'<p>Starting a new quiz replaces your unfinished quiz. Recorded answers stay in your progress.</p>':''}
  ${[...new Set([10,Math.min(20,pool(t).length)])].map(n=>`<button class="primary" onclick="start(${t},${n})">Start ${n} questions →</button>`).join('')}`)
 }
@@ -54,7 +54,13 @@ function shuffle(a){
 }
 function choices(id){return shuffle([id,-1,-2,-3])}
 function start(t,n){
- const ids=shuffle(pool(t)).slice(0,n)
+ const priority=[],seen=[]
+ for(const id of pool(t)){
+  const result=state.last[id]
+  if(result===undefined||result===0)priority.push(id)
+  else seen.push(id)
+ }
+ const ids=shuffle(priority).concat(shuffle(seen)).slice(0,n)
  state.active={t,ids,options:ids.map(choices),answers:[],pick:null}
  save();quiz()
 }

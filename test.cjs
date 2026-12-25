@@ -76,3 +76,25 @@ for(const [index,count] of [180,105,140,240,80].entries()){
 w.openCourse(0)
 assert.equal(JSON.parse(w.localStorage['studyV2-1']).history.length,22)
 console.log('All 745 questions, subject isolation and clipboard payload passed')
+
+for(const topic of [-1,2]){
+ const quiz=load(), ids=quiz.pool(topic)
+ const [fresh,wrong,skipped]=ids
+ for(const id of ids)quiz.data.last[id]=1
+ delete quiz.data.last[fresh]
+ quiz.data.last[wrong]=0
+ quiz.data.last[skipped]=2
+ quiz.start(topic,10)
+ const selected=quiz.data.active.ids
+ assert.deepEqual(new Set(selected.slice(0,2)),new Set([fresh,wrong]))
+ assert.equal(new Set(selected).size,10)
+ for(const id of selected){
+  quiz.selectAnswer(id)
+  quiz.answer(false)
+ }
+ const next=ids.slice(10)
+ for(const id of next)delete quiz.data.last[id]
+ quiz.start(topic,10)
+ assert(quiz.data.active.ids.every(id=>next.includes(id)))
+}
+console.log('Mixed and topic priority, fallback and corrected answers passed')
