@@ -6,6 +6,12 @@ Offline Android quizzes with 745 questions in five subjects. Tap Subjects to swi
 
 Each question keeps its latest result. Accuracy is correct divided by attempted answers, excluding skips. Completed quizzes retain their individual results. All five courses use the supplied multiple-choice options and answer keys. The first tap locks the answer and shows immediate feedback. The new banks start with separate progress and history.
 
+Version 1.2 installs separately as Study Quiz. Keep Study installed to access older history. Back up the private study.jks from the v1.2 build for future updates.
+
+## Build on macOS
+
+With the release study.jks, Node, JDK 17 and Android SDK 35 with build tools 35.0.0 installed, run `./build.sh`. Set ANDROID_HOME if the SDK is outside ~/Library/Android/sdk.
+
 ## Build on Windows
 
 Install Node 24, JDK 17 and Android SDK platform 35 with build tools 35.0.0 in the standard LocalAppData location. Run PowerShell from this folder.

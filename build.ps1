@@ -20,10 +20,7 @@ try { & "$b\aapt.exe" add raw.apk classes.dex
 CheckResult } finally { Pop-Location }
 & "$b\zipalign.exe" -f 4 build/raw.apk build/aligned.apk
 CheckResult
-if (!(Test-Path study.jks)) {
- keytool -genkeypair -keystore study.jks -alias study -storepass android -keypass android -keyalg RSA -validity 10000 -dname "CN=Study Local"
- CheckResult
-}
+if (!(Test-Path study.jks)) { throw "Restore the release study.jks before building." }
 & "$b\apksigner.bat" sign --ks study.jks --ks-pass pass:android --out Study.apk build/aligned.apk
 CheckResult
 & "$b\apksigner.bat" verify --verbose Study.apk
