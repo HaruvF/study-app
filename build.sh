@@ -8,7 +8,7 @@ test -f study.jks || { echo "Restore the release study.jks before building." >&2
 mkdir -p build/classes
 node prepare.cjs
 aapt package -f -M AndroidManifest.xml -S res -A web -I "$jarfile" -F build/raw.apk
-javac --release 8 -classpath "$jarfile" -d build/classes Main.java
+javac --release 8 -classpath "$jarfile" -d build/classes Main.java StudyStore.java
 jar cf build/code.jar -C build/classes .
 d8 --min-api 24 --lib "$jarfile" --output build build/code.jar
 (cd build && aapt add raw.apk classes.dex)

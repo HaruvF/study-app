@@ -4,7 +4,7 @@
 
 Offline Android quizzes with 745 questions in five subjects. Tap Subjects to switch courses. Each has independent progress and history. Copy mistakes for AI includes only incorrect responses with both answers. Nothing is sent automatically. Install Study.apk on Android 7 or later. Keep the same signing key and package name for updates. Uninstalling or clearing app data removes progress.
 
-Each question keeps its latest result. Accuracy is correct divided by attempted answers, excluding skips. Completed quizzes retain their individual results. All five courses use the supplied multiple-choice options and answer keys. The first tap locks the answer and shows immediate feedback. The new banks start with separate progress and history.
+Each question keeps its latest result. Accuracy is correct divided by attempted answers, excluding skips. Completed quizzes retain their individual results. All five courses use the supplied multiple-choice options and answer keys. Confidence is optional by default. The new banks introduced in v1.2 have separate progress and history from v1.1.
 
 Version 1.2 installs separately as Study Quiz. Keep Study installed to access older history. Back up the private study.jks from the v1.2 build for future updates.
 
@@ -21,3 +21,18 @@ Install Node 24, JDK 17 and Android SDK platform 35 with build tools 35.0.0 in t
     node test.cjs
 
 The build generates web/bank.js from courses/ and signs Study.apk with a local development key. Keep study.jks private and backed up. Use a protected release key for distribution.
+
+## Adaptive study in v1.4
+
+Study Today draws from all subjects unless you set filters in Schedule & exams. The original 745 questions remain available through manual quizzes. Adaptive practice also includes 16 hand-written variations. Concepts → Add a variation lets each learner add their own. Settings controls profile, daily limits, length, recall before recognition, confidence and evidence thresholds. Use 1–4 for confidence and ratings, number keys for options and Enter to advance. The first choice locks in single-answer questions. Disable confidence for immediate feedback.
+
+The bundled MIT-licensed ts-fsrs 5.4.2 browser distribution runs offline with a default desired retention of 90%. Changes to retention apply to future reviews. The review record stores parameters, rating, suggestion and FSRS output. Time estimates use 45 seconds per item. Exam readiness gives equal weight to current estimated recall and demonstrated concept mastery, with zero for unscheduled cards. Early exam practice changes evidence without advancing a future FSRS date.
+
+Mastery uses latest unassisted success per variation (65%) and the last ten attempts (35%), scaled by distinct successes, sessions and days. Only primary concept assignments count. Evidence thresholds are explained in Settings. Editorial topic groupings, estimated difficulty and format tags are editable. Some concepts need additional application questions before Mastered is possible. Confidence charts use empirical accuracy with a minimum group size, without assigning probabilities to labels. Confusion pairs require repeated mapped distractors. The original banks generally contain answer keys without rationales. Learners can add explanations in the tracker.
+
+Android stores new events and versioned profile state in private SQLite storage. A revision check protects writes and each attempt has a unique submission token. Original localStorage quizzes stay readable under the first profile. Unrated history contributes to concept evidence without fabricating FSRS ratings or confidence. Profiles separate progress on a shared device without authentication or sync. Clearing app data removes all profiles.
+
+After generating the bank, run both test suites with jsdom 26 installed.
+
+    node test.cjs
+    node adaptive.test.cjs

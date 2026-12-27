@@ -1,0 +1,140 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.grid button {
+  margin: 0;
+  padding: 12px;
+}
+.ratings {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.ratings button {
+  text-align: center;
+  padding: 12px 2px;
+  font-size: 14px;
+}
+button,
+.hero,
+label,
+summary {
+  overflow-wrap: anywhere;
+}
+label {
+  display: block;
+  margin: 14px 0;
+  font-weight: 550;
+}
+input:not([type='checkbox']),
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 12px;
+  background: white;
+  border: 1px solid #9eafa4;
+}
+textarea {
+  min-height: 108px;
+}
+input[type='checkbox'] {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  accent-color: #387453;
+}
+progress {
+  accent-color: #368059;
+  width: 100%;
+  height: 12px;
+  margin: 6px 0 12px;
+}
+.hero progress {
+  accent-color: #d6f595;
+}
+.hero .plain {
+  color: white;
+  font-size: 14px;
+}
+button.chosen,
+button.choice.chosen:disabled {
+  background: #e0f1ed;
+  box-shadow: inset 0 0 0 2px #326959;
+  color: #193e35;
+}
+button.plain {
+  margin-right: 14px;
+}
+[hidden] {
+  display: none !important;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+}
+summary {
+  padding: 12px 0;
+  font-weight: 650;
+}
+details {
+  margin: 8px 0;
+}
+:focus-visible {
+  outline: 3px solid #bc731e;
+  outline-offset: 2px;
+}
+#controls {
+  padding-bottom: 18px;
+}
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #10221d;
+    color: #edf5ec;
+    color-scheme: dark;
+  }
+  button,
+  .card,
+  .num,
+  input:not([type='checkbox']),
+  select,
+  textarea {
+    background: #1c352d;
+    border-color: #456d5b;
+  }
+  small,
+  .muted,
+  .choice b {
+    color: #b4ccbe;
+  }
+  .hero,
+  .primary {
+    background: #235342;
+  }
+  .lime {
+    background: #d6f595;
+    color: #193e35;
+  }
+  .bad {
+    color: #ffab96;
+  }
+  .good {
+    color: #9fe7bc;
+  }
+  .skip {
+    color: #f8d598;
+  }
+  .choice.right,
+  .choice.wrong,
+  .choice.right b,
+  .choice.wrong b,
+  .choice.chosen b {
+    color: #193e35;
+  }
+}

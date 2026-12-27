@@ -16,9 +16,11 @@ public class Main extends Activity {
   page.getSettings().setDomStorageEnabled(true);
   page.getSettings().setAllowFileAccess(false);
   page.getSettings().setAllowContentAccess(false);
+  page.setWebChromeClient(new WebChromeClient());
   page.setWebViewClient(new WebViewClient(){
    public boolean shouldOverrideUrlLoading(WebView w,WebResourceRequest r){return true;}
   });
+  page.addJavascriptInterface(new StudyStore(getApplicationContext()),"StudyDB");
   page.addJavascriptInterface(new Object(){
    @JavascriptInterface public void copy(String text){
     runOnUiThread(()->{
