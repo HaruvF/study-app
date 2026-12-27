@@ -25,7 +25,7 @@ public class Main extends Activity {
    @JavascriptInterface public void copy(String text){
     runOnUiThread(()->{
      android.content.ClipboardManager clipboard=getSystemService(android.content.ClipboardManager.class);
-     clipboard.setPrimaryClip(android.content.ClipData.newPlainText("Study mistakes",text));
+     clipboard.setPrimaryClip(android.content.ClipData.newPlainText("Study prompt",text));
      android.widget.Toast.makeText(Main.this,"Copied for AI",android.widget.Toast.LENGTH_SHORT).show();
     });
    }

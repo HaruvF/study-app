@@ -279,8 +279,14 @@ function summaryPage(sid) {
   const weak = cs.filter((c) => c.level < 3 || c.open.length)
   const list = (xs) => esc(xs.map((c) => c.name).join(', ') || 'None')
   const mistakes = a.filter((e) => !e.ok)
-  const next = weak.find((c) => plan(M, c.qs, 'target').length)
-  const scheduled = plan(M, filtered()).length
+  const focus =
+    mistakes.find((e) => e.conf >= 3 && !e.help) ||
+    mistakes[0] ||
+    a.find((e) => weak.includes(after.concepts.get(labelKey(bank[e.id])))) ||
+    a[0] ||
+    events[0]
+  const concept = M.concepts.get(labelKey(bank[focus.id]))
+  const canPractice = plan(M, concept.qs, 'target').length > 0
   show(
     'summary',
     back +
@@ -290,7 +296,8 @@ function summaryPage(sid) {
  <p>Improved · ${list(improved)}</p><p>Further study · ${list(weak)}</p>
  <details><summary>Confidence calibration</summary>${metrics(a)}</details>
  ${forecastText(M, Object.values(bank))}
- ${btn('Recommended · ' + (next ? 'Practice ' + next.name : scheduled ? 'Study Today' : 'Check the next review'), next ? 'practice([' + conceptIndex(next) + '])' : 'today()', 'primary')}
+ ${btn('Recommended · Copy AI prompt for ' + concept.name, "copyConcept('" + focus.token + "',this)", 'primary')}
+ ${canPractice ? btn('Practice ' + concept.name, 'practice([' + conceptIndex(concept) + '])') : btn('Study Today', 'today()')}
  ${events[0].manual ? btn('New manual quiz', 'openCourse(' + bank[events[0].id].s + ');setup(' + events[0].topic + ')') : ''}
  ${mistakes.length ? btn('Copy mistakes for AI', "copySession('" + sid + "',this)") : ''}
  ${events
@@ -310,7 +317,22 @@ function summaryPage(sid) {
    .join('')}`,
   )
 }
-async function copySession(sid, button) {
+function copyConcept(token, button) {
+  const e = log.find((event) => event.token === token)
+  const q = bank[e.id]
+  const subject = courses[q.s]
+  const text = [
+    `I'm a university psychology student studying ${subject.name} (${subject.topics[q.t].title}). Please explain ${q.tags[0]} to me in plain language, then give a precise university-level definition.`,
+    'Question: ' + q.prompt,
+    e.skip ? 'I skipped this question.' : 'My response: ' + e.answer,
+    'Answer key: ' + correctText(q),
+    q.why && 'Course explanation: ' + q.why,
+    'Walk me through the reasoning behind the key. If my response was wrong, explain the distinction I missed. Give me a new example and a contrasting non-example.',
+    'Finish with one unfamiliar application question. Wait for my answer before giving feedback.',
+  ].filter(Boolean).join('\n\n')
+  return copyReviewText(text, button)
+}
+function copySession(sid, button) {
   const text = [
     'Explain each error and give a memory tip.',
     ...log
@@ -320,9 +342,20 @@ async function copySession(sid, button) {
           bank[e.id].prompt + '\nMy answer: ' + e.answer + '\nCorrect answer: ' + correctText(bank[e.id]),
       ),
   ].join('\n\n')
-  if (window.StudyClipboard) window.StudyClipboard.copy(text)
-  else await navigator.clipboard.writeText(text)
-  button.textContent = 'Copied ✓'
+  return copyReviewText(text, button)
+}
+async function copyReviewText(text, button) {
+  try {
+    if (window.StudyClipboard) window.StudyClipboard.copy(text)
+    else await navigator.clipboard.writeText(text)
+    button.textContent = 'Copied ✓ Paste into AI'
+  } catch {
+    const area = document.createElement('textarea')
+    area.setAttribute('aria-label', 'Copy this text manually')
+    area.value = text
+    button.replaceWith(area)
+    area.select()
+  }
 }
 
 function variation(i) {
