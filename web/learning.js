@@ -287,6 +287,7 @@ function plan(m, qs, mode = 'today', days = Infinity) {
   const urgent = due.filter((x) => day(x.due) < day(now)).length
   take(due, due.length >= limit ? limit : Math.max(urgent, Math.ceil(limit / 3)))
   const pool = candidates.filter((x) => x.due > now && (!x.card || mode !== 'today'))
+  if (opt.adapt !== false) pool.sort((a, b) => priorityDistance(a) - priorityDistance(b))
   const quota = (n) => Math.max(1, Math.round((limit * n) / 30))
   const weak = pool.filter((x) => x.c.events.length && x.c.level < 3).sort((a, b) => a.c.score - b.c.score)
   if (mode === 'interleave') {
@@ -318,6 +319,11 @@ function plan(m, qs, mode = 'today', days = Infinity) {
       pool.filter((x) => x.issue).sort((a, b) => b.issue - a.issue),
       quota(5),
     )
+    if (opt.adapt !== false)
+      take(
+        pool.filter((x) => x.c.events.at(-1)?.reason && priorityDistance(x) <= 0),
+        quota(3),
+      )
     take(weak, quota(5))
     if (mode === 'exam') take(due)
     if (mode === 'exam')

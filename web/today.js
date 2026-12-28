@@ -49,6 +49,9 @@ function studyHome() {
  <small>${esc(name)}${scope.t === '' ? '' : ' · Topic ' + (+scope.t + 1)}${scope.d === '' ? '' : ' · ' + levels[scope.d]}</small>${dailyButton()}
  <div class="row">${btn('Schedule & exams', 'today()', 'plain')}${btn('Settings', 'settings()', 'plain')}</div></section>
  <div class="grid">${btn('Concepts', 'dashboard()')}${btn('Confidence', 'analytics()')}${btn('Misconceptions', 'tracker()')}${btn('Sessions', 'archive()')}</div>
+ ${btn('Study tools · exams, practice & insights', 'toolsPage()')}
+ ${profile.mock ? btn('Resume timed exam', 'examSetup()', 'primary') : ''}
+ ${backupReminder()}
  ${profile.sessions[manual] ? btn('Resume manual quiz', "resumeStudy('" + manual + "')", 'primary') : ''}`
 }
 function launch(mode, index) {
@@ -88,7 +91,7 @@ function today() {
  ${forecastText(M, qs)}
  <p>Backlog after next plan · ${f.due - ids.filter((id) => M.cards[id] && +M.cards[id].due <= M.now).length} due</p>
  <small>Due reviews come first. Unscheduled practice has a one-day cooldown. Daily limits reset at local midnight.</small>
- <h2>Exam preparation</h2>${profile.exams.map(examCard).join('')}
+ ${btn('Timed exam simulation', 'examSetup()')}<h2>Exam preparation</h2>${profile.exams.map(examCard).join('')}
  <form onsubmit="addExam();return false"><label>Exam name<input id="examName" required maxlength="80"></label>
  <label>Exam date<input type="date" id="date" required min="${dateInput(Date.now())}"></label>
  ${filters('exam', { s: profile.filter.s, t: profile.filter.t })}<button class="primary">Add exam</button></form>`,
@@ -158,18 +161,21 @@ function settings() {
    ['Required', 'Optional', 'Disabled'].map((x) => [x, x]),
    profile.opt.confidence,
  )}
- <label><input type="checkbox" id="recall" ${profile.opt.recall ? 'checked' : ''}> Recall before recognition</label>
+ <label><input type="checkbox" id="adapt" ${profile.opt.adapt !== false ? 'checked' : ''}> Adapt challenge to mastery and mistake reasons</label>
+ <label><input type="checkbox" id="recall"  ${profile.opt.recall ? 'checked' : ''}> Recall before recognition</label>
  <p><small>Use number keys for choices, confidence and ratings. Enter confirms or advances. Disabled confidence restores immediate feedback.</small></p>
  <details><summary>Mastery and evidence thresholds</summary>${Object.keys(ranges).slice(4).map(setting).join('')}
  <p>Score uses 65% latest success per question and 35% success over the last ten attempts. Evidence scales this from 40% to 100% as distinct successes, sessions and days accumulate. Guesses, assisted answers and Again do not count as successful recalls.</p>
  <p>Mastered also needs successful application, delayed recall and two difficulties when available. Maintained requires another day and at least 14 days or twice the minimum span.</p></details>
  <button class="primary">Save settings</button></form>
+ ${btn('Backup & restore', 'backups()')}
  ${btn('Manage question concepts', 'manage()')}`,
   )
 }
 function updateSettings() {
   for (const id of Object.keys(ranges)) profile.opt[id] = Number(field(id))
   profile.opt.confidence = field('policy')
+  profile.opt.adapt = document.getElementById('adapt').checked
   profile.opt.recall = document.getElementById('recall').checked
   if (commit()) today()
 }

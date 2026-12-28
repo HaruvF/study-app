@@ -71,21 +71,24 @@ function loadProfile() {
 }
 function commit(event) {
   const rev = profile.rev
-  profile.rev++
-  if (event) event.seq = profile.rev
+  const rows = Array.isArray(event) ? event : event ? [event] : []
+  profile.rev += Math.max(rows.length, 1)
+  rows.forEach((row, i) => (row.seq = rev + i + 1))
   try {
     const db = window.StudyDB
     if (db) {
       if (
-        !db.commit(
-          user,
-          rev,
-          JSON.stringify({ profile }),
-          event?.token || '',
-          event?.id || '',
-          event?.time || 0,
-          JSON.stringify(event || {}),
-        )
+        Array.isArray(event)
+          ? !db.batch(user, rev, JSON.stringify({ profile }), JSON.stringify(rows))
+          : !db.commit(
+              user,
+              rev,
+              JSON.stringify({ profile }),
+              event?.token || '',
+              event?.id || '',
+              event?.time || 0,
+              JSON.stringify(event || {}),
+            )
       )
         throw Error('Stale revision')
     } else {
@@ -93,7 +96,7 @@ function commit(event) {
         old = JSON.parse(localStorage.getItem(k))
       if ((old?.profile.rev || 0) !== rev) throw Error('Stale revision')
       const events = old?.events || []
-      if (event) events.push(event)
+      events.push(...rows)
       localStorage.setItem(k, JSON.stringify({ profile, events }))
     }
   } catch (error) {
@@ -105,7 +108,7 @@ function commit(event) {
     return false
   }
   if (event) {
-    log.push(event)
+    log.push(...rows)
     refresh()
   }
   return true

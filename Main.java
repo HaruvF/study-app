@@ -4,6 +4,7 @@ import android.os.Bundle;
 import android.webkit.*;
 public class Main extends Activity {
  WebView page;
+ StudyFiles files;
  public void onCreate(Bundle b){
   super.onCreate(b);
   page=new WebView(this);
@@ -20,6 +21,8 @@ public class Main extends Activity {
   page.setWebViewClient(new WebViewClient(){
    public boolean shouldOverrideUrlLoading(WebView w,WebResourceRequest r){return true;}
   });
+  files=new StudyFiles(this,page);
+  page.addJavascriptInterface(files,"StudyFiles");
   page.addJavascriptInterface(new StudyStore(getApplicationContext()),"StudyDB");
   page.addJavascriptInterface(new Object(){
    @JavascriptInterface public void copy(String text){
@@ -32,6 +35,11 @@ public class Main extends Activity {
   },"StudyClipboard");
   page.loadUrl("file:///android_asset/index.html");
  }
+ protected void onActivityResult(int code,int result,android.content.Intent intent){
+  super.onActivityResult(code,result,intent);
+  if(files!=null)files.result(code,result,intent);
+ }
+ protected void onDestroy(){if(files!=null)files.close();super.onDestroy();}
  public void onBackPressed(){
   page.evaluateJavascript("window.goBack && goBack()",r->{if(!"true".equals(r)) moveTaskToBack(true);});
  }

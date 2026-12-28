@@ -9,7 +9,7 @@ node prepare.cjs
 CheckResult
 & "$b\aapt.exe" package -f -M AndroidManifest.xml -S res -A web -I $jar -F build/raw.apk
 CheckResult
-javac --release 8 -classpath $jar -d build/classes Main.java StudyStore.java
+javac --release 8 -classpath $jar -d build/classes Main.java StudyStore.java StudyFiles.java
 CheckResult
 jar cf build/code.jar -C build/classes .
 CheckResult

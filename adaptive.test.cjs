@@ -387,3 +387,216 @@ w.finishStep(false)
 click(recommendation)
 assert.match(promptText, /runner stretches/)
 console.log('AI recommendation clipboard, correct answers and skipped sessions passed')
+
+w = browser()
+w.toolsPage()
+assert.match(text(), /Exam simulation/)
+one('2.x1')
+w.eliminate(3)
+w.eliminate(2)
+w.pick(2)
+assert(!step().locked)
+w.pick(1)
+w.judge(4)
+w.recordReason('2')
+w.finishStep(false)
+assert.equal(run('log.at(-1).reason'), 2)
+assert.equal(run('log.at(-1).out.length'), 2)
+w.patterns()
+assert.match(text(), /Confused concepts/)
+assert.match(text(), /Two choices left/)
+w.heatmap()
+assert.match(text(), /Negative reinforcement/)
+const nrIndex = run('conceptIndex(M.concepts.get(labelKey(bank["2.x1"])))')
+w.conceptPage(nrIndex)
+assert.match(text(), /Memory decay/)
+w.teach(nrIndex)
+w.draft('A consequence is removed and the behavior increases.')
+w.lockFree()
+w.judge(3)
+assert.match(text(), /I gave a new example/)
+w.checkIdea(0, true)
+w.StudyClipboard = { copy: (v) => (promptText = v) }
+click('[onclick^="gradePrompt"]')
+assert.match(promptText, /A consequence is removed/)
+w.selfMark(true)
+w.finishStep(false)
+assert.equal(run('log.at(-1).format'), 'Explain')
+assert.equal(run('log.at(-1).checks[0]'), true)
+w.contrasts()
+w.pairDrill(0)
+assert.equal(run('running().ids.length'), 2)
+for (let i = 0; i < 2; i++) {
+  w.pick(run('current().correct[0]'))
+  w.judge(3)
+  w.finishStep(false)
+}
+assert.equal(run('log.at(-1).ok'), true)
+assert.equal(run("priorityDistance({q:{format:'Comparison'},c:{level:1,events:[{reason:2}]}})"), -2)
+w.authorPage(nrIndex)
+click('[onclick^="generationPrompt"]')
+assert.match(promptText, /Negative reinforcement/)
+const generated = {
+  source: run('sources(conceptAt(' + nrIndex + '))[0].id'),
+  prompt: 'What process increases a response by removing a stimulus?',
+  options: ['A', 'B', 'C', 'D'],
+  correct: 1,
+  explanations: ['a', 'b', 'c', 'd'],
+}
+const paste = (rows) => {
+  w.document.getElementById('generated').value = JSON.stringify(rows)
+  w.previewPractice()
+}
+paste([generated, generated])
+assert.match(text(), /duplicate prompt/)
+paste([{ ...generated, correct: 7 }])
+assert.match(text(), /correct index/)
+paste([{ ...generated, source: 'unknown' }])
+assert.match(text(), /Use an ID/)
+paste([generated])
+assert.equal(run('Object.keys(profile.custom||{}).length'), 0)
+click('.approve')
+w.approvePractice()
+assert.equal(run('Object.values(profile.custom)[0].correct[0]'), 1)
+click('button.primary')
+w.pick(1)
+w.judge(3)
+w.finishStep(false)
+assert.equal(run('log.at(-1).ok'), true)
+console.log(
+  'Mistake reasons, elimination, analytics, decay, explain-back, contrasts and reviewed imports passed',
+)
+
+w.examSetup(2)
+w.document.getElementById('amount').value = '6'
+const weights = w.document.querySelectorAll('.weight')
+weights.forEach((x, i) => (x.value = i === 0 ? 2 : i === 1 ? 1 : 0))
+w.startMock()
+assert.equal(run('profile.mock.rows.filter(r=>bank[r.id].t===0).length'), 4)
+assert.equal(run('new Set(profile.mock.rows.map(r=>r.id)).size'), 6)
+let keyIndex = run('bank[profile.mock.rows[0].id].correct[0]')
+w.mockEdit('pick', 99)
+assert.equal(run('profile.mock.rows[0].pick'), undefined)
+w.mockEdit('pick', run('profile.mock.rows[0].order').find((v) => v !== keyIndex))
+w.mockEdit('flag')
+w.mockEdit('pick', keyIndex)
+assert(!text().includes('Correct answer'))
+w.mockEdit('go', 1)
+w.returnHome()
+w = browser({ ...w.localStorage })
+w.examSetup()
+assert.equal(run('profile.mock.k'), 1)
+assert(run('profile.mock.rows[0].flag'))
+w.mockEdit('pick', run('bank[profile.mock.rows[1].id].correct[0]'))
+const numBefore = run('log.length')
+w.submitMock()
+assert.equal(run('log.length'), numBefore + 6)
+assert.match(text(), /1 gained/)
+assert.match(text(), /2 \/ 6/)
+assert(run('log.slice(-6).every(e=>!e.rating)'))
+w.examSetup(0)
+w.startMock()
+run('profile.mock.until=Date.now()-1')
+w.mockTick()
+assert.equal(run('profile.mock'), undefined)
+assert.match(text(), /Exam score/)
+console.log('Exam weights, saved flags, answer changes, withheld feedback and timeout passed')
+
+one('2.x2')
+w.pick(1)
+w.returnHome()
+const savedBackup = w.backupJSON()
+assert.throws(() => w.validateBackup('{"schema":"bad"}'))
+const invalid = JSON.parse(savedBackup)
+invalid.learners[0].events[0].token = "' onclick='bad"
+assert.throws(() => w.validateBackup(JSON.stringify(invalid)))
+w.validateBackup(savedBackup)
+w.previewRestore(savedBackup)
+assert.match(text(), /Restore as new profiles/)
+const rowsBefore = run('log.length')
+w.restoreBackup()
+assert.equal(run('user'), '1')
+assert.equal(run('log.length'), rowsBefore)
+assert.equal(run('Object.keys(profile.custom).length'), 1)
+w.resumeStudy('adaptive')
+assert.equal(step().locked, true)
+w.judge(2)
+w.finishStep(false)
+w.changeUser(0)
+assert.equal(run('log.length'), rowsBefore)
+assert(run('profile.sessions.adaptive'))
+console.log('Backup format validation, separate restore and paused session recovery passed')
+
+// Exercise the native bridge contract as well as the localStorage fallback.
+const nativeStore = {
+  profiles: new Map(),
+  rows: new Map(),
+  profile(id) {
+    return this.profiles.get(id) || 'null'
+  },
+  page(id, after, through) {
+    return JSON.stringify((this.rows.get(id) || []).filter((e) => e.seq > after && e.seq <= through))
+  },
+  commit(id, rev, data, token, q, time, event) {
+    return this.batch(id, rev, data, token ? '[' + event + ']' : '[]')
+  },
+  batch(id, rev, data, raw) {
+    if ((JSON.parse(this.profile(id))?.profile.rev || 0) !== rev) return false
+    const batch = JSON.parse(raw)
+    assert.equal(JSON.parse(data).profile.rev, rev + Math.max(1, batch.length))
+    this.profiles.set(id, data)
+    this.rows.set(id, [...(this.rows.get(id) || []), ...batch])
+    return true
+  },
+}
+w = browser(
+  {
+    'studyV2-1': JSON.stringify({ last: { 0: 1 }, history: [{ ids: [0], answers: [0], date: base, t: 0 }] }),
+  },
+  nativeStore,
+)
+let weeklyFile = ''
+w.StudyFiles = {
+  enabled: () => true,
+  weekly: (json) => {
+    weeklyFile = json
+  },
+}
+w.returnHome()
+assert.equal(JSON.parse(weeklyFile).learners[0].legacy[0].history.length, 1)
+w.backupResult('weekly')
+assert(w.localStorage.lastBackup)
+w.examSetup(2)
+w.document.getElementById('amount').value = '3'
+w.startMock()
+w.mockEdit('pick', 0)
+w.submitMock()
+assert.equal(nativeStore.rows.get('0').length, 3)
+w.settings()
+w.document.getElementById('name').value = 'Second learner'
+w.newUser()
+one('2.x1')
+w.pick(0)
+w.judge(3)
+w.finishStep(false)
+w.patterns()
+const goal = w.document.getElementById('goal')
+goal.value = '4'
+goal.dispatchEvent(new w.Event('change'))
+assert.equal(run('profile.weeklyGoal'), 4)
+const allProfiles = w.backupJSON()
+w.previewRestore(allProfiles)
+w.restoreBackup()
+assert.equal(run('user'), '2')
+assert.equal(run('log.length'), 4)
+w.changeUser(3)
+assert.equal(run('log.length'), 1)
+assert.equal(run('profile.weeklyGoal'), 4)
+assert.equal(run('M.cards["2.x1"].reps'), 1)
+w.authorPage()
+w.StudyClipboard = { copy: (value) => (promptText = value) }
+w.generationPrompt(w.document.querySelector('button.primary'))
+assert.equal(JSON.parse(promptText.split('Material: ')[1]).length, 3)
+console.log(
+  'Native batch contract, weekly export, multi-profile restore, legacy data, goals and generation prompt passed',
+)

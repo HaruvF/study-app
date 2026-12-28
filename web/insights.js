@@ -142,9 +142,13 @@ function conceptPage(i) {
  <section class="hero"><em>${stages[c.level]} · ${pct(c.score)} mastery</em><h2>${c.unique} / ${primary.length} distinct attempted</h2>
  <p>${c.events.length} attempts · ${c.days} successful days · ${c.sessions} successful sessions</p><small>Evidence · ${pct(c.evidence)} · ${c.due} due</small>
  ${btn('Practice this concept', 'practice([' + i + '])', 'lime')}</section>
+ ${decay(c)}
+ ${btn('Explain it back', 'teach(' + i + ')')}${btn('Copy tutoring prompt', 'tutor(' + i + ',this)')}
+ ${btn('Generate more practice', 'authorPage(' + i + ')')}
  ${btn('Add a variation', 'variation(' + i + ')')}
  ${btn('Interleave this chapter', 'practice([' + related.join(',') + '])')}
  <p>First attempts · ${pct(c.first)} · Latest ten · ${pct(c.recent)} · Unseen · ${pct(c.unseen)}</p>
+ <p>Next challenge · ${skills[c.level]}</p>
  <p>Last successful recall · ${c.last ? when(c.last) : 'None dated'}</p>
  <p>Successful formats · ${c.kinds.join(', ') || 'None'}<br>Difficulty · ${c.diff.map((d) => levels[d]).join(', ') || 'None'}</p>
  <small>Only primary assignments earn evidence. Secondary assignments expand practice. ${!c.applied ? 'Application evidence still needed.' : ''} ${!c.varied ? 'Try another difficulty.' : ''}</small>
@@ -291,7 +295,8 @@ function summaryPage(sid) {
     'summary',
     back +
       `<h1>Session review</h1><section class="hero"><em>${a.length} answered · ${events.length - a.length} skipped</em>
- <div class="big">${pct(ratio(a))}</div><p>First ever on these items · ${pct(ratio(first))}<br>Previously unseen · ${pct(ratio(fresh))} (n=${fresh.length})</p></section>
+ <div class="big">${pct(ratio(events[0].mode === 'simulation' ? events : a))}</div><p>First ever on these items · ${pct(ratio(first))}<br>Previously unseen · ${pct(ratio(fresh))} (n=${fresh.length})</p></section>
+ ${events[0].mode === 'simulation' ? examAnalysis(events) : ''}
  <p>New misconceptions · ${issues.filter((i) => i.first.sid === sid).length} · Resolved · ${issues.filter((i) => i.resolved?.sid === sid).length}</p>
  <p>Improved · ${list(improved)}</p><p>Further study · ${list(weak)}</p>
  <details><summary>Confidence calibration</summary>${metrics(a)}</details>
@@ -305,12 +310,16 @@ function summaryPage(sid) {
      const q = bank[e.id],
        card = e.card
      return `<article class="card"><em>${e.skip ? 'Skipped' : e.ok ? 'Correct' : 'Incorrect'} · ${confidence[e.conf]}</em>
-  <p>${esc(q.prompt)}</p><p>Your answer — ${esc(e.answer)}</p><p class="good">Correct — ${esc(correctText(q))}</p>
+  <p>${esc(q.prompt)}</p><p>Your answer — ${esc(e.answer)}</p>
+ ${e.reason ? '<p>' + errorKinds[e.reason] + '</p>' : ''}
+ ${e.out?.length ? '<small>Eliminated · ' + esc(e.out.map((i) => q.options[i]).join(' · ')) + '</small>' : ''}<p class="good">Correct — ${esc(correctText(q))}</p>
   <p>${esc(q.why || '')}</p>
+  ${e.mode === 'teach' ? '<p>Checklist · ' + (e.checks || []).filter(Boolean).length + ' / 4</p>' : ''}
+  ${e.flag ? '<p>★ Flagged for review</p>' : ''}
   ${
     e.skip
       ? ''
-      : `<small>${e.help ? 'Assisted · ' : ''}${ratings[e.chosen]} · ${e.practiceOnly ? 'Extra exam practice' : when(card?.due)}</small>
+      : `<small>${e.help ? 'Assisted · ' : ''}${ratings[e.chosen || 0]} · ${e.mode === 'simulation' ? 'Exam simulation' : e.practiceOnly ? 'Extra exam practice' : when(card?.due)}</small>
   <details><summary>Review record</summary><pre>${esc(JSON.stringify(e, null, 2))}</pre></details>`
   }</article>`
    })
@@ -329,7 +338,9 @@ function copyConcept(token, button) {
     q.why && 'Course explanation: ' + q.why,
     'Walk me through the reasoning behind the key. If my response was wrong, explain the distinction I missed. Give me a new example and a contrasting non-example.',
     'Finish with one unfamiliar application question. Wait for my answer before giving feedback.',
-  ].filter(Boolean).join('\n\n')
+  ]
+    .filter(Boolean)
+    .join('\n\n')
   return copyReviewText(text, button)
 }
 function copySession(sid, button) {
@@ -413,7 +424,7 @@ function saveVariation(i) {
     (!['Explain', 'Recall'].includes(format) && options.length <= count)
   )
     return invalid('Use up to eight distinct options and include at least one incorrect choice.')
-  const id = s + '.xlocal' + profile.rev
+  const id = variationId(s, 'local')
   profile.custom ??= {}
   profile.custom[id] = {
     id,

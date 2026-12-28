@@ -1,6 +1,9 @@
 let slot = 'adaptive'
 const running = () => profile.sessions[slot]
-const current = () => bank[running().ids[running().k]]
+const current = () => {
+  const q = bank[running().ids[running().k]]
+  return running().mode === 'teach' ? explanationCard(q, running().teachName) : q
+}
 const field = (id) => document.getElementById(id).value
 const when = (t) => (t ? new Date(t).toLocaleString() : 'Unknown date')
 const correctText = (q) => q.correct.map((i) => q.options[i]).join(' · ')
@@ -8,9 +11,13 @@ const enough = (a, opt = profile.opt) => a.length >= opt.sample
 const btn = (name, action, cls = '') =>
   `<button class="${cls}" onclick="${action}">${esc(String(name))}</button>`
 function returnHome() {
+  if (screen === 'learning' || screen === 'mock') {
+    accountTime()
+    if (!commit()) return
+  }
   openCourse(courses.indexOf(course))
 }
-function begin(ids, mode, topic = -1) {
+function begin(ids, mode, topic = -1, teachName) {
   const manual = mode === 'manual'
   slot = manual ? 'manual' + courses.indexOf(course) : 'adaptive'
   if (!ids.length)
@@ -23,7 +30,7 @@ function begin(ids, mode, topic = -1) {
   if (running() && !confirm('Replace the paused session? Submitted answers will stay in your history.'))
     return
   const sid = Date.now() + '-' + Math.random().toString(36).slice(2)
-  profile.sessions[slot] = { sid, ids, k: 0, mode, topic, manual }
+  profile.sessions[slot] = { sid, ids, k: 0, mode, topic, manual, teachName }
   resetStep()
   if (commit()) studyQuestion()
 }
@@ -45,6 +52,7 @@ function resumeStudy(key) {
   if (running()) studyQuestion()
 }
 function studyQuestion() {
+  accountTime()
   const a = running(),
     q = current(),
     s = a.step
@@ -62,18 +70,20 @@ function studyQuestion() {
       : btn('Lock answer', 'lockFree()', 'primary')
   } else if (free) content += '<p>Your response — ' + esc(s.text || 'Solution requested') + '</p>'
   else {
-    if (s.text) content += '<small>Recall — ' + esc(s.text) + '</small>'
+    if (s.text && (q.pair == null || s.locked)) content += '<small>Recall — ' + esc(s.text) + '</small>'
     if (multi) content += '<p>Select all that apply.</p>'
     content += s.order
       .map((i, n) => {
         const on = s.picks.includes(i),
           right = q.correct.includes(i)
         const cls = s.revealed ? (right ? 'right' : on ? 'wrong' : '') : on ? 'chosen' : ''
-        return `<button class="choice ${cls}" aria-pressed="${on}" ${s.locked ? 'disabled' : ''} onclick="pick(${i})"><b>${'ABCDEFGH'[n]}</b><span>${esc(q.options[i])}</span></button>`
+        return `<div class="optionRow"><button class="choice ${cls} ${s.out?.includes(i) && !s.revealed ? 'struck' : ''}" aria-pressed="${on}" ${s.locked ? 'disabled' : ''} onclick="pick(${i})"><b>${'ABCDEFGH'[n]}</b><span>${esc(q.options[i])}</span></button>${s.locked ? '' : eliminateButton(s, i, n)}</div>`
       })
       .join('')
     if (multi && !s.locked) content += btn('Lock selections', 'lockStep()', 'primary')
   }
+  if (q.pair != null && !s.locked && !s.hidden)
+    content += `<label>What distinguishes these cases? (optional)<textarea maxlength="700" oninput="draft(this.value)">${esc(s.text)}</textarea></label>`
   if (!s.locked) {
     content += `<label><input type="checkbox" onchange="assisted(this.checked)" ${s.help ? 'checked' : ''}> I used substantial help</label>`
     content +=
@@ -94,12 +104,23 @@ function studyQuestion() {
     content += `<section id="controls" role="status"><p class="good">Correct answer — ${esc(correctText(q))}</p><p>${esc(q.why || '')}</p>`
     if (s.ok == null)
       content +=
+        rubric(q, s) +
         '<p>Compare your explanation with the model answer.</p><div class="grid">' +
         btn('Missed key points', 'selfMark(false)') +
         btn('Matched', 'selfMark(true)') +
         '</div>'
     else
       content += `<strong class="${s.ok ? 'good' : 'bad'}">${s.ok ? 'Correct!' : 'Incorrect'} · ${s.help ? 'Assisted' : classify(s)}</strong>
+  ${!s.ok ? selectBox('reason', 'What went wrong? · optional', optionsFor(errorKinds), s.reason || 0, 'recordReason(this.value)') : ''}
+  <p id="advice" role="status">${advice[s.reason] || ''}</p>
+  ${
+    q.reasons
+      ? s.picks
+          .filter((i) => !q.correct.includes(i))
+          .map((i) => '<p>' + esc(q.reasons[i]) + '</p>')
+          .join('')
+      : ''
+  }
   <p><small>Suggested · ${ratings[s.suggestion]} — adjust if needed</small></p>
   <div class="grid ratings">${ratings
     .slice(1)
@@ -109,7 +130,8 @@ function studyQuestion() {
     content += '</section>'
   }
   show('learning', content)
-  if (multi && s.picks.length && !s.locked) window.scrollTo(0, scroll)
+  startClock()
+  if ((s.out?.length || (multi && s.picks.length)) && !s.locked) window.scrollTo(0, scroll)
   document.getElementById('controls')?.scrollIntoView?.({ block: 'nearest' })
 }
 function draft(value) {
@@ -129,7 +151,7 @@ function revealChoices() {
 }
 function pick(i) {
   const s = running().step
-  if (s.locked || s.hidden) return
+  if (s.locked || s.hidden || s.out?.includes(i)) return
   if (current().format === 'Multi-select') {
     s.picks = s.picks.includes(i) ? s.picks.filter((v) => v !== i) : [...s.picks, i]
     redraw()
@@ -143,7 +165,8 @@ function lockFree() {
 }
 function lockStep() {
   const s = running().step
-  if (s.locked || (!s.picks.length && !s.text.trim())) return
+  if (s.locked || (!s.picks.length && (!['Recall', 'Explain'].includes(current().format) || !s.text.trim())))
+    return
   s.locked = true
   if (s.policy === 'Disabled') judge(0)
   else redraw()
@@ -193,6 +216,7 @@ function finishStep(skip) {
     q = current(),
     id = q.id
   if (skip ? s.locked : s.ok == null) return
+  accountTime()
   const time = Date.now(),
     prev = M.cards[id]
   const early = a.mode === 'exam' && prev && +prev.due > time
@@ -223,6 +247,10 @@ function finishStep(skip) {
     explanation: q.why || '',
     answer: skip ? '' : answer,
     picks: s.picks,
+    ms: s.ms || 0,
+    out: s.out || [],
+    reason: s.reason || 0,
+    checks: s.checks,
     notes: s.text,
     conf: s.conf || 0,
     help: s.help,

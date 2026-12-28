@@ -36,3 +36,14 @@ After generating the bank, run both test suites with jsdom 26 installed.
 
     node test.cjs
     node adaptive.test.cjs
+
+## Study tools in v1.6
+
+Open Study tools on the course screen. The existing manual quizzes and Study Today remain available.
+
+- **Exam simulation** draws single-answer questions by subject and relative topic weights, preferring unseen questions within a topic. The clock continues outside the app. On return after expiry the app grades saved answers before allowing changes. Unanswered questions count as missed. The report includes topic scores, flags and answer changes. Simulations provide concept evidence without generating FSRS ratings.
+- **Explain it back** asks for an explanation and an example before revealing a checklist. You can copy a feedback prompt. **Confusable concepts** adds eight pairs with 16 comparison cases.
+- **Generate & import practice** copies material and recent errors for a chosen concept or the three weakest concepts. Paste the prompt into your preferred AI chat. Paste its JSON reply back into the app, compare each item with its source and check only the ones you approve. Validation checks structure, source IDs and normalized duplicate prompts. Human review is needed for factual accuracy and near duplicates.
+- Use × to eliminate an option and ↶ to restore it. After an error, optionally select a reason. Study Today favors the closest available challenge from recognition through explanation, with extra attention to reported gaps. Turn this preference off in Settings. Due reviews retain priority.
+- **Knowledge gaps** links each concept to practice, a tutoring prompt and a projected recall curve. **Learning patterns** includes study time, mistake breakdowns, answer changes, application performance, streaks and a weekly active-days goal. Timing and elimination data begin with this version.
+- **Backup & restore** exports all local profiles, notes, sessions and study records to one unencrypted JSON file. Keep it private. Restore trusted files only (up to 32 MiB on Android). Restores add profiles without replacing existing ones. Choose a folder to enable weekly dated exports when the app returns to the home screen after seven days. It does not run in the background or delete old backups.
