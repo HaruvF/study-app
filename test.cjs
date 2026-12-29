@@ -98,3 +98,44 @@ for(const topic of [-1,2]){
  assert(quiz.data.active.ids.every(id=>next.includes(id)))
 }
 console.log('Mixed and topic priority, fallback and corrected answers passed')
+
+{
+ const q=load()
+ assert(q.document.querySelector('[onclick="courseMistakes()"]'))
+ q.courseMistakes()
+ assert.equal(q.document.querySelectorAll('article').length,0)
+ assert(!q.document.querySelector('[onclick="retryCourseMistakes()"]'))
+ q.openCourse(0)
+ q.start(0,10)
+ const active=()=>JSON.parse(q.localStorage['studyV2-1']).active
+ const ids=[...active().ids]
+ const wrong0=active().options[0].find(x=>x!==ids[0])
+ const wrong1=active().options[1].find(x=>x!==ids[1])
+ const p0=q.document.querySelector('h2').textContent
+ q.selectAnswer(wrong0);q.answer(false)
+ const p1=q.document.querySelector('h2').textContent
+ q.selectAnswer(wrong1);q.answer(false)
+ const p2=q.document.querySelector('h2').textContent
+ for(const id of ids.slice(2)){q.selectAnswer(id);q.answer(false)}
+ q.home()
+ assert(q.document.querySelector('[onclick="courseMistakes()"]').textContent.includes('2 where last answer was wrong'))
+ q.courseMistakes()
+ assert.equal(q.document.querySelectorAll('article').length,2)
+ let copied=''
+ q.StudyClipboard={copy:text=>copied=text}
+ const copyBtn=q.document.querySelector('[onclick="copyCourseMistakes(this)"]')
+ assert(copyBtn)
+ q.copyCourseMistakes(copyBtn)
+ assert(copied.includes(p0)&&copied.includes(p1)&&!copied.includes(p2))
+ assert(copied.includes('My last answer:')&&copied.includes('Correct answer:'))
+ q.openCourse(1)
+ assert(q.document.querySelector('[onclick="courseMistakes()"]').textContent.includes('No incorrect questions'))
+ q.openCourse(0)
+ q.courseMistakes()
+ q.retryCourseMistakes()
+ assert.deepEqual(new Set(active().ids),new Set([ids[0],ids[1]]))
+ for(const id of [...active().ids]){q.selectAnswer(id);q.answer(false)}
+ q.home()
+ assert(q.document.querySelector('[onclick="courseMistakes()"]').textContent.includes('No incorrect questions'))
+ console.log('Standalone course incorrect questions list, retry and AI prompt passed')
+}

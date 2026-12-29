@@ -600,3 +600,55 @@ assert.equal(JSON.parse(promptText.split('Material: ')[1]).length, 3)
 console.log(
   'Native batch contract, weekly export, multi-profile restore, legacy data, goals and generation prompt passed',
 )
+
+{
+  w = browser()
+  clock(0)
+  for (let i = 0; i < 5; i++) {
+    w.openCourse(i)
+    assert(w.document.querySelector('[onclick="courseMistakes()"]'))
+  }
+  w.openCourse(0)
+  w.courseMistakes()
+  assert.equal(w.document.querySelectorAll('article').length, 0)
+  assert(!w.document.querySelector('[onclick="retryCourseMistakes()"]'))
+  assert(!w.document.querySelector('[onclick="copyCourseMistakes(this)"]'))
+  // Answer 0.0 wrong, 0.1 wrong then correct, 0.2 wrong then skipped, and 2.x1 wrong in another course
+  respond('0.0', 1, 3)
+  respond('0.1', 1, 2)
+  respond('0.1', 0, 3)
+  respond('0.2', 2, 2)
+  one('0.2')
+  w.finishStep(true)
+  respond('2.x1', 1, 3)
+  w.openCourse(0)
+  assert(w.document.querySelector('[onclick="courseMistakes()"]').textContent.includes('2 where last answer was wrong'))
+  w.courseMistakes()
+  assert.equal(w.document.querySelectorAll('article').length, 2)
+  let aiPrompt = ''
+  w.StudyClipboard = { copy: (value) => (aiPrompt = value) }
+  w.copyCourseMistakes(w.document.querySelector('[onclick="copyCourseMistakes(this)"]'))
+  assert(aiPrompt.includes(run('courses[0].name')))
+  assert(aiPrompt.includes(run('bank["0.0"].prompt')))
+  assert(aiPrompt.includes(run('bank["0.2"].prompt')))
+  assert(!aiPrompt.includes(run('bank["0.1"].prompt')))
+  assert(!aiPrompt.includes(run('bank["2.x1"].prompt')))
+  assert(aiPrompt.includes('My last answer:'))
+  assert(aiPrompt.includes('Correct answer:'))
+  w.retryCourseMistakes()
+  assert.equal(run('running().mode'), 'retry')
+  assert.deepEqual(new Set(run('running().ids')), new Set(['0.0', '0.2']))
+  for (let k = 0; k < 2; k++) {
+    w.pick(0)
+    w.judge(3)
+    w.finishStep(false)
+  }
+  w.openCourse(0)
+  assert(w.document.querySelector('[onclick="courseMistakes()"]').textContent.includes('No incorrect questions'))
+  w.openCourse(2)
+  assert(w.document.querySelector('[onclick="courseMistakes()"]').textContent.includes('1 where last answer was wrong'))
+  w.courseMistakes()
+  assert.equal(w.document.querySelectorAll('article').length, 1)
+  assert(text().includes(run('bank["2.x1"].prompt')))
+  console.log('Adaptive course incorrect questions list, skip handling, retry and AI prompt passed')
+}

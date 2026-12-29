@@ -94,7 +94,8 @@ function home() {
       JSON.parse(localStorage.getItem(key) || '{"history":[],"last":{}}'),
     )
   }
-  const a = state.active
+  const a = state.active,
+    wrong = lastIncorrect().length
   show(
     'home',
     `<header><button class="plain" onclick="subjects()">◈ &nbsp; Subjects ⌄</button><button class="plain" onclick="historyView()">History ↗</button></header>
@@ -104,6 +105,7 @@ function home() {
  <section class="hero"><svg viewBox="0 0 120 120" fill="none" stroke="#d6f595">${Array.from({ length: 13 }, (_, i) => `<ellipse cx="60" cy="60" rx="22" ry="54" transform="rotate(${i * 14} 60 60)"/>`).join('')}</svg>
  <em>Course progress</em><h2>${Object.keys(state.last).length} / ${all.length}</h2>${stats(-1)}
  <button class="lime" onclick="setup(-1)">Mixed quiz &nbsp; ↗</button></section>
+ <button class="row" onclick="courseMistakes()"><div><strong>Incorrect questions</strong><br><small>${wrong ? wrong + ' where last answer was wrong' : 'No incorrect questions right now'}</small></div>›</button>
  <div class="row"><h2>Topics</h2><small>${topics.length} topics · ${size} each</small></div>
  ${topics.map((t, i) => `<button class="row" onclick="setup(${i})"><span class="num">${String(i + 1).padStart(2, '0')}</span><div class="grow"><strong>${esc(t.title)}</strong>${stats(i)}</div>›</button>`).join('')}
  <p class="muted">Bars show the latest result for each question. Green means correct, red means wrong and yellow means skipped. Accuracy excludes skips.</p>`,
@@ -267,6 +269,123 @@ function mistakes(a) {
 }
 async function copyMistakes(i, button) {
   const text = mistakes(state.history[i])
+  try {
+    if (window.StudyClipboard) window.StudyClipboard.copy(text)
+    else await navigator.clipboard.writeText(text)
+    button.textContent = 'Copied ✓'
+  } catch {
+    const area = document.createElement('textarea')
+    area.value = text
+    button.replaceWith(area)
+    area.select()
+  }
+}
+function lastIncorrect() {
+  if (typeof M !== 'undefined' && typeof bank !== 'undefined') {
+    const s = courses.indexOf(course),
+      list = []
+    for (const q of Object.values(bank)) {
+      if (q.s !== s) continue
+      const attempts = M.byId[q.id],
+        latest = attempts?.[attempts.length - 1]
+      if (latest && !latest.ok)
+        list.push({
+          id: q.id,
+          t: q.t,
+          prompt: q.prompt,
+          answer: latest.answer || '',
+          correct: typeof correctText === 'function' ? correctText(q) : q.options[q.correct[0]],
+          why: q.why || '',
+          time: latest.time || 0,
+        })
+    }
+    return list.sort((a, b) => b.time - a.time || a.t - b.t || a.id.localeCompare(b.id))
+  }
+  const latest = new Map()
+  const quizzes = state.active ? [state.active, ...state.history] : state.history
+  for (const a of quizzes)
+    for (let k = a.answers.length - 1; k >= 0; k--) {
+      const num = a.ids[k],
+        j = a.answers[k]
+      if (j !== null && !latest.has(num)) latest.set(num, { j, time: a.date || 0 })
+    }
+  const list = []
+  for (const num of all) {
+    const rec = latest.get(num)
+    if (rec ? rec.j !== num : state.last[num] === 0)
+      list.push({
+        num,
+        t: Math.floor(num / size),
+        prompt: item(num)[0],
+        answer: rec ? option(num, rec.j) : '',
+        correct: item(num)[1],
+        why: '',
+        time: rec?.time || 0,
+      })
+  }
+  return list.sort((a, b) => b.time - a.time || a.t - b.t || a.num - b.num)
+}
+function courseMistakes() {
+  const list = lastIncorrect()
+  show(
+    'mistakes',
+    back +
+      `<em>${esc(course.name)}</em><h1>Incorrect questions</h1><p class="muted">${
+        list.length
+          ? list.length + ' question' + (list.length === 1 ? '' : 's') + ' where your last answer was wrong.'
+          : 'No questions in this course currently have an incorrect last answer.'
+      }</p>` +
+      (list.length
+        ? `<button class="primary" onclick="retryCourseMistakes()">Retry ${list.length} question${list.length === 1 ? '' : 's'} →</button>` +
+          `<button class="lime" onclick="copyCourseMistakes(this)">Copy for AI prompt</button>` +
+          list
+            .map(
+              (x, k) =>
+                `<article class="card"><em class="bad">${k + 1} · Topic ${x.t + 1}${topics[x.t] ? ' · ' + esc(topics[x.t].title) : ''}</em><p><strong>${esc(x.prompt)}</strong></p>` +
+                (x.answer ? `<p class="bad">Your last answer — ${esc(x.answer)}</p>` : '') +
+                `<p class="good">Correct answer — ${esc(x.correct)}</p>` +
+                (x.why ? `<p>${esc(x.why)}</p>` : '') +
+                `</article>`,
+            )
+            .join('') +
+          back
+        : ''),
+  )
+}
+function retryCourseMistakes() {
+  const list = lastIncorrect()
+  if (!list.length) return courseMistakes()
+  if (typeof begin === 'function') return begin(shuffle(list.map((x) => x.id)), 'retry')
+  const ids = shuffle(list.map((x) => x.num))
+  state.active = { t: -1, ids, options: ids.map(choices), answers: [], pick: null }
+  save()
+  quiz()
+}
+function courseMistakesPrompt(list) {
+  const lines = [
+    'I am studying ' +
+      course.name +
+      '. Here are the questions where my last answer was incorrect. For each question, explain why my answer is wrong, explain the correct concept clearly, and give a memory tip.',
+  ]
+  list.forEach((x, k) => {
+    lines.push(
+      [
+        k + 1 + '. [' + (topics[x.t]?.title || 'Topic ' + (x.t + 1)) + '] ' + x.prompt,
+        x.answer ? 'My last answer: ' + x.answer : '',
+        'Correct answer: ' + x.correct,
+        x.why ? 'Course explanation: ' + x.why : '',
+      ]
+        .filter(Boolean)
+        .join('\n'),
+    )
+  })
+  return lines.join('\n\n')
+}
+async function copyCourseMistakes(button) {
+  const list = lastIncorrect()
+  if (!list.length) return
+  const text = courseMistakesPrompt(list)
+  if (typeof copyReviewText === 'function') return copyReviewText(text, button)
   try {
     if (window.StudyClipboard) window.StudyClipboard.copy(text)
     else await navigator.clipboard.writeText(text)
