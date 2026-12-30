@@ -57,11 +57,16 @@ function toolsPage() {
     back +
       `<h1>Study tools</h1>
  ${btn(profile.mock ? 'Resume timed exam' : 'Exam simulation', 'examSetup()', 'primary')}
+ ${btn('48-hour pre-exam triage', 'triageSetup()')}
+ ${btn('Why is this wrong? (anti-memorization)', 'whyWrongSetup()')}
+ ${btn('Quick-match drills (brain, theorists, stages)', 'matchSetup()')}
+ ${btn('Search & starred questions (' + starredIds().length + ' ★)', 'searchPage()')}
  ${btn('Explain it back', 'teachSetup()')}
  ${btn('Confusable concepts', 'contrasts()')}
- ${btn('Generate & import practice', 'authorPage()')}
+ ${btn('Generate & import practice (or lecture notes)', 'authorPage()')}
  ${btn('Knowledge gaps & memory decay', 'heatmap()')}
  ${btn('Learning patterns & consistency', 'patterns()')}
+ ${btn('All study sessions', 'archive()')}
  ${btn('Backup & restore', 'backups()')}
  <p class="muted">Study Today adapts the challenge to your evidence. Due reviews keep priority.</p>`,
   )

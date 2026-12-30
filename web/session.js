@@ -11,6 +11,7 @@ const enough = (a, opt = profile.opt) => a.length >= opt.sample
 const btn = (name, action, cls = '') =>
   `<button class="${cls}" onclick="${action}">${esc(String(name))}</button>`
 function returnHome() {
+  if (typeof stopSpeech === 'function') stopSpeech()
   if (screen === 'learning' || screen === 'mock') {
     accountTime()
     if (!commit()) return
@@ -59,8 +60,10 @@ function studyQuestion() {
   const scroll = window.scrollY
   const free = ['Recall', 'Explain'].includes(q.format),
     multi = q.format === 'Multi-select'
-  const ready = s.locked && !s.revealed
-  let content = `<header>${btn('‹ Save & exit', 'returnHome()', 'plain')}${a.k + 1} / ${a.ids.length}</header>
+  const ready = s.locked && !s.revealed,
+    fast = Boolean(profile.opt.fastFlow),
+    starOn = typeof isStarred === 'function' && isStarred(q.id)
+  let content = `<header>${btn('‹ Save & exit', 'returnHome()', 'plain')}<div class="iconBar"><button class="iconBtn" aria-label="Read aloud" onclick="readCurrentQuestion()">🔊</button><button class="iconBtn" aria-label="Star question" aria-pressed="${starOn}" onclick="toggleStar('${q.id}',this)">${starOn ? '★' : '☆'}</button><button class="iconBtn ${fast ? 'on' : ''}" aria-label="Toggle fast flow" aria-pressed="${fast}" onclick="toggleFastFlow()">⚡</button><span>${a.k + 1} / ${a.ids.length}</span></div></header>
  <div class="track"><i style="width:${(100 * a.k) / a.ids.length}%"></i></div>
  <p><em>${esc(courses[q.s].name)} · Topic ${q.t + 1}</em></p><h2>${esc(q.prompt)}</h2>`
   if (s.hidden || (free && !s.locked)) {
@@ -111,6 +114,9 @@ function studyQuestion() {
         '</div>'
     else
       content += `<strong class="${s.ok ? 'good' : 'bad'}">${s.ok ? 'Correct!' : 'Incorrect'} · ${s.help ? 'Assisted' : classify(s)}</strong>
+  ${fast ? btn(a.k + 1 === a.ids.length ? 'See results' : 'Next question →', 'finishStep(false)', 'primary') : ''}
+  ${typeof diagramFor === 'function' ? diagramFor(q) : ''}
+  ${typeof hookBox === 'function' ? hookBox(q) : ''}
   ${!s.ok ? selectBox('reason', 'What went wrong? · optional', optionsFor(errorKinds), s.reason || 0, 'recordReason(this.value)') : ''}
   <p id="advice" role="status">${advice[s.reason] || ''}</p>
   ${
@@ -121,16 +127,27 @@ function studyQuestion() {
           .join('')
       : ''
   }
-  <p><small>Suggested · ${ratings[s.suggestion]} — adjust if needed</small></p>
+  ${
+    fast
+      ? `<details><summary>Rating · ${ratings[s.rating]} (tap to override)</summary><div class="grid ratings">${ratings
+          .slice(1)
+          .map((r, i) => btn(r, 'rate(' + (i + 1) + ')', s.rating === i + 1 ? 'chosen' : ''))
+          .join('')}</div></details>`
+      : `<p><small>Suggested · ${ratings[s.suggestion]} — adjust if needed</small></p>
   <div class="grid ratings">${ratings
     .slice(1)
     .map((r, i) => btn(r, 'rate(' + (i + 1) + ')', s.rating === i + 1 ? 'chosen' : ''))
     .join('')}</div>
   ${btn(a.k + 1 === a.ids.length ? 'See results' : 'Next question →', 'finishStep(false)', 'primary')}`
+  }`
     content += '</section>'
   }
   show('learning', content)
   startClock()
+  if (profile.opt.autoRead && !s.locked && !s.readOnce) {
+    s.readOnce = true
+    readCurrentQuestion()
+  }
   if ((s.out?.length || (multi && s.picks.length)) && !s.locked) window.scrollTo(0, scroll)
   document.getElementById('controls')?.scrollIntoView?.({ block: 'nearest' })
 }
@@ -216,6 +233,7 @@ function finishStep(skip) {
     q = current(),
     id = q.id
   if (skip ? s.locked : s.ok == null) return
+  if (typeof stopSpeech === 'function') stopSpeech()
   accountTime()
   const time = Date.now(),
     prev = M.cards[id]
@@ -273,6 +291,7 @@ function finishStep(skip) {
     resetStep()
   }
   if (!commit(event)) return
+  if (typeof syncReminder === 'function') syncReminder()
   if (event.end) summaryPage(a.sid)
   else studyQuestion()
 }

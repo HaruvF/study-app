@@ -325,8 +325,11 @@ function lastIncorrect() {
   }
   return list.sort((a, b) => b.time - a.time || a.t - b.t || a.num - b.num)
 }
-function courseMistakes() {
-  const list = lastIncorrect()
+function courseMistakes(topicFilter = -1) {
+  const full = lastIncorrect()
+  const list = topicFilter < 0 ? full : full.filter((x) => x.t === topicFilter)
+  const topicIds = [...new Set(full.map((x) => x.t))].sort((a, b) => a - b)
+  const s = courses.indexOf(course)
   show(
     'mistakes',
     back +
@@ -335,28 +338,45 @@ function courseMistakes() {
           ? list.length + ' question' + (list.length === 1 ? '' : 's') + ' where your last answer was wrong.'
           : 'No questions in this course currently have an incorrect last answer.'
       }</p>` +
+      (topicIds.length > 1
+        ? `<label>Filter by topic<select id="mistakeTopic" onchange="courseMistakes(Number(this.value))"><option value="-1" ${topicFilter < 0 ? 'selected' : ''}>All topics (${full.length})</option>${topicIds.map((t) => `<option value="${t}" ${topicFilter === t ? 'selected' : ''}>Topic ${t + 1} · ${esc(topics[t]?.title || '')} (${full.filter((x) => x.t === t).length})</option>`).join('')}</select></label>`
+        : '') +
       (list.length
-        ? `<button class="primary" onclick="retryCourseMistakes()">Retry ${list.length} question${list.length === 1 ? '' : 's'} →</button>` +
-          `<button class="lime" onclick="copyCourseMistakes(this)">Copy for AI prompt</button>` +
+        ? `<button class="primary" onclick="retryCourseMistakes(${topicFilter})">Retry ${list.length} question${list.length === 1 ? '' : 's'} →</button>` +
+          (list.length > 10
+            ? `<button onclick="retryCourseMistakes(${topicFilter},10)">Retry 10 of these →</button>`
+            : '') +
+          `<button class="lime" onclick="copyCourseMistakes(this,${topicFilter})">Copy for AI prompt</button>` +
+          (typeof copyWeakGuide === 'function'
+            ? `<button onclick="copyWeakGuide(${s},this)">Copy 1-page weak-spot study guide prompt</button>`
+            : '') +
           list
-            .map(
-              (x, k) =>
-                `<article class="card"><em class="bad">${k + 1} · Topic ${x.t + 1}${topics[x.t] ? ' · ' + esc(topics[x.t].title) : ''}</em><p><strong>${esc(x.prompt)}</strong></p>` +
+            .map((x, k) => {
+              const starBtn =
+                x.id && typeof isStarred === 'function'
+                  ? `<button class="iconBtn" aria-label="Star question" aria-pressed="${isStarred(x.id)}" onclick="toggleStar('${x.id}',this)">${isStarred(x.id) ? '★' : '☆'}</button>`
+                  : ''
+              return (
+                `<article class="card"><div class="row"><em class="bad">${k + 1} · Topic ${x.t + 1}${topics[x.t] ? ' · ' + esc(topics[x.t].title) : ''}</em>${starBtn}</div><p><strong>${esc(x.prompt)}</strong></p>` +
                 (x.answer ? `<p class="bad">Your last answer — ${esc(x.answer)}</p>` : '') +
                 `<p class="good">Correct answer — ${esc(x.correct)}</p>` +
                 (x.why ? `<p>${esc(x.why)}</p>` : '') +
-                `</article>`,
-            )
+                `</article>`
+              )
+            })
             .join('') +
           back
-        : ''),
+        : typeof copyWeakGuide === 'function'
+          ? `<button onclick="copyWeakGuide(${s},this)">Copy 1-page weak-spot study guide prompt</button>`
+          : ''),
   )
 }
-function retryCourseMistakes() {
-  const list = lastIncorrect()
-  if (!list.length) return courseMistakes()
-  if (typeof begin === 'function') return begin(shuffle(list.map((x) => x.id)), 'retry')
-  const ids = shuffle(list.map((x) => x.num))
+function retryCourseMistakes(topicFilter = -1, limit = Infinity) {
+  const full = lastIncorrect()
+  const list = topicFilter < 0 ? full : full.filter((x) => x.t === topicFilter)
+  if (!list.length) return courseMistakes(topicFilter)
+  if (typeof begin === 'function') return begin(shuffle(list.map((x) => x.id)).slice(0, limit), 'retry')
+  const ids = shuffle(list.map((x) => x.num)).slice(0, limit)
   state.active = { t: -1, ids, options: ids.map(choices), answers: [], pick: null }
   save()
   quiz()
@@ -381,8 +401,9 @@ function courseMistakesPrompt(list) {
   })
   return lines.join('\n\n')
 }
-async function copyCourseMistakes(button) {
-  const list = lastIncorrect()
+async function copyCourseMistakes(button, topicFilter = -1) {
+  const full = lastIncorrect()
+  const list = topicFilter < 0 ? full : full.filter((x) => x.t === topicFilter)
   if (!list.length) return
   const text = courseMistakesPrompt(list)
   if (typeof copyReviewText === 'function') return copyReviewText(text, button)

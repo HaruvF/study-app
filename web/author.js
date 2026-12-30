@@ -26,6 +26,11 @@ function authorPage(index) {
  )}
  ${btn('Copy generation prompt', 'generationPrompt(this)', 'primary')}
  <small>The prompt includes course questions, answer keys and recent errors for the selected concepts. Nothing is sent automatically.</small>
+ <details><summary>Or generate from lecture notes</summary>
+ ${selectBox('notesS', 'Subject', optionsFor(courses.map((c) => c.name)), courses.indexOf(course), 'notesTopics()')}
+ ${selectBox('notesT', 'Topic', optionsFor(courses[courses.indexOf(course)].topics.map((t) => t.title)), 0)}
+ <label>Paste lecture notes or syllabus excerpt<textarea id="notesText" maxlength="12000" placeholder="Paste key definitions, studies or slide bullets..."></textarea></label>
+ ${btn('Copy prompt from lecture notes', 'notesPrompt(this)')}</details>
  <label>Paste JSON<textarea id="generated" maxlength="100000"></textarea></label>
  ${btn('Validate and preview', 'previewPractice()')}<div id="preview" role="status"></div>`,
   )
@@ -69,6 +74,38 @@ function normalized(text) {
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim()
 }
+function notesTopics() {
+  const s = +field('notesS')
+  document.getElementById('notesT').innerHTML = courses[s].topics
+    .map((t, i) => `<option value="${i}">${esc(t.title)}</option>`)
+    .join('')
+}
+function notesPrompt(button) {
+  const s = +field('notesS'),
+    t = +field('notesT'),
+    notes = field('notesText').trim()
+  if (!notes) return (document.getElementById('preview').textContent = 'Paste lecture notes first.')
+  const topic = courses[s].topics[t]
+  const concepts = unique(
+    Object.values(bank)
+      .filter((q) => q.s === s && q.t === t)
+      .map((q) => q.tags[0]),
+  )
+  const schema = [
+    {
+      source: 'notes',
+      concept: concepts[0] || topic.title,
+      prompt: 'new question',
+      options: ['A', 'B', 'C', 'D'],
+      correct: 0,
+      explanations: ['why A', 'why B', 'why C', 'why D'],
+    },
+  ]
+  copyReviewText(
+    `Create five new single-answer university psychology questions grounded strictly in my lecture notes for ${courses[s].name} (${topic.title}). Target: ${skills[+field('challenge') - 1]}. Link each item to one of these existing concepts when relevant: ${concepts.join(', ')}. Avoid semantic duplicates, clues and implausible distractors. Balance option lengths and explain every option. Return a JSON array only using zero-based correct index. Schema: ${JSON.stringify(schema)}\nLecture notes:\n${notes}`,
+    button,
+  )
+}
 function validatePractice(raw, selected, skill) {
   const data = JSON.parse(
     raw
@@ -84,7 +121,8 @@ function validatePractice(raw, selected, skill) {
     const fail = (msg) => {
       throw Error('Item ' + (i + 1) + ' · ' + msg)
     }
-    if (!x || !allowed.has(x.source)) fail('Use an ID from this concept’s prompt.')
+    const fromNotes = x?.source === 'notes'
+    if (!x || (!fromNotes && !allowed.has(x.source))) fail('Use an ID from this concept’s prompt.')
     const { prompt, options, correct, explanations } = x
     if (!valid(prompt, 700) || !normalized(prompt) || prompts.has(normalized(prompt)))
       fail('Missing, oversized or duplicate prompt.')
@@ -103,15 +141,17 @@ function validatePractice(raw, selected, skill) {
       !explanations.every((v) => valid(v, 600))
     )
       fail('Explain all four options.')
-    const c = allowed.get(x.source)
-    const { s, t } = c.qs[0]
+    const c = fromNotes ? null : allowed.get(x.source)
+    const s = fromNotes ? +(fieldIf('notesS') ?? courses.indexOf(course)) : c.qs[0].s
+    const t = fromNotes ? +(fieldIf('notesT') ?? 0) : c.qs[0].t
+    const tag = fromNotes ? (valid(x.concept, 80) ? x.concept.trim() : courses[s].topics[t].title) : c.name
     return {
       s,
       t,
       prompt,
       options,
       correct: [correct],
-      tags: [c.name],
+      tags: [tag],
       skill,
       d: Math.floor((skill - 1) / 2),
       format: ['Definition', 'Scenario', 'Comparison', 'Application', 'Application', 'Application'][
@@ -120,7 +160,7 @@ function validatePractice(raw, selected, skill) {
       why: explanations[correct],
       reasons: explanations,
       source: x.source,
-      origin: 'AI reviewed',
+      origin: fromNotes ? 'Lecture notes' : 'AI reviewed',
     }
   })
 }
@@ -134,7 +174,7 @@ function previewPractice() {
         .map(
           (q, i) => `<article class="card"><em>${esc(q.tags[0])}</em><p>${esc(q.prompt)}</p>
  ${q.options.map((v, k) => '<p>' + (q.correct.includes(k) ? '✓ ' : '') + esc(v) + '<br><small>' + esc(q.reasons[k]) + '</small></p>').join('')}
- <details><summary>Compare with source</summary>${esc(bank[q.source].prompt)} · ${esc(correctText(bank[q.source]))}</details>
+ <details><summary>Compare with source</summary>${q.source === 'notes' ? 'Generated from your lecture notes' : esc(bank[q.source].prompt) + ' · ' + esc(correctText(bank[q.source]))}</details>
  <label><input type="checkbox" class="approve" value="${i}"> I verified this item</label></article>`,
         )
         .join('') + btn('Import checked questions', 'approvePractice()', 'primary')

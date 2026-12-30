@@ -104,7 +104,7 @@ console.log('Mixed and topic priority, fallback and corrected answers passed')
  assert(q.document.querySelector('[onclick="courseMistakes()"]'))
  q.courseMistakes()
  assert.equal(q.document.querySelectorAll('article').length,0)
- assert(!q.document.querySelector('[onclick="retryCourseMistakes()"]'))
+ assert(!q.document.querySelector('[onclick^="retryCourseMistakes"]'))
  q.openCourse(0)
  q.start(0,10)
  const active=()=>JSON.parse(q.localStorage['studyV2-1']).active
@@ -123,7 +123,7 @@ console.log('Mixed and topic priority, fallback and corrected answers passed')
  assert.equal(q.document.querySelectorAll('article').length,2)
  let copied=''
  q.StudyClipboard={copy:text=>copied=text}
- const copyBtn=q.document.querySelector('[onclick="copyCourseMistakes(this)"]')
+ const copyBtn=q.document.querySelector('[onclick^="copyCourseMistakes"]')
  assert(copyBtn)
  q.copyCourseMistakes(copyBtn)
  assert(copied.includes(p0)&&copied.includes(p1)&&!copied.includes(p2))

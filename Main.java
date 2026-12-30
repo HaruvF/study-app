@@ -1,10 +1,15 @@
 package study.haruv.psych;
 import android.app.Activity;
+import android.os.Build;
 import android.os.Bundle;
+import android.speech.tts.TextToSpeech;
 import android.webkit.*;
+import java.util.Locale;
 public class Main extends Activity {
  WebView page;
  StudyFiles files;
+ TextToSpeech tts;
+ boolean ttsReady;
  public void onCreate(Bundle b){
   super.onCreate(b);
   page=new WebView(this);
@@ -33,13 +38,39 @@ public class Main extends Activity {
     });
    }
   },"StudyClipboard");
+  tts=new TextToSpeech(this,status->{
+   if(status==TextToSpeech.SUCCESS){
+    tts.setLanguage(Locale.US);
+    ttsReady=true;
+   }
+  });
+  page.addJavascriptInterface(new Object(){
+   @JavascriptInterface public void speak(String text){
+    runOnUiThread(()->{
+     if(tts!=null&&ttsReady&&text!=null) tts.speak(text,TextToSpeech.QUEUE_FLUSH,null,"study");
+    });
+   }
+   @JavascriptInterface public void stop(){
+    runOnUiThread(()->{if(tts!=null) tts.stop();});
+   }
+  },"StudySpeech");
+  page.addJavascriptInterface(new Object(){
+   @JavascriptInterface public void schedule(boolean enabled,int hour,int minute,int due){
+    runOnUiThread(()->{
+     if(enabled&&Build.VERSION.SDK_INT>=33&&checkSelfPermission("android.permission.POST_NOTIFICATIONS")!=android.content.pm.PackageManager.PERMISSION_GRANTED){
+      requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"},201);
+     }
+     StudyNotify.schedule(getApplicationContext(),enabled,hour,minute,due);
+    });
+   }
+  },"StudyNotify");
   page.loadUrl("file:///android_asset/index.html");
  }
  protected void onActivityResult(int code,int result,android.content.Intent intent){
   super.onActivityResult(code,result,intent);
   if(files!=null)files.result(code,result,intent);
  }
- protected void onDestroy(){if(files!=null)files.close();super.onDestroy();}
+ protected void onDestroy(){if(tts!=null){tts.stop();tts.shutdown();}if(files!=null)files.close();super.onDestroy();}
  public void onBackPressed(){
   page.evaluateJavascript("window.goBack && goBack()",r->{if(!"true".equals(r)) moveTaskToBack(true);});
  }

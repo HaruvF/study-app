@@ -611,8 +611,8 @@ console.log(
   w.openCourse(0)
   w.courseMistakes()
   assert.equal(w.document.querySelectorAll('article').length, 0)
-  assert(!w.document.querySelector('[onclick="retryCourseMistakes()"]'))
-  assert(!w.document.querySelector('[onclick="copyCourseMistakes(this)"]'))
+  assert(!w.document.querySelector('[onclick^="retryCourseMistakes"]'))
+  assert(!w.document.querySelector('[onclick^="copyCourseMistakes"]'))
   // Answer 0.0 wrong, 0.1 wrong then correct, 0.2 wrong then skipped, and 2.x1 wrong in another course
   respond('0.0', 1, 3)
   respond('0.1', 1, 2)
@@ -627,7 +627,7 @@ console.log(
   assert.equal(w.document.querySelectorAll('article').length, 2)
   let aiPrompt = ''
   w.StudyClipboard = { copy: (value) => (aiPrompt = value) }
-  w.copyCourseMistakes(w.document.querySelector('[onclick="copyCourseMistakes(this)"]'))
+  w.copyCourseMistakes(w.document.querySelector('[onclick^="copyCourseMistakes"]'))
   assert(aiPrompt.includes(run('courses[0].name')))
   assert(aiPrompt.includes(run('bank["0.0"].prompt')))
   assert(aiPrompt.includes(run('bank["0.2"].prompt')))
@@ -651,4 +651,124 @@ console.log(
   assert.equal(w.document.querySelectorAll('article').length, 1)
   assert(text().includes(run('bank["2.x1"].prompt')))
   console.log('Adaptive course incorrect questions list, skip handling, retry and AI prompt passed')
+}
+
+{
+  w = browser()
+  clock(0)
+  // 1. 5-question sprint
+  w.launch('sprint')
+  assert.equal(run('running().mode'), 'sprint')
+  assert.equal(run('running().ids.length'), 5)
+  w.returnHome()
+
+  // 2. Fast flow, personal memory hooks, schematic SVG diagrams, TTS & Starred
+  let spoken = [],
+    stopped = 0
+  w.StudySpeech = { speak: (t) => spoken.push(t), stop: () => stopped++ }
+  w.toggleFastFlow()
+  assert.equal(run('profile.opt.fastFlow'), true)
+  one('2.x1')
+  assert(!w.document.querySelector('figure.diagram'))
+  assert(!w.document.querySelector('.hookBox'))
+  w.readCurrentQuestion()
+  assert.equal(spoken.length, 1)
+  w.toggleStar('2.x1')
+  assert.equal(run('isStarred("2.x1")'), true)
+  w.pick(1)
+  w.judge(3)
+  assert(w.document.querySelector('figure.diagram svg'))
+  assert(w.document.querySelector('.hookBox'))
+  assert(text().includes('tap to override'))
+  w.saveHook('2.x1', 'Negative = remove something aversive')
+  assert.equal(run('hookFor("2.x1")'), 'Negative = remove something aversive')
+  w.finishStep(false)
+  assert(stopped >= 1)
+
+  // 3. Search & practice starred
+  w.searchPage(true)
+  assert.equal(w.document.querySelectorAll('article').length, 1)
+  w.practiceStarred()
+  assert.deepEqual([...run('running().ids')], ['2.x1'])
+  w.returnHome()
+
+  // 4. 48-hour pre-exam triage (leaves FSRS log untouched)
+  const logBefore = run('log.length')
+  w.startTriage('2')
+  assert(run('profile.triage.queue.length') >= 1)
+  const firstId = run('profile.triage.queue[0].id')
+  w.triageReveal()
+  w.triageMark(false)
+  assert.equal(run('profile.triage.queue.at(-1).id'), firstId)
+  while (run('profile.triage && profile.triage.queue.length')) {
+    w.triageReveal()
+    w.triageMark(true)
+  }
+  assert.equal(run('log.length'), logBefore)
+
+  // 5. Why is this wrong? drill
+  w.startWhyWrong('2')
+  assert.equal(run('whyState.items.length'), 10)
+  w.revealWhyWrong()
+  w.markWhyWrong(true)
+  assert.equal(run('whyState.score'), 1)
+
+  // 6. Quick-match drill
+  w.startMatch(0)
+  for (let p = 0; p < 5; p++) {
+    w.pickMatch('L', p)
+    w.pickMatch('R', p)
+  }
+  assert(text().includes('5 / 5 matched'))
+
+  // 7. Weak-spot study guide prompt & topic filter in courseMistakes
+  let guideText = ''
+  w.StudyClipboard = { copy: (t) => (guideText = t) }
+  w.openCourse(2)
+  w.courseMistakes()
+  w.copyWeakGuide(2, w.document.querySelector('[onclick^="copyWeakGuide"]'))
+  assert(guideText.includes('1-page revision sheet'))
+  assert(guideText.includes(run('courses[2].name')))
+
+  // 8. Lecture notes -> Quiz JSON importer
+  w.authorPage()
+  w.document.getElementById('notesText').value = 'Hippocampus consolidates episodic memories.'
+  let notesPromptText = ''
+  w.StudyClipboard = { copy: (t) => (notesPromptText = t) }
+  w.notesPrompt(w.document.querySelector('[onclick="notesPrompt(this)"]'))
+  assert(notesPromptText.includes('Hippocampus consolidates episodic memories.'))
+  w.document.getElementById('generated').value = JSON.stringify([
+    {
+      source: 'notes',
+      concept: 'Memory consolidation',
+      prompt: 'Which brain structure consolidates new episodic memories?',
+      options: ['Hippocampus', 'Cerebellum', 'Medulla', 'Pons'],
+      correct: 0,
+      explanations: [
+        'Hippocampus consolidates episodic memories.',
+        'Cerebellum coordinates movement.',
+        'Medulla regulates autonomic functions.',
+        'Pons relays signals and regulates sleep.',
+      ],
+    },
+  ])
+  w.previewPractice()
+  w.document.querySelector('.approve').checked = true
+  w.approvePractice()
+  assert(run('Object.values(bank).some(q => q.origin === "Lecture notes")'))
+
+  // 9. Daily reminder Android bridge
+  let reminderCall = null
+  w.StudyNotify = { schedule: (en, h, m, due) => (reminderCall = { en, h, m, due }) }
+  w.settings()
+  w.document.getElementById('remind').checked = true
+  w.document.getElementById('remindTime').value = '20:30'
+  w.updateSettings()
+  assert.deepEqual(
+    { en: reminderCall.en, h: reminderCall.h, m: reminderCall.m },
+    { en: true, h: 20, m: 30 },
+  )
+  console.log(
+    'Sprint, fast flow, memory hooks, SVG diagrams, starred search, triage, why-wrong, match, weak guide, notes import, TTS and reminders passed',
+  )
 }

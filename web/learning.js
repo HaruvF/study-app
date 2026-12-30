@@ -16,6 +16,10 @@ const defaults = {
   delay: 2,
   accuracy: 80,
   sample: 10,
+  fastFlow: false,
+  autoRead: false,
+  remind: false,
+  remindTime: '20:00',
 }
 function day(time) {
   const d = new Date(time)
@@ -260,7 +264,7 @@ function plan(m, qs, mode = 'today', days = Infinity) {
   let { newLeft, reviewLeft } = usage(m)
   const ids = [],
     picked = new Set(),
-    limit = opt.length
+    limit = mode === 'sprint' ? Math.min(5, opt.length) : opt.length
   const candidates = shuffle(qs.slice())
     .map((q) => {
       const card = cards[q.id],

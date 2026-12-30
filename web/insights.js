@@ -142,6 +142,8 @@ function conceptPage(i) {
  <section class="hero"><em>${stages[c.level]} · ${pct(c.score)} mastery</em><h2>${c.unique} / ${primary.length} distinct attempted</h2>
  <p>${c.events.length} attempts · ${c.days} successful days · ${c.sessions} successful sessions</p><small>Evidence · ${pct(c.evidence)} · ${c.due} due</small>
  ${btn('Practice this concept', 'practice([' + i + '])', 'lime')}</section>
+ ${typeof diagramFor === 'function' ? diagramFor(c.name) : ''}
+ ${typeof conceptHookFor === 'function' ? `<div class="hookBox"><label>Personal concept memory hook<input maxlength="240" placeholder="Add a mnemonic or core distinction for ${esc(c.name)}..." value="${esc(conceptHookFor(c.key))}" onchange="saveConceptHook('${c.key.replaceAll("'", "\\'")}',this.value)"></label></div>` : ''}
  ${decay(c)}
  ${btn('Explain it back', 'teach(' + i + ')')}${btn('Copy tutoring prompt', 'tutor(' + i + ',this)')}
  ${btn('Generate more practice', 'authorPage(' + i + ')')}

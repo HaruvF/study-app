@@ -183,3 +183,74 @@ details {
   font-size: 12px;
   margin-top: 8px;
 }
+.iconBar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.iconBtn {
+  width: auto;
+  min-width: 38px;
+  padding: 6px 10px;
+  margin: 0;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.2;
+}
+.iconBtn.on {
+  background: #d6f595;
+  color: #193e35;
+  border-color: #346647;
+}
+.diagram {
+  margin: 12px 0;
+  padding: 12px;
+  border-radius: 14px;
+  background: #f6f6ef;
+  border: 1px solid #dfe4db;
+}
+.diagram figcaption {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #60746c;
+}
+.diagram svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.hookBox {
+  margin: 10px 0;
+}
+.hookBox label {
+  margin: 6px 0;
+  font-size: 13px;
+}
+.matchGrid button {
+  margin: 4px 0;
+  min-height: 54px;
+  font-size: 14px;
+}
+.matchDone {
+  background: #e6f4ce;
+  border-color: #346647;
+  color: #193e35;
+  opacity: 0.65;
+}
+@media (prefers-color-scheme: dark) {
+  .diagram {
+    background: #142b24;
+    border-color: #456d5b;
+  }
+  .diagram figcaption {
+    color: #b4ccbe;
+  }
+  .matchDone {
+    background: #235342;
+    color: #edf5ec;
+  }
+}

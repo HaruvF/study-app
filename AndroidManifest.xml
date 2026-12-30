@@ -1,6 +1,9 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="study.haruv.psych.quiz" android:versionCode="8" android:versionName="1.7">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="study.haruv.psych.quiz" android:versionCode="9" android:versionName="1.8">
 <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="35"/>
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
 <application android:allowBackup="false" android:label="Study Quiz" android:icon="@drawable/book" android:theme="@android:style/Theme.Material.Light.NoActionBar">
 <activity android:name="study.haruv.psych.Main" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden">
 <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
-</activity></application></manifest>
+</activity>
+<receiver android:name="study.haruv.psych.StudyNotify" android:exported="false"/>
+</application></manifest>

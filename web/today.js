@@ -45,11 +45,14 @@ function studyHome() {
     f = forecast({ ...M, now: Date.now() }, qs)
   const scope = profile.filter
   const name = scope.s === '' ? 'All subjects' : courses[scope.s].name
+  const fast = Boolean(profile.opt.fastFlow)
   return `<section class="hero"><em>${esc(profiles()[user])} · Adaptive practice</em><h2>${f.due} due now · ${f.newCount} unseen</h2>
  <small>${esc(name)}${scope.t === '' ? '' : ' · Topic ' + (+scope.t + 1)}${scope.d === '' ? '' : ' · ' + levels[scope.d]}</small>${dailyButton()}
+ <div class="row">${btn('⚡ 5-question sprint', "launch('sprint')", 'plain')}${btn(fast ? '⚡ Fast flow: ON' : '⚡ Fast flow: OFF', 'toggleFastFlow()', 'plain')}</div>
  <div class="row">${btn('Schedule & exams', 'today()', 'plain')}${btn('Settings', 'settings()', 'plain')}</div></section>
- <div class="grid">${btn('Concepts', 'dashboard()')}${btn('Confidence', 'analytics()')}${btn('Misconceptions', 'tracker()')}${btn('Sessions', 'archive()')}</div>
- ${btn('Study tools · exams, practice & insights', 'toolsPage()')}
+ <div class="grid">${btn('Concepts', 'dashboard()')}${btn('Confidence', 'analytics()')}${btn('Misconceptions', 'tracker()')}${btn('Search & ★ (' + starredIds().length + ')', 'searchPage()')}</div>
+ ${btn('Study tools · exams, triage, match & insights', 'toolsPage()')}
+ ${profile.triage?.queue?.length ? btn('Resume 48h triage · ' + profile.triage.queue.length + ' left', 'triagePage()', 'primary') : ''}
  ${profile.mock ? btn('Resume timed exam', 'examSetup()', 'primary') : ''}
  ${backupReminder()}
  ${profile.sessions[manual] ? btn('Resume manual quiz', "resumeStudy('" + manual + "')", 'primary') : ''}`
@@ -125,7 +128,8 @@ function examCard(exam, i) {
  <p>Estimated readiness · ${pct(x.readiness)}</p><small>Average of current recall and concept score per card. Unscheduled cards count as zero. Not a predicted grade.</small>
  <details><summary>${x.risks.length} topics below 70%</summary>${x.risks.map((name) => '<p>' + esc(name) + '</p>').join('')}</details>
  <p>Extra practice leaves future review dates intact. During the last three days the cooldown drops to 12 hours.</p>
- ${btn('Practice for exam', "launch('exam'," + i + ')', 'primary')}`
+ ${btn('Practice for exam', "launch('exam'," + i + ')', 'primary')}
+ ${btn('48-hour exam triage', "startTriage('" + exam.s + "')")}`
      : 'Exam date passed'
  }
  ${btn('Remove', 'removeExam(' + i + ')', 'plain')}</article>`
@@ -163,6 +167,10 @@ function settings() {
  )}
  <label><input type="checkbox" id="adapt" ${profile.opt.adapt !== false ? 'checked' : ''}> Adapt challenge to mastery and mistake reasons</label>
  <label><input type="checkbox" id="recall"  ${profile.opt.recall ? 'checked' : ''}> Recall before recognition</label>
+ <label><input type="checkbox" id="fastFlow" ${profile.opt.fastFlow ? 'checked' : ''}> Fast flow (fewer taps · auto-accept suggested rating)</label>
+ <label><input type="checkbox" id="autoRead" ${profile.opt.autoRead ? 'checked' : ''}> Read questions aloud automatically</label>
+ <label><input type="checkbox" id="remind" ${profile.opt.remind ? 'checked' : ''}> Daily review notification (Android)</label>
+ <label>Reminder time<input type="time" id="remindTime" value="${esc(profile.opt.remindTime || '20:00')}"></label>
  <p><small>Use number keys for choices, confidence and ratings. Enter confirms or advances. Disabled confidence restores immediate feedback.</small></p>
  <details><summary>Mastery and evidence thresholds</summary>${Object.keys(ranges).slice(4).map(setting).join('')}
  <p>Score uses 65% latest success per question and 35% success over the last ten attempts. Evidence scales this from 40% to 100% as distinct successes, sessions and days accumulate. Guesses, assisted answers and Again do not count as successful recalls.</p>
@@ -177,5 +185,12 @@ function updateSettings() {
   profile.opt.confidence = field('policy')
   profile.opt.adapt = document.getElementById('adapt').checked
   profile.opt.recall = document.getElementById('recall').checked
-  if (commit()) today()
+  profile.opt.fastFlow = document.getElementById('fastFlow').checked
+  profile.opt.autoRead = document.getElementById('autoRead').checked
+  profile.opt.remind = document.getElementById('remind').checked
+  profile.opt.remindTime = field('remindTime') || '20:00'
+  if (commit()) {
+    syncReminder()
+    today()
+  }
 }
