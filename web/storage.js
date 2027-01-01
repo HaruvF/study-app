@@ -1,6 +1,12 @@
 // Android provides an atomic compare-and-swap and an append-only event log.
 // The localStorage fallback supports standalone web use and DOM tests.
 let user, profile, log, bank, M
+const BASE_COURSES = courses.length
+function syncCustomCourses() {
+  courses.length = BASE_COURSES
+  for (const c of profile?.courses || [])
+    courses.push({ name: c.name, topics: c.topics.map((t) => ({ title: t.title, items: [] })), custom: true })
+}
 const profiles = () => JSON.parse(localStorage.getItem('learnNames') || '["My profile"]')
 const profilePrefix = () => (user === '0' ? '' : 'learner-' + user + '-')
 const localCourse = (i) => profilePrefix() + 'studyV2-' + (i + 1)
@@ -39,6 +45,7 @@ function legacyEvents() {
   return events
 }
 function refresh(now = Date.now()) {
+  syncCustomCourses()
   bank = {}
   for (const q of Object.values({ ...catalog, ...profile.custom }))
     bank[q.id] = { ...q, ...profile.tags[q.id] }
@@ -130,7 +137,7 @@ function newUser() {
 function projection(s, old) {
   const quizzes = new Map()
   for (const e of log) {
-    if (e.legacy || bank[e.id].s !== s || e.id.includes('x')) continue
+    if (e.legacy || !bank[e.id] || bank[e.id].s !== s || e.id.includes('x')) continue
     const n = Number(e.id.split('.')[1])
     old.last[n] = e.skip ? 2 : +e.ok
     if (!e.manual) continue

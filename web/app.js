@@ -1,9 +1,10 @@
 ﻿const root = document.querySelector('main')
 let course, topics, size, all, state, screen, key
 function openCourse(index) {
+  if (index < 0 || index >= courses.length) index = 0
   course = courses[index]
   topics = course.topics
-  size = topics[0].items.length
+  size = topics[0]?.items?.length || 1
   all = topics.flatMap((t, i) => t.items.map((_, j) => i * size + j))
   key = typeof localCourse === 'function' ? localCourse(index) : 'studyV2-' + (index + 1)
   state = JSON.parse(localStorage.getItem(key) || '{"history":[],"last":{}}')
@@ -55,20 +56,29 @@ function subjects() {
             '</small></div>›</button>'
           )
         })
-        .join(''),
+        .join('') +
+      (typeof newCoursePage === 'function' ? '<button class="primary" onclick="newCoursePage()">+ New custom course</button>' : ''),
   )
 }
 function show(name, html) {
   screen = name
-  root.innerHTML = html
+  root.innerHTML = html + (typeof bottomNav === 'function' ? bottomNav(name) : '')
   window.scrollTo(0, 0)
 }
 function pool(t) {
   return all.filter((id) => t < 0 || Math.floor(id / size) === t)
 }
 function stats(t) {
-  const ids = pool(t),
-    counts = [1, 0, 2].map((n) => ids.filter((id) => state.last[id] === n).length)
+  const ids = pool(t)
+  if (!ids.length) {
+    if (typeof bank !== 'undefined') {
+      const s = courses.indexOf(course)
+      const qs = Object.values(bank).filter((q) => q.s === s && (t < 0 || q.t === t))
+      return `<small>${qs.length} custom question${qs.length === 1 ? '' : 's'}</small>`
+    }
+    return '<small>0 questions</small>'
+  }
+  const counts = [1, 0, 2].map((n) => ids.filter((id) => state.last[id] === n).length)
   const [c, w, s] = counts
   return (
     '<div class="track">' +
@@ -95,7 +105,9 @@ function home() {
     )
   }
   const a = state.active,
-    wrong = lastIncorrect().length
+    s = courses.indexOf(course),
+    wrong = lastIncorrect().length,
+    customQs = course.custom && typeof bank !== 'undefined' ? Object.values(bank).filter((q) => q.s === s) : []
   show(
     'home',
     `<header><button class="plain" onclick="subjects()">◈ &nbsp; Subjects ⌄</button><button class="plain" onclick="historyView()">History ↗</button></header>
@@ -103,12 +115,18 @@ function home() {
  <h1>${esc(course.name)}</h1>
  ${a ? `<button class="primary" onclick="quiz()">Resume quiz · ${a.answers.length}/${a.ids.length} complete →</button>` : ''}
  <section class="hero"><svg viewBox="0 0 120 120" fill="none" stroke="#d6f595">${Array.from({ length: 13 }, (_, i) => `<ellipse cx="60" cy="60" rx="22" ry="54" transform="rotate(${i * 14} 60 60)"/>`).join('')}</svg>
- <em>Course progress</em><h2>${Object.keys(state.last).length} / ${all.length}</h2>${stats(-1)}
- <button class="lime" onclick="setup(-1)">Mixed quiz &nbsp; ↗</button></section>
+ ${
+   course.custom
+     ? `<em>Custom course</em><h2>${customQs.length} question${customQs.length === 1 ? '' : 's'}</h2>${customQs.length ? `<button class="lime" onclick="begin(shuffle(Object.values(bank).filter(q=>q.s===${s}).map(q=>q.id)),'target')">Practice course &nbsp; ↗</button>` : `<button class="lime" onclick="addCourseQuestionPage(${s})">+ Add first question</button>`}</section>
+ <div class="grid"><button onclick="addCourseQuestionPage(${s})">+ Add question</button><button onclick="authorPage()">Import from notes</button></div>`
+     : `<em>Course progress</em><h2>${Object.keys(state.last).length} / ${all.length}</h2>${stats(-1)}
+ <button class="lime" onclick="setup(-1)">Mixed quiz &nbsp; ↗</button></section>`
+ }
  <button class="row" onclick="courseMistakes()"><div><strong>Incorrect questions</strong><br><small>${wrong ? wrong + ' where last answer was wrong' : 'No incorrect questions right now'}</small></div>›</button>
  ${wrong ? `<button onclick="copyCourseMistakes(this,-1)">Copy ${wrong} currently wrong question${wrong === 1 ? '' : 's'} for AI</button>` : ''}
- <div class="row"><h2>Topics</h2><small>${topics.length} topics · ${size} each</small></div>
- ${topics.map((t, i) => `<button class="row" onclick="setup(${i})"><span class="num">${String(i + 1).padStart(2, '0')}</span><div class="grow"><strong>${esc(t.title)}</strong>${stats(i)}</div>›</button>`).join('')}
+ ${typeof cheatSheet === 'function' ? `<button onclick="cheatSheet(${s})">Exam cheat sheet · export &amp; copy</button>` : ''}
+ <div class="row"><h2>Topics</h2><small>${topics.length} topics${course.custom ? '' : ' · ' + size + ' each'}</small></div>
+ ${topics.map((t, i) => `<button class="row" onclick="${course.custom ? `begin(shuffle(Object.values(bank).filter(q=>q.s===${s}&&q.t===${i}).map(q=>q.id)),'target')` : `setup(${i})`}"><span class="num">${String(i + 1).padStart(2, '0')}</span><div class="grow"><strong>${esc(t.title)}</strong>${stats(i)}</div>›</button>`).join('')}
  <p class="muted">Bars show the latest result for each question. Green means correct, red means wrong and yellow means skipped. Accuracy excludes skips.</p>`,
   )
 }
@@ -186,6 +204,7 @@ function selectAnswer(j) {
   feedback.className = j === id ? 'good' : 'bad'
   feedback.textContent =
     j === null ? '' : j === id ? 'Correct!' : 'Incorrect. Correct answer — ' + item(id)[1]
+  if (j !== null && typeof haptic === 'function') haptic(j === id ? 'ok' : 'error')
   const whyEl = document.querySelector('#why')
   if (whyEl) {
     const showWhy = j !== null && j !== id && (item(id)[5] || item(id)[6])

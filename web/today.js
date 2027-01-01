@@ -48,10 +48,7 @@ function studyHome() {
   const fast = Boolean(profile.opt.fastFlow)
   return `<section class="hero"><em>${esc(profiles()[user])} · Adaptive practice</em><h2>${f.due} due now · ${f.newCount} unseen</h2>
  <small>${esc(name)}${scope.t === '' ? '' : ' · Topic ' + (+scope.t + 1)}${scope.d === '' ? '' : ' · ' + levels[scope.d]}</small>${dailyButton()}
- <div class="row">${btn('⚡ 5-question sprint', "launch('sprint')", 'plain')}${btn(fast ? '⚡ Fast flow: ON' : '⚡ Fast flow: OFF', 'toggleFastFlow()', 'plain')}</div>
- <div class="row">${btn('Schedule & exams', 'today()', 'plain')}${btn('Settings', 'settings()', 'plain')}</div></section>
- <div class="grid">${btn('Concepts', 'dashboard()')}${btn('Confidence', 'analytics()')}${btn('Misconceptions', 'tracker()')}${btn('Search & ★ (' + starredIds().length + ')', 'searchPage()')}</div>
- ${btn('Study tools · exams, triage, match & insights', 'toolsPage()')}
+ <div class="row">${btn('⚡ 5-question sprint', "launch('sprint')", 'plain')}${btn(fast ? '⚡ Fast flow: ON' : '⚡ Fast flow: OFF', 'toggleFastFlow()', 'plain')}</div></section>
  ${profile.triage?.queue?.length ? btn('Resume 48h triage · ' + profile.triage.queue.length + ' left', 'triagePage()', 'primary') : ''}
  ${profile.mock ? btn('Resume timed exam', 'examSetup()', 'primary') : ''}
  ${backupReminder()}
@@ -177,7 +174,8 @@ function settings() {
  <p>Mastered also needs successful application, delayed recall and two difficulties when available. Maintained requires another day and at least 14 days or twice the minimum span.</p></details>
  <button class="primary">Save settings</button></form>
  ${btn('Backup & restore', 'backups()')}
- ${btn('Manage question concepts', 'manage()')}`,
+ ${btn('Manage question concepts', 'manage()')}
+ ${typeof checkUpdate === 'function' ? btn('Check for app update (v' + installedVersion() + ')', 'checkUpdate(this)') + '<div id="updateStatus" role="status"></div>' : ''}`,
   )
 }
 function updateSettings() {

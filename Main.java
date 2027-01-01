@@ -64,6 +64,37 @@ public class Main extends Activity {
     });
    }
   },"StudyNotify");
+  page.addJavascriptInterface(new Object(){
+   @JavascriptInterface public void tick(){
+    runOnUiThread(()->{
+     android.os.Vibrator v=(android.os.Vibrator)getSystemService(VIBRATOR_SERVICE);
+     if(v!=null&&v.hasVibrator()){
+      if(Build.VERSION.SDK_INT>=26) v.vibrate(android.os.VibrationEffect.createOneShot(14,80));
+      else v.vibrate(14);
+     } else page.performHapticFeedback(android.view.HapticFeedbackConstants.KEYBOARD_TAP);
+    });
+   }
+   @JavascriptInterface public void error(){
+    runOnUiThread(()->{
+     android.os.Vibrator v=(android.os.Vibrator)getSystemService(VIBRATOR_SERVICE);
+     if(v!=null&&v.hasVibrator()){
+      if(Build.VERSION.SDK_INT>=26) v.vibrate(android.os.VibrationEffect.createWaveform(new long[]{0,24,42,24},-1));
+      else v.vibrate(new long[]{0,24,42,24},-1);
+     } else page.performHapticFeedback(android.view.HapticFeedbackConstants.LONG_PRESS);
+    });
+   }
+  },"StudyHaptics");
+  page.addJavascriptInterface(new Object(){
+   @JavascriptInterface public String version(){
+    try{return getPackageManager().getPackageInfo(getPackageName(),0).versionName;}catch(Exception e){return "1.12";}
+   }
+   @JavascriptInterface public void openUrl(String url){
+    if(url==null||!url.startsWith("https://github.com/HaruvF/study-app/")) return;
+    runOnUiThread(()->{
+     try{startActivity(new android.content.Intent(android.content.Intent.ACTION_VIEW,android.net.Uri.parse(url)));}catch(Exception ignored){}
+    });
+   }
+  },"StudyApp");
   page.loadUrl("file:///android_asset/index.html");
  }
  protected void onActivityResult(int code,int result,android.content.Intent intent){

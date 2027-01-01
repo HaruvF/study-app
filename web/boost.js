@@ -126,6 +126,117 @@ const DIAGRAMS = [
   <text x="279" y="34" font-weight="700">Formal Op.</text><text x="279" y="48" opacity=".8">12+ yrs</text><text x="279" y="61" opacity=".8">Abstract</text>
  </g></svg>`,
   },
+  {
+    match: /action potential|depolariz|repolariz|hyperpolariz|threshold|sodium|potassium|refractory/i,
+    title: 'Action potential curve',
+    svg: `<svg viewBox="0 0 320 120" role="img" aria-label="Action potential voltage curve">
+ <g fill="none" stroke="currentColor" stroke-opacity=".3" stroke-dasharray="3 3">
+  <line x1="36" y1="84" x2="306" y2="84"/><line x1="36" y1="68" x2="306" y2="68"/>
+ </g>
+ <path d="M36,84 L82,84 L106,68 L138,18 L178,98 L224,84 L306,84" fill="none" stroke="#388760" stroke-width="3" stroke-linejoin="round"/>
+ <g fill="currentColor" font-size="9.5" font-family="system-ui,sans-serif">
+  <text x="4" y="87">−70</text><text x="4" y="71">−55</text><text x="6" y="24">+30</text>
+  <text x="58" y="102" text-anchor="middle">Rest</text>
+  <text x="108" y="56" text-anchor="middle">Threshold</text>
+  <text x="112" y="34" font-weight="700">Na⁺ in ↑</text>
+  <text x="164" y="46" font-weight="700">K⁺ out ↓</text>
+  <text x="196" y="112" text-anchor="middle">Hyperpolarize (refractory)</text>
+ </g></svg>`,
+  },
+  {
+    match: /heart|ventricle|atrium|pulmonary|systemic|aorta|cardiac|valve|circulation|artery|vein/i,
+    title: 'Heart & blood circulation loop',
+    svg: `<svg viewBox="0 0 320 116" role="img" aria-label="Pulmonary and systemic blood circulation loop">
+ <g stroke="currentColor" stroke-opacity=".4">
+  <rect x="10" y="18" width="76" height="34" rx="8" fill="rgba(88,119,105,.18)"/>
+  <rect x="10" y="64" width="76" height="34" rx="8" fill="rgba(88,119,105,.24)"/>
+  <rect x="116" y="18" width="88" height="34" rx="8" fill="rgba(225,178,68,.22)"/>
+  <rect x="234" y="18" width="76" height="34" rx="8" fill="rgba(175,64,46,.16)"/>
+  <rect x="234" y="64" width="76" height="34" rx="8" fill="rgba(175,64,46,.24)"/>
+  <rect x="116" y="64" width="88" height="34" rx="8" fill="rgba(56,135,96,.18)"/>
+  <path d="M48,52 L48,64 M86,81 L114,35 M204,35 L234,35 M272,52 L272,64 M234,81 L204,81 M116,81 L86,35" fill="none" stroke-width="1.8"/>
+ </g>
+ <g fill="currentColor" font-size="9.5" text-anchor="middle" font-family="system-ui,sans-serif">
+  <text x="48" y="38" font-weight="700">R. Atrium</text>
+  <text x="48" y="84" font-weight="700">R. Ventricle</text>
+  <text x="160" y="34" font-weight="700">Lungs</text><text x="160" y="46" opacity=".8">CO₂ out · O₂ in</text>
+  <text x="272" y="38" font-weight="700">L. Atrium</text>
+  <text x="272" y="84" font-weight="700">L. Ventricle</text>
+  <text x="160" y="80" font-weight="700">Body (Aorta)</text><text x="160" y="92" opacity=".8">Delivers O₂</text>
+ </g></svg>`,
+  },
+  {
+    match: /hormone|endocrine|pituitary|hypothalamus|thyroid|cortisol|hpa|insulin|glucagon|negative feedback/i,
+    title: 'Endocrine negative-feedback axis',
+    svg: `<svg viewBox="0 0 320 106" role="img" aria-label="Hypothalamus pituitary target gland negative feedback loop">
+ <g stroke="currentColor" stroke-opacity=".4">
+  <rect x="8" y="18" width="88" height="38" rx="8" fill="rgba(88,119,105,.18)"/>
+  <rect x="116" y="18" width="88" height="38" rx="8" fill="rgba(225,178,68,.2)"/>
+  <rect x="224" y="18" width="88" height="38" rx="8" fill="rgba(56,135,96,.2)"/>
+  <path d="M96,37 L116,37 M204,37 L224,37" fill="none" stroke-width="2"/>
+  <path d="M268,56 L268,86 L52,86 L52,56 M160,86 L160,56" fill="none" stroke="#af402e" stroke-width="2" stroke-dasharray="4 3"/>
+ </g>
+ <g fill="currentColor" font-size="9.5" text-anchor="middle" font-family="system-ui,sans-serif">
+  <text x="52" y="35" font-weight="700">Hypothalamus</text><text x="52" y="48" opacity=".8">CRH / TRH</text>
+  <text x="160" y="35" font-weight="700">Ant. Pituitary</text><text x="160" y="48" opacity=".8">ACTH / TSH</text>
+  <text x="268" y="35" font-weight="700">Target Gland</text><text x="268" y="48" opacity=".8">Cortisol / T3–T4</text>
+  <text x="160" y="100" fill="#af402e" font-weight="700">− Negative feedback inhibits release</text>
+ </g></svg>`,
+  },
+  {
+    match: /mitosis|meiosis|diploid|haploid|gamete|chromosome|crossing over|allele|cell division/i,
+    title: 'Mitosis vs. Meiosis',
+    svg: `<svg viewBox="0 0 320 104" role="img" aria-label="Comparison of mitosis and meiosis chromosome counts">
+ <g stroke="currentColor" stroke-opacity=".4">
+  <rect x="8" y="14" width="146" height="80" rx="10" fill="rgba(56,135,96,.12)"/>
+  <rect x="166" y="14" width="146" height="80" rx="10" fill="rgba(225,178,68,.15)"/>
+ </g>
+ <g fill="currentColor" font-size="10" text-anchor="middle" font-family="system-ui,sans-serif">
+  <text x="81" y="32" font-weight="700">Mitosis (body cells)</text>
+  <text x="81" y="50">2n (46) → 1 division</text>
+  <text x="81" y="66" font-weight="700">2 identical 2n (46)</text>
+  <text x="81" y="82" opacity=".8">Growth &amp; repair</text>
+  <text x="239" y="32" font-weight="700">Meiosis (gametes)</text>
+  <text x="239" y="50">2n (46) → 2 divisions</text>
+  <text x="239" y="66" font-weight="700">4 diverse n (23)</text>
+  <text x="239" y="82" opacity=".8">Crossing over + assortment</text>
+ </g></svg>`,
+  },
+  {
+    match: /classical conditioning|pavlov|unconditioned|conditioned stimulus|conditioned response|extinction|spontaneous recovery/i,
+    title: 'Classical conditioning sequence',
+    svg: `<svg viewBox="0 0 320 102" role="img" aria-label="Classical conditioning before during and after pairing">
+ <g stroke="currentColor" stroke-opacity=".4">
+  <rect x="8" y="14" width="96" height="74" rx="8" fill="rgba(88,119,105,.15)"/>
+  <rect x="112" y="14" width="96" height="74" rx="8" fill="rgba(225,178,68,.18)"/>
+  <rect x="216" y="14" width="96" height="74" rx="8" fill="rgba(56,135,96,.2)"/>
+ </g>
+ <g fill="currentColor" font-size="9.5" text-anchor="middle" font-family="system-ui,sans-serif">
+  <text x="56" y="32" font-weight="700">1. Before</text>
+  <text x="56" y="50">UCS → UCR</text><text x="56" y="66" opacity=".8">NS → no reflex</text>
+  <text x="160" y="32" font-weight="700">2. Acquisition</text>
+  <text x="160" y="50">NS + UCS → UCR</text><text x="160" y="66" opacity=".8">Repeated pairing</text>
+  <text x="264" y="32" font-weight="700">3. After</text>
+  <text x="264" y="50" font-weight="700">CS → CR</text><text x="264" y="66" opacity=".8">Learned reflex</text>
+ </g></svg>`,
+  },
+  {
+    match: /bronfenbrenner|microsystem|mesosystem|exosystem|macrosystem|chronosystem|ecological/i,
+    title: 'Bronfenbrenner’s ecological systems',
+    svg: `<svg viewBox="0 0 320 132" role="img" aria-label="Bronfenbrenner concentric ecological systems">
+ <g stroke="currentColor" stroke-opacity=".35">
+  <ellipse cx="160" cy="66" rx="150" ry="60" fill="rgba(88,119,105,.1)"/>
+  <ellipse cx="160" cy="66" rx="122" ry="48" fill="rgba(225,178,68,.12)"/>
+  <ellipse cx="160" cy="66" rx="92" ry="36" fill="rgba(56,135,96,.15)"/>
+  <ellipse cx="160" cy="66" rx="60" ry="23" fill="rgba(56,135,96,.24)"/>
+ </g>
+ <g fill="currentColor" font-size="9" text-anchor="middle" font-family="system-ui,sans-serif">
+  <text x="160" y="69" font-weight="700">Micro (home/school)</text>
+  <text x="160" y="42">Meso (links between micro)</text>
+  <text x="160" y="29">Exo (indirect: parent’s job)</text>
+  <text x="160" y="17" font-weight="700">Macro (culture) · Chrono (time)</text>
+ </g></svg>`,
+  },
 ]
 function diagramFor(source) {
   const text =
@@ -611,4 +722,305 @@ function syncReminder() {
     const due = forecast({ ...M, now: Date.now() }, Object.values(bank)).due
     window.StudyNotify.schedule(enabled, h, m, due)
   } catch {}
+}
+
+// Bottom navigation bar + Stats hub
+const HIDE_NAV = new Set(['quiz', 'learning', 'mock', 'triage', 'whyWrong', 'match', 'conflict'])
+function bottomNav(name) {
+  if (HIDE_NAV.has(name)) return ''
+  const tab = ['today', 'settings', 'backups'].includes(name)
+    ? 'today'
+    : ['tools', 'triageSetup', 'whySetup', 'matchSetup', 'search', 'teach', 'pairs', 'author', 'examSetup', 'imported', 'triageDone', 'whyDone', 'matchDone'].includes(name)
+      ? 'tools'
+      : ['stats', 'dashboard', 'concept', 'analytics', 'tracker', 'heat', 'patterns', 'archive', 'summary', 'manage', 'variation'].includes(name)
+        ? 'stats'
+        : 'courses'
+  return `<nav class="bottomNav" aria-label="Main navigation">
+ <button class="${tab === 'today' ? 'on' : ''}" onclick="today()"><span>☀</span>Today</button>
+ <button class="${tab === 'courses' ? 'on' : ''}" onclick="home()"><span>◈</span>Courses</button>
+ <button class="${tab === 'tools' ? 'on' : ''}" onclick="toolsPage()"><span>⚡</span>Tools</button>
+ <button class="${tab === 'stats' ? 'on' : ''}" onclick="statsHub()"><span>◔</span>Stats</button>
+</nav>`
+}
+function statsHub() {
+  refresh()
+  const cs = allConcepts(),
+    studied = cs.filter((c) => c.events.length).length,
+    open = [...M.issues.values()].filter((i) => i.status !== 'Resolved').length,
+    { streak } = consistency()
+  show(
+    'stats',
+    `<h1>Progress & stats</h1>
+ <section class="hero"><em>${esc(profiles()[user])}</em><h2>${studied} / ${cs.length} concepts · ${streak}d streak</h2>
+ <small>${open} open misconception${open === 1 ? '' : 's'} · ${starredIds().length} starred</small></section>
+ <div class="grid">${btn('Concepts', 'dashboard()')}${btn('Confidence', 'analytics()')}${btn('Misconceptions (' + open + ')', 'tracker()')}${btn('Heatmap', 'heatmap()')}</div>
+ ${btn('Learning patterns & consistency', 'patterns()')}
+ ${btn('All study sessions', 'archive()')}
+ ${btn('Manage question concepts', 'manage()')}`,
+  )
+}
+
+// Haptics (Android StudyHaptics with Web Vibration fallback) + swipe-to-next
+function haptic(kind = 'ok') {
+  try {
+    if (window.StudyHaptics) {
+      if (kind === 'error') window.StudyHaptics.error()
+      else window.StudyHaptics.tick()
+    } else if (navigator.vibrate) {
+      navigator.vibrate(kind === 'error' ? [25, 45, 25] : 12)
+    }
+  } catch {}
+}
+let touchStart = null
+document.addEventListener(
+  'touchstart',
+  (e) => {
+    if (e.touches.length !== 1) return
+    touchStart = { x: e.touches[0].clientX, y: e.touches[0].clientY }
+  },
+  { passive: true },
+)
+document.addEventListener(
+  'touchend',
+  (e) => {
+    if (!touchStart || !e.changedTouches.length) return
+    const dx = e.changedTouches[0].clientX - touchStart.x,
+      dy = e.changedTouches[0].clientY - touchStart.y
+    touchStart = null
+    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return
+    if (screen === 'learning' && running()?.step?.ok != null && dx < 0) finishStep(false)
+    else if (screen === 'triage' && profile.triage?.revealed) triageMark(dx < 0)
+  },
+  { passive: true },
+)
+
+// One-tap "Ask AI why my pick was wrong" on active wrong-answer feedback
+function copyWhyMyPickWrong(button) {
+  const a = running()
+  if (!a) return
+  const q = current(),
+    s = a.step
+  const picked = s.solution
+    ? 'I revealed the solution instead of answering.'
+    : s.picks.length
+      ? s.picks.map((i) => q.options[i]).join(' · ')
+      : s.text
+  const text = [
+    `I am a university psychology student studying ${courses[q.s].name} (${courses[q.s].topics[q.t]?.title || 'Topic ' + (q.t + 1)}).`,
+    'Question: ' + q.prompt,
+    'The option I picked: ' + picked,
+    'Correct answer: ' + correctText(q),
+    q.why ? 'Course explanation: ' + q.why : '',
+    'Explain specifically why my chosen option is WRONG compared to the correct answer, what exact clue in the question separates them, and give me one quick memory hook.',
+  ]
+    .filter(Boolean)
+    .join('\n\n')
+  return copyReviewText(text, button)
+}
+
+// Per-course Exam Cheat Sheet (compile wrong, misconceptions, starred, hooks & tips)
+function cheatSheetMarkdown(s) {
+  refresh()
+  const c = courses[s]
+  const qs = Object.values(bank).filter((q) => q.s === s)
+  const wrong = qs.filter((q) => M.byId[q.id]?.at(-1) && !M.byId[q.id].at(-1).ok)
+  const open = [...M.issues.values()].filter((i) => i.status !== 'Resolved' && bank[i.latest.id]?.s === s)
+  const stars = starredIds(String(s)).map((id) => bank[id])
+  const hooks = qs.filter((q) => hookFor(q.id))
+  const cHooks = allConcepts().filter((x) => x.qs[0].s === s && conceptHookFor(x.key))
+  const lines = [`# ${c.name} — Personal Exam Cheat Sheet`, `Generated ${new Date().toLocaleDateString()}`, '']
+  if (open.length) {
+    lines.push('## High-Confidence Misconceptions', '')
+    for (const i of open) {
+      const q = bank[i.latest.id]
+      lines.push(`- **${i.concept.name}**: ${q.prompt}`)
+      lines.push(`  - *Trap (picked)*: ${i.latest.answer}`)
+      lines.push(`  - **Correct**: ${correctText(q)}`)
+      if (q.tip) lines.push(`  - *Tip*: ${q.tip}`)
+    }
+    lines.push('')
+  }
+  if (wrong.length) {
+    lines.push('## Last Answer Incorrect', '')
+    for (const q of wrong) {
+      const last = M.byId[q.id].at(-1)
+      lines.push(`- **${q.prompt}**`)
+      if (last.answer) lines.push(`  - *Your last answer*: ${last.answer}`)
+      lines.push(`  - **Correct**: ${correctText(q)}`)
+      if (q.why) lines.push(`  - *Why*: ${q.why}`)
+      if (q.tip) lines.push(`  - *Tip*: ${q.tip}`)
+    }
+    lines.push('')
+  }
+  if (stars.length) {
+    lines.push('## Starred High-Yield Questions', '')
+    for (const q of stars) {
+      lines.push(`- **${q.prompt}** → ${correctText(q)}`)
+      if (q.tip) lines.push(`  - *Tip*: ${q.tip}`)
+    }
+    lines.push('')
+  }
+  if (hooks.length || cHooks.length) {
+    lines.push('## Personal Memory Hooks', '')
+    for (const x of cHooks) lines.push(`- **${x.name}**: ${conceptHookFor(x.key)}`)
+    for (const q of hooks) lines.push(`- **${q.tags[0]}**: ${hookFor(q.id)}`)
+    lines.push('')
+  }
+  if (!open.length && !wrong.length && !stars.length && !hooks.length && !cHooks.length) {
+    lines.push('## Quick Memory Tips (Starter Sheet)', '')
+    for (const q of qs.filter((q) => q.tip).slice(0, 15))
+      lines.push(`- **${q.tags[0]}**: ${q.tip}`)
+    lines.push('')
+  }
+  return lines.join('\n')
+}
+function cheatSheet(s = courses.indexOf(course)) {
+  const md = cheatSheetMarkdown(s)
+  show(
+    'cheatsheet',
+    back +
+      `<em>${esc(courses[s].name)}</em><h1>Exam cheat sheet</h1>
+ <p class="muted">Compiles your open misconceptions, currently wrong questions, starred items and personal memory hooks.</p>
+ ${btn('Copy Markdown cheat sheet', 'copyCheatSheet(' + s + ',this)', 'primary')}
+ ${btn('Download .md file', 'downloadCheatSheet(' + s + ')')}
+ <article class="card"><pre>${esc(md)}</pre></article>`,
+  )
+}
+function copyCheatSheet(s, button) {
+  return copyReviewText(cheatSheetMarkdown(s), button)
+}
+function downloadCheatSheet(s) {
+  const md = cheatSheetMarkdown(s)
+  const slug = courses[s].name.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '-cheat-sheet.md'
+  if (window.StudyFiles?.exportBackup) {
+    window.StudyFiles.exportBackup(md)
+    return
+  }
+  const blob = new Blob([md], { type: 'text/markdown' })
+  const a = document.createElement('a')
+  a.href = URL.createObjectURL(blob)
+  a.download = slug
+  a.click()
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000)
+}
+
+// Custom courses for future semesters
+function newCoursePage() {
+  show(
+    'newCourse',
+    back +
+      `<h1>New custom course</h1>
+ <p class="muted">Create a course for another class or next semester, then populate it via lecture-notes JSON import or manual questions.</p>
+ <form onsubmit="createCourse();return false">
+ <label>Course name<input id="courseName" required maxlength="80" placeholder="e.g., Social Psychology"></label>
+ <label>Topics · one per line<textarea id="courseTopics" required maxlength="2000" placeholder="Social Cognition\nAttitudes & Persuasion\nGroup Dynamics"></textarea></label>
+ <button class="primary">Create course</button></form>`,
+  )
+}
+function createCourse() {
+  const name = field('courseName').trim()
+  const list = unique(
+    field('courseTopics')
+      .split('\n')
+      .map((x) => x.trim())
+      .filter(Boolean),
+  )
+  if (!name || !list.length) return
+  profile.courses ??= []
+  profile.courses.push({ name, topics: list.map((title) => ({ title })) })
+  if (commit()) {
+    syncCustomCourses()
+    openCourse(courses.length - 1)
+  }
+}
+function addCourseQuestionPage(s) {
+  const c = courses[s]
+  show(
+    'variation',
+    back +
+      `<em>${esc(c.name)}</em><h1>Add a question</h1>
+ <form onsubmit="saveCourseQuestion(${s});return false">
+ ${selectBox('cqTopic', 'Topic', optionsFor(c.topics.map((t) => t.title)), 0)}
+ <label>Concept<input id="cqConcept" required maxlength="80" placeholder="e.g., Cognitive dissonance"></label>
+ <label>Question prompt<textarea id="cqPrompt" required maxlength="700"></textarea></label>
+ <label>Options · one per line, correct option first<textarea id="cqOpts" required maxlength="1800"></textarea></label>
+ <label>Why this answer is correct<textarea id="cqWhy" required maxlength="1000"></textarea></label>
+ <label>Memory tip (optional)<input id="cqTip" maxlength="240"></label>
+ <p id="cqErr" role="alert"></p><button class="primary">Save question</button></form>`,
+  )
+}
+function saveCourseQuestion(s) {
+  const t = +field('cqTopic'),
+    concept = field('cqConcept').trim(),
+    prompt = field('cqPrompt').trim(),
+    why = field('cqWhy').trim(),
+    tip = field('cqTip').trim()
+  const options = field('cqOpts')
+    .split('\n')
+    .map((x) => x.trim())
+    .filter(Boolean)
+  const err = (m) => (document.getElementById('cqErr').textContent = m)
+  if (!concept || !prompt || !why || options.length < 2 || options.length > 8)
+    return err('Fill all required fields with 2–8 options.')
+  if (new Set(options.map((x) => x.toLowerCase())).size !== options.length)
+    return err('All options must be distinct.')
+  const id = variationId(s, 'local')
+  profile.custom ??= {}
+  profile.custom[id] = {
+    id,
+    s,
+    t,
+    d: 1,
+    prompt,
+    options,
+    format: 'Choice',
+    why,
+    tip,
+    correct: [0],
+    tags: [concept],
+  }
+  if (commit()) {
+    refresh()
+    openCourse(s)
+  }
+}
+
+// On-demand in-app GitHub Releases update checker
+const installedVersion = () => window.StudyApp?.version?.() || '1.12'
+function compareSemver(a, b) {
+  const pa = String(a).replace(/^v/i, '').split('.').map(Number)
+  const pb = String(b).replace(/^v/i, '').split('.').map(Number)
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+    const diff = (pa[i] || 0) - (pb[i] || 0)
+    if (diff) return diff
+  }
+  return 0
+}
+function openReleaseUrl(url) {
+  if (window.StudyApp?.openUrl) window.StudyApp.openUrl(url)
+  else window.open(url, '_blank')
+}
+async function checkUpdate(button) {
+  const el = document.getElementById('updateStatus')
+  const local = installedVersion()
+  if (el) el.textContent = 'Checking GitHub Releases…'
+  if (button) button.disabled = true
+  try {
+    const res = await fetch('https://api.github.com/repos/HaruvF/study-app/releases/latest', {
+      headers: { Accept: 'application/vnd.github+json' },
+    })
+    if (!res.ok) throw Error('HTTP ' + res.status)
+    const data = await res.json()
+    const tag = String(data.tag_name || '')
+    const apk = (data.assets || []).find((a) => a.name === 'Study.apk')?.browser_download_url || data.html_url
+    if (compareSemver(tag, local) > 0) {
+      el.innerHTML = `<article class="card"><em class="good">Update available · ${esc(tag)}</em><p>Installed: v${esc(local)}</p><pre>${esc((data.body || '').slice(0, 500))}</pre>${btn('Download ' + tag + ' APK', "openReleaseUrl('" + apk.replaceAll("'", '') + "')", 'primary')}</article>`
+    } else {
+      el.innerHTML = `<p class="good">You’re on the latest version (v${esc(local)}).</p>`
+    }
+  } catch {
+    el.innerHTML = `<p class="muted">Could not check updates (offline or rate-limited). Installed: v${esc(local)}.</p>`
+  } finally {
+    if (button) button.disabled = false
+  }
 }

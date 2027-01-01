@@ -801,4 +801,124 @@ console.log(
   assert(!w.document.querySelector('.whyBox'))
   w.finishStep(false)
   console.log('All 845+ explanations, memory tips and 180 Evolution questions passed')
+
+  // 10. Verify 100% concept mastery coverage (Application/Scenario + multi-difficulty)
+  const gapCount = run(`(() => {
+    const byC = new Map();
+    for (const q of Object.values(catalog)) {
+      const k = q.s + '/' + q.t + '/' + q.tags[0];
+      if (!byC.has(k)) byC.set(k, []);
+      byC.get(k).push(q);
+    }
+    let gaps = 0;
+    for (const qs of byC.values()) {
+      const hasApp = qs.some(q => q.format === 'Application' || q.format === 'Scenario');
+      const diffs = new Set(qs.map(q => q.d)).size;
+      if (!hasApp || diffs < 2) gaps++;
+    }
+    return gaps;
+  })()`)
+  assert.equal(gapCount, 0)
+
+  // 11. Bottom navigation bar & Stats hub
+  w.home()
+  assert(w.document.querySelector('nav.bottomNav'))
+  w.statsHub()
+  assert(w.document.querySelector('nav.bottomNav'))
+  assert(text().includes('Progress & stats'))
+
+  // 12. Haptics, Ask AI why my pick was wrong, and swipe-to-next
+  let ticks = 0,
+    errs = 0,
+    whyPickCopied = ''
+  w.StudyHaptics = { tick: () => ticks++, error: () => errs++ }
+  w.StudyClipboard = { copy: (t) => (whyPickCopied = t) }
+  w.begin(['0.0', '0.1'], 'target')
+  assert(!w.document.querySelector('nav.bottomNav'))
+  w.pick(1)
+  w.judge(3)
+  assert.equal(errs, 1)
+  const whyPickBtn = w.document.querySelector('[onclick="copyWhyMyPickWrong(this)"]')
+  assert(whyPickBtn)
+  w.copyWhyMyPickWrong(whyPickBtn)
+  assert(whyPickCopied.includes('The option I picked:') && whyPickCopied.includes('WRONG'))
+  // Simulate swipe left to advance
+  const mkTouch = (type, x, y) => {
+    const ev = new w.Event(type)
+    ev.touches = type === 'touchstart' ? [{ clientX: x, clientY: y }] : []
+    ev.changedTouches = [{ clientX: x, clientY: y }]
+    return ev
+  }
+  w.document.dispatchEvent(mkTouch('touchstart', 260, 200))
+  w.document.dispatchEvent(mkTouch('touchend', 120, 205))
+  assert.equal(run('running().k'), 1)
+  w.pick(0)
+  w.judge(3)
+  assert.equal(ticks, 1)
+  w.finishStep(false)
+
+  // 13. All 6 new SVG diagrams match properly
+  for (const probe of [
+    'action potential depolarization',
+    'left ventricle pulmonary artery',
+    'hypothalamus pituitary thyroid negative feedback',
+    'meiosis haploid gametes crossing over',
+    'classical conditioning Pavlov UCS',
+    'Bronfenbrenner microsystem macrosystem',
+  ]) {
+    assert(run('diagramFor(' + JSON.stringify(probe) + ')').includes('<svg'))
+  }
+
+  // 14. Exam cheat sheet export & copy
+  w.openCourse(0)
+  w.cheatSheet(0)
+  let sheetCopied = ''
+  w.StudyClipboard = { copy: (t) => (sheetCopied = t) }
+  w.copyCheatSheet(0, w.document.querySelector('[onclick^="copyCheatSheet"]'))
+  assert(sheetCopied.includes('Personal Exam Cheat Sheet') && sheetCopied.includes('Last Answer Incorrect'))
+
+  // 15. Custom courses & profile isolation
+  w.newCoursePage()
+  w.document.getElementById('courseName').value = 'Social Psychology'
+  w.document.getElementById('courseTopics').value = 'Social Cognition\nGroup Dynamics'
+  w.createCourse()
+  assert.equal(run('courses.length'), 6)
+  assert.equal(run('course.name'), 'Social Psychology')
+  w.addCourseQuestionPage(5)
+  w.document.getElementById('cqConcept').value = 'Cognitive dissonance'
+  w.document.getElementById('cqPrompt').value = 'What produces cognitive dissonance?'
+  w.document.getElementById('cqOpts').value = 'Inconsistency between beliefs and actions\nHigh sleep quality\nRandom noise\nPure reflex'
+  w.document.getElementById('cqWhy').value = 'Festinger defined dissonance as tension from conflicting cognitions.'
+  w.saveCourseQuestion(5)
+  assert(run('Object.values(bank).some(q => q.s === 5 && q.tags[0] === "Cognitive dissonance")'))
+  // Switch to new learner -> custom courses are profile-isolated
+  w.settings()
+  w.document.getElementById('name').value = 'Isolation check'
+  w.newUser()
+  assert.equal(run('courses.length'), 5)
+
+  // 16. In-app GitHub Releases update checker
+  assert.equal(run('compareSemver("v1.13", "1.12")'), 1)
+  assert.equal(run('compareSemver("v1.12", "1.12")'), 0)
+  assert.equal(run('compareSemver("v1.9", "1.12")'), -3)
+  let openedUrl = ''
+  w.StudyApp = { version: () => '1.12', openUrl: (u) => (openedUrl = u) }
+  w.fetch = async () => ({
+    ok: true,
+    json: async () => ({
+      tag_name: 'v1.13',
+      body: 'New features',
+      html_url: 'https://github.com/HaruvF/study-app/releases/tag/v1.13',
+      assets: [{ name: 'Study.apk', browser_download_url: 'https://github.com/HaruvF/study-app/releases/download/v1.13/Study.apk' }],
+    }),
+  })
+  w.settings()
+  w.checkUpdate(w.document.querySelector('[onclick="checkUpdate(this)"]')).then(() => {
+    assert(w.document.getElementById('updateStatus').textContent.includes('Update available · v1.13'))
+    w.openReleaseUrl('https://github.com/HaruvF/study-app/releases/download/v1.13/Study.apk')
+    assert.equal(openedUrl, 'https://github.com/HaruvF/study-app/releases/download/v1.13/Study.apk')
+    console.log(
+      '100% concept mastery coverage, bottom nav, haptics, swipe, why-my-pick, 11 SVG diagrams, cheat sheet, custom courses and update checker passed',
+    )
+  })
 }
