@@ -45,7 +45,7 @@ w=load(w.localStorage['studyV2-1']);w.historyView();assert.equal(w.data.history.
 console.log('180 option sets, 20 quizzes, resume, scoring and history passed')
 w.subjects()
 assert.equal(w.document.querySelectorAll('button.row').length,5)
-for(const [index,count] of [180,105,140,240,80].entries()){
+for(const [index,count] of [180,105,140,240,180].entries()){
  w.openCourse(index)
  assert.equal(w.pool(-1).length,count)
  for(const id of w.pool(-1)){

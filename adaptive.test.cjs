@@ -779,19 +779,26 @@ console.log(
   )
 
   // Verify every single question in the catalog has a substantive explanation,
-  // and that "Why this answer is correct" shows only on wrong answers.
+  // Evolution has 180 questions (18 topics), memory tips are populated and displayed,
+  // and "Why this answer is correct" shows only on wrong answers.
+  assert.equal(run('courses[4].topics.length'), 18)
+  assert.equal(run('courses[4].topics.reduce((n,t)=>n+t.items.length,0)'), 180)
   const allBank = run('Object.values(bank)')
   assert.equal(allBank.filter((q) => !q.why || q.why.trim().length < 20).length, 0)
-  one('0.0')
+  const withTips = allBank.filter((q) => q.tip && q.tip.trim().length > 10)
+  assert(withTips.length >= 500)
+  const tipId = withTips[0].id
+  one(tipId)
   w.pick(1)
   w.judge(2)
   assert(w.document.querySelector('.whyBox'))
   assert(w.document.querySelector('.whyBox').textContent.includes('Why this answer is correct'))
+  assert(w.document.querySelector('.tipBox'))
   w.finishStep(false)
   one('0.1')
   w.pick(0)
   w.judge(3)
   assert(!w.document.querySelector('.whyBox'))
   w.finishStep(false)
-  console.log('All 745+ explanations present and displayed on wrong answers passed')
+  console.log('All 845+ explanations, memory tips and 180 Evolution questions passed')
 }

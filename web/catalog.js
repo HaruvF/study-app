@@ -48,6 +48,16 @@ const groups = [
     'Consciousness and causation:1-5|Evolution of consciousness:6-10',
     'Memetic transmission:1-7|Cultural evolution:8-10',
     'Language faculty:1-7|Language adaptation:8-10',
+    'Sexual selection and mate choice:1-5|Parental investment:6-10',
+    'Kin selection and inclusive fitness:1-5|Reciprocal altruism and cooperation:6-10',
+    'Evolutionary psychology and EEA:1-5|Mental modularity:6-10',
+    'Social brain hypothesis:1-5|Theory of mind and coalitions:6-10',
+    'Evolution of emotions:1-5|Evolutionary morality and ethics:6-10',
+    'Adaptive heuristics and error management:1-6|Perceptual adaptations:7-10',
+    'Dual-inheritance theory:1-5|Gene-culture coevolution:6-10',
+    'Hominin evolution:1-5|Brain expansion hypotheses:6-10',
+    'Evolutionary psychiatry:1-5|Mismatch and defensive adaptations:6-10',
+    'Spandrels and exaptation:1-5|Tinbergen four questions and critiques:6-10',
   ],
 ]
 const formats = [
@@ -73,7 +83,7 @@ courses.forEach((c, s) =>
         for (let i = lo; i <= hi; i++) tags[i - 1].push(name)
       }
     }
-    topic.items.forEach(([prompt, c, d1, d2, d3, why], i) => {
+    topic.items.forEach(([prompt, c, d1, d2, d3, why, tip], i) => {
       const options = [c, d1, d2, d3]
       const id = s + '.' + (t * topic.items.length + i)
       // Conservative editorial defaults, editable in the concept manager.
@@ -91,6 +101,7 @@ courses.forEach((c, s) =>
         prompt,
         options,
         why: why || '',
+        tip: tip || '',
         tags: tags[i],
         format,
         d: format === 'Scenario' ? 2 : format === 'Comparison' ? 1 : 0,

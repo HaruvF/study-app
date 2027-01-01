@@ -188,9 +188,12 @@ function selectAnswer(j) {
     j === null ? '' : j === id ? 'Correct!' : 'Incorrect. Correct answer — ' + item(id)[1]
   const whyEl = document.querySelector('#why')
   if (whyEl) {
-    const showWhy = j !== null && j !== id && item(id)[5]
+    const showWhy = j !== null && j !== id && (item(id)[5] || item(id)[6])
     whyEl.hidden = !showWhy
-    whyEl.innerHTML = showWhy ? `<em>Why this answer is correct</em><p>${esc(item(id)[5])}</p>` : ''
+    whyEl.innerHTML = showWhy
+      ? (item(id)[5] ? `<em>Why this answer is correct</em><p>${esc(item(id)[5])}</p>` : '') +
+        (item(id)[6] ? `<p><small>💡 Memory tip — ${esc(item(id)[6])}</small></p>` : '')
+      : ''
   }
   document.querySelector('#skip').hidden = j !== null
   document.querySelector('#submit').disabled = j === null
@@ -305,6 +308,7 @@ function lastIncorrect() {
           answer: latest.answer || '',
           correct: typeof correctText === 'function' ? correctText(q) : q.options[q.correct[0]],
           why: q.why || '',
+          tip: q.tip || '',
           time: latest.time || 0,
         })
     }
@@ -329,6 +333,7 @@ function lastIncorrect() {
         answer: rec ? option(num, rec.j) : '',
         correct: item(num)[1],
         why: item(num)[5] || '',
+        tip: item(num)[6] || '',
         time: rec?.time || 0,
       })
   }
@@ -370,6 +375,7 @@ function courseMistakes(topicFilter = -1) {
                 (x.answer ? `<p class="bad">Your last answer — ${esc(x.answer)}</p>` : '') +
                 `<p class="good">Correct answer — ${esc(x.correct)}</p>` +
                 (x.why ? `<p>${esc(x.why)}</p>` : '') +
+                (x.tip ? `<p><small>💡 Memory tip — ${esc(x.tip)}</small></p>` : '') +
                 `</article>`
               )
             })

@@ -283,7 +283,7 @@ function triagePage() {
  <h2>${esc(q.prompt)}</h2>
  ${
    t.revealed
-     ? `<section class="card"><p class="good"><strong>${esc(correctText(q))}</strong></p><p>${esc(q.why || '')}</p>${diagramFor(q)}${hookBox(q)}</section>
+     ? `<section class="card"><p class="good"><strong>${esc(correctText(q))}</strong></p><p>${esc(q.why || '')}</p>${q.tip ? `<div class="tipBox"><em>💡 Memory tip</em><p>${esc(q.tip)}</p></div>` : ''}${diagramFor(q)}${hookBox(q)}</section>
  <div class="grid">${btn('Still shaky · re-queue', 'triageMark(false)')}${btn('Got it · clear ✓', 'triageMark(true)', 'primary')}</div>`
      : btn('Reveal answer', 'triageReveal()', 'primary')
  }`,
@@ -368,6 +368,7 @@ function whyWrongPage() {
      : `<section class="card"><p class="good"><strong>Correct answer — ${esc(correctText(q))}</strong></p>
  ${q.reasons?.[cur.d] ? `<p class="bad">Why distractor fails — ${esc(q.reasons[cur.d])}</p>` : ''}
  ${q.why ? `<p>${esc(q.why)}</p>` : ''}
+ ${q.tip ? `<div class="tipBox"><em>💡 Memory tip</em><p>${esc(q.tip)}</p></div>` : ''}
  ${diagramFor(q)}${hookBox(q)}</section>
  <div class="grid">${btn('Wasn’t sure', 'markWhyWrong(false)')}${btn('I knew why ✓', 'markWhyWrong(true)', 'primary')}</div>`
  }`,

@@ -233,8 +233,19 @@ details {
   background: #f6f6ef;
   border-left: 4px solid #388760;
 }
-.whyBox p {
+.whyBox p,
+.tipBox p {
   margin: 6px 0 0;
+}
+.tipBox {
+  margin: 10px 0;
+  padding: 12px 15px;
+  border-radius: 14px;
+  background: #fdf9ea;
+  border-left: 4px solid #c58c19;
+}
+.tipLine {
+  margin: 8px 0;
 }
 .hookBox label {
   margin: 6px 0;
@@ -253,12 +264,16 @@ details {
 }
 @media (prefers-color-scheme: dark) {
   .diagram,
-  .whyBox {
+  .whyBox,
+  .tipBox {
     background: #142b24;
     border-color: #456d5b;
   }
   .whyBox {
     border-left-color: #9fe7bc;
+  }
+  .tipBox {
+    border-left-color: #f8d598;
   }
   .diagram figcaption {
     color: #b4ccbe;

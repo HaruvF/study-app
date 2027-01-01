@@ -8,7 +8,8 @@
         "Mitosis",
         "Binary fission in somatic stem cells",
         "Asymmetric mitotic division of germ-line tissue",
-        "Meiosis consists of one round of DNA replication followed by two successive nuclear divisions (meiosis I and II), halving the diploid chromosome count (46) to produce haploid gametes (23), whereas mitosis preserves the diploid number."
+        "Meiosis consists of one round of DNA replication followed by two successive nuclear divisions (meiosis I and II), halving the diploid chromosome count (46) to produce haploid gametes (23), whereas mitosis preserves the diploid number.",
+        "Meiosis = 'Makes Mini' (halves chromosomes for gametes); Mitosis = 'Makes My Toes' (identical diploid copies)."
       ],
       [
         "Why does advanced maternal age increase the risk of trisomy 21?",
@@ -16,7 +17,8 @@
         "Mitotic spindles in the uterus degrade over time.",
         "Maternal telomerase activity stops completely at age 35.",
         "Sperm cells preferentially fertilize aneuploid eggs in older mothers.",
-        "Primary oocytes enter meiosis I during fetal life and remain arrested in prophase I for decades until ovulation; over time, cohesin complexes degrade, increasing the risk of homologous chromosome nondisjunction."
+        "Primary oocytes enter meiosis I during fetal life and remain arrested in prophase I for decades until ovulation; over time, cohesin complexes degrade, increasing the risk of homologous chromosome nondisjunction.",
+        "Picture oocytes 'paused in prophase I since before birth'—decades on pause let chromosome glue (cohesin) wear down."
       ],
       [
         "Monozygotic (MZ) twins originate from:",
@@ -24,7 +26,8 @@
         "Two separate eggs fertilized by two different sperm cells",
         "One egg fertilized simultaneously by two sperm cells",
         "Two eggs fertilized by the same sperm cell",
-        "Monozygotic twins arise when a single fertilized zygote splits mitotically early in embryonic development into two genetically near-identical embryos, whereas dizygotic twins come from two separately fertilized eggs."
+        "Monozygotic twins arise when a single fertilized zygote splits mitotically early in embryonic development into two genetically near-identical embryos, whereas dizygotic twins come from two separately fertilized eggs.",
+        "Mono = one, zygote = fertilized egg -> one zygote splits in two."
       ],
       [
         "Why can monozygotic twins still show differences in personality or disease risk despite sharing ~100% of their DNA sequence?",
@@ -32,7 +35,8 @@
         "One twin inherits more maternal chromosomes than the other.",
         "Their somatic cells undergo meiosis after birth.",
         "Only one twin expresses autosomal recessive alleles.",
-        "Non-shared environmental exposures and differential epigenetic marks (such as DNA methylation and histone modifications) alter chromatin accessibility and gene transcription even when two individuals share virtually identical DNA sequences."
+        "Non-shared environmental exposures and differential epigenetic marks (such as DNA methylation and histone modifications) alter chromatin accessibility and gene transcription even when two individuals share virtually identical DNA sequences.",
+        "Same DNA book, different bookmarks (epigenetic marks) and life chapters (non-shared environments)."
       ],
       [
         "Two healthy carrier parents ($Aa \\times Aa$) already have one child with an autosomal recessive disorder. What is the probability their second child will be affected?",
@@ -40,7 +44,8 @@
         "0%",
         "50%",
         "75%",
-        "Each pregnancy is an independent Mendelian event: a cross between two heterozygous carriers ($Aa \\times Aa$) produces $AA$, $Aa$, $aA$, and $aa$ in a 1:2:1 ratio, giving a constant 25% probability of an affected ($aa$) child."
+        "Each pregnancy is an independent Mendelian event: a cross between two heterozygous carriers ($Aa \\times Aa$) produces $AA$, $Aa$, $aA$, and $aa$ in a 1:2:1 ratio, giving a constant 25% probability of an affected ($aa$) child.",
+        "Genes have no memory—every pregnancy flips the same 1-in-4 (25%) Mendelian coin."
       ],
       [
         "An unaffected father and a carrier mother ($X^AX^a$) have a child. What is the probability the child is an affected male?",
@@ -48,7 +53,8 @@
         "12.5%",
         "50%",
         "100% because all sons inherit the mother's mutated X chromosome",
-        "Crossing an unaffected father ($X^AY$) with a carrier mother ($X^AX^a$) yields four equally likely genotypes ($X^AX^A$, $X^AX^a$, $X^AY$, $X^aY$), so 1 in 4 (25%) is an affected hemizygous male ($X^aY$)."
+        "Crossing an unaffected father ($X^AY$) with a carrier mother ($X^AX^a$) yields four equally likely genotypes ($X^AX^A$, $X^AX^a$, $X^AY$, $X^aY$), so 1 in 4 (25%) is an affected hemizygous male ($X^aY$).",
+        "Half the babies are boys (50%), and half of those inherit the mother's affected X (50%) -> 50% × 50% = 25%."
       ],
       [
         "Which process synthesizes an mRNA strand from a DNA template in the nucleus?",
@@ -56,7 +62,8 @@
         "Translation",
         "Replication",
         "Alternative splicing of polypeptide chains",
-        "Transcription is the nuclear process in which RNA polymerase synthesizes a complementary mRNA strand from a DNA template, whereas translation decodes mRNA into protein at the ribosome and replication copies DNA."
+        "Transcription is the nuclear process in which RNA polymerase synthesizes a complementary mRNA strand from a DNA template, whereas translation decodes mRNA into protein at the ribosome and replication copies DNA.",
+        "Trans-SCRIPT-ion copies DNA into an mRNA script (same language); Trans-LATION converts it into a new language (protein)."
       ],
       [
         "How can a single human gene produce multiple distinct protein isoforms?",
@@ -64,7 +71,8 @@
         "By shifting the ribosomal reading frame during translation",
         "By mutating the DNA sequence in the nucleus before each division",
         "By duplicating the entire chromosome in target tissues",
-        "During pre-mRNA processing, the spliceosome excises introns and can join different combinations of exons (alternative splicing), enabling one gene locus to encode multiple structurally and functionally distinct protein isoforms."
+        "During pre-mRNA processing, the spliceosome excises introns and can join different combinations of exons (alternative splicing), enabling one gene locus to encode multiple structurally and functionally distinct protein isoforms.",
+        "EXons are EXpressed (kept and remixed); INtrons stay IN the nucleus (cut out)."
       ],
       [
         "A point mutation changes an mRNA codon from UAC to UAA (a stop codon). What is the direct result?",
@@ -72,7 +80,8 @@
         "A single amino acid substitution with no change in protein length",
         "Failure of RNA polymerase to bind the promoter",
         "Insertion of an extra nucleotide into the DNA backbone",
-        "Replacing a tyrosine codon (UAC) with a stop codon (UAA) is a nonsense mutation that halts ribosomal elongation prematurely, yielding a truncated and typically nonfunctional polypeptide."
+        "Replacing a tyrosine codon (UAC) with a stop codon (UAA) is a nonsense mutation that halts ribosomal elongation prematurely, yielding a truncated and typically nonfunctional polypeptide.",
+        "Remember the 3 stop codons: UAA ('U Are Away'), UAG ('U Are Gone'), UGA ('U Go Away')—all cause premature stop."
       ],
       [
         "Why is a single-base deletion in a coding region usually more disruptive than a single-base substitution?",
@@ -80,7 +89,8 @@
         "It prevents DNA from condensing into chromatin.",
         "It always deletes an entire chromosome arm.",
         "It stops all tRNA molecules from entering the ribosome.",
-        "Because mRNA is read in non-overlapping triplet codons, deleting a single nucleotide shifts the reading frame for every downstream codon (frameshift mutation), scrambling the remaining amino acid sequence and often creating a premature stop codon."
+        "Because mRNA is read in non-overlapping triplet codons, deleting a single nucleotide shifts the reading frame for every downstream codon (frameshift mutation), scrambling the remaining amino acid sequence and often creating a premature stop codon.",
+        "Read triplets like 'THE CAT ATE THE RAT'—delete one letter and every word after turns to gibberish (frameshift)."
       ],
       [
         "Which chromosomal karyotype corresponds to Turner syndrome?",
@@ -88,7 +98,8 @@
         "47,XXY",
         "47,XY,+21",
         "Deletion 7q11.23",
-        "Turner syndrome results from monosomy X (45,X), the absence of a second sex chromosome, whereas 47,XXY causes Klinefelter syndrome, 47,XY,+21 causes Down syndrome, and 7q11.23 deletion causes Williams syndrome."
+        "Turner syndrome results from monosomy X (45,X), the absence of a second sex chromosome, whereas 47,XXY causes Klinefelter syndrome, 47,XY,+21 causes Down syndrome, and 7q11.23 deletion causes Williams syndrome.",
+        "Turner has only one X (45,X); Klinefelter has an extra X (47,XXY)."
       ],
       [
         "Williams syndrome—characterized by hypersociability alongside visuospatial deficits—is caused by:",
@@ -96,7 +107,8 @@
         "Trisomy 21",
         "Deletion 22q11.2",
         "An extra X chromosome in males",
-        "Williams syndrome is caused by a hemizygous microdeletion on the long arm of chromosome 7 (7q11.23) encompassing genes such as ELN and LIMK1, producing its characteristic hypersociability alongside visuospatial deficits."
+        "Williams syndrome is caused by a hemizygous microdeletion on the long arm of chromosome 7 (7q11.23) encompassing genes such as ELN and LIMK1, producing its characteristic hypersociability alongside visuospatial deficits.",
+        "Williams = '7-11' (7q11.23)—friendly like a welcoming 24/7 store clerk, yet struggles with maps (visuospatial)."
       ],
       [
         "What does DNA methylation typically do to gene expression?",
@@ -104,7 +116,8 @@
         "Permanently deletes the methylated nucleotides",
         "Doubles the rate of ribosomal translation",
         "Converts RNA back into double-stranded DNA",
-        "Adding methyl groups to cytosine bases in CpG islands near gene promoters recruits methyl-binding proteins and compacts chromatin, impeding transcription factor binding and reducing or silencing gene transcription without altering the DNA sequence."
+        "Adding methyl groups to cytosine bases in CpG islands near gene promoters recruits methyl-binding proteins and compacts chromatin, impeding transcription factor binding and reducing or silencing gene transcription without altering the DNA sequence.",
+        "Methylation = Mutes the gene ('M for Mute')."
       ],
       [
         "How does histone acetylation generally affect chromatin structure?",
@@ -112,7 +125,8 @@
         "It tightly condenses chromatin to permanently shut down the gene.",
         "It breaks the phosphodiester bonds of the DNA double helix.",
         "It removes telomeres from the ends of chromosomes.",
-        "Histone acetyltransferases add acetyl groups to positively charged lysine tails on histones, weakening their electrostatic attraction to negatively charged DNA and opening chromatin into transcriptionally accessible euchromatin."
+        "Histone acetyltransferases add acetyl groups to positively charged lysine tails on histones, weakening their electrostatic attraction to negatively charged DNA and opening chromatin into transcriptionally accessible euchromatin.",
+        "Acetylation = Activates ('A for Access'—loosens chromatin for transcription)."
       ],
       [
         "Epigenetic marks are best described as:",
@@ -120,7 +134,8 @@
         "Permanent changes to the underlying DNA nucleotide sequence",
         "Random mutations acquired only during fetal development",
         "Chromosomal translocations that occur during meiosis I",
-        "Epigenetic marks—such as DNA methylation and histone modifications—dynamically and reversibly regulate gene transcription without altering the underlying nucleotide sequence of DNA."
+        "Epigenetic marks—such as DNA methylation and histone modifications—dynamically and reversibly regulate gene transcription without altering the underlying nucleotide sequence of DNA.",
+        "Epi- = 'upon/above' (Greek): reversible sticky notes placed on top of DNA without rewriting the text."
       ],
       [
         "A trait has a heritability of 50% in a studied population. What does this mean?",
@@ -128,7 +143,8 @@
         "50% of an individual's trait is caused by their genes.",
         "Half of the trait cannot be changed by any environmental intervention.",
         "The trait is passed down to exactly 50% of offspring.",
-        "Heritability ($h^2$) is a population-level variance statistic expressing the proportion of phenotypic variance in a studied population attributable to genetic differences, not the percentage of an individual's trait caused by genes."
+        "Heritability ($h^2$) is a population-level variance statistic expressing the proportion of phenotypic variance in a studied population attributable to genetic differences, not the percentage of an individual's trait caused by genes.",
+        "Heritability describes group variance, never '50% of one individual's trait'."
       ],
       [
         "In Falconer's twin logic, if monozygotic twins are much more similar on a trait than dizygotic twins, this indicates:",
@@ -136,7 +152,8 @@
         "Strong shared-environment effects",
         "Purely random measurement error",
         "Complete absence of environmental influence",
-        "Because monozygotic twins share ~100% of segregating alleles while dizygotic twins share ~50% on average (with both sharing a rearing environment), markedly greater MZ than DZ resemblance indicates genetic influence."
+        "Because monozygotic twins share ~100% of segregating alleles while dizygotic twins share ~50% on average (with both sharing a rearing environment), markedly greater MZ than DZ resemblance indicates genetic influence.",
+        "MZ twins share ~100% of genes vs DZ ~50%—when MZ similarity pulls far ahead of DZ, genetics is driving the gap."
       ],
       [
         "Why did Turkheimer et al. find high IQ heritability in affluent families but low IQ heritability in impoverished families?",
@@ -144,7 +161,8 @@
         "Genetics only operates in high-income environments.",
         "Poverty permanently mutates the genes responsible for intelligence.",
         "Shared environment has no effect on cognitive development.",
-        "Heritability is a context-dependent ratio of genetic variance to total phenotypic variance; in impoverished environments, large environmental disparities account for a greater share of IQ variance, lowering the proportion attributable to genetics."
+        "Heritability is a context-dependent ratio of genetic variance to total phenotypic variance; in impoverished environments, large environmental disparities account for a greater share of IQ variance, lowering the proportion attributable to genetics.",
+        "Heritability is a ratio (genetic / total variance)—when poverty inflates environmental variance, the genetic slice shrinks."
       ],
       [
         "How does the $APOE\\ \\varepsilon4$ allele differ from mutations in $APP$, $PSEN1$, or $PSEN2$ in Alzheimer's disease?",
@@ -152,7 +170,8 @@
         "$APOE\\ \\varepsilon4$ is a deterministic cause, whereas $APP$ only raises risk slightly.",
         "$APOE\\ \\varepsilon4$ is only inherited through the Y chromosome.",
         "Neither has any measurable effect on Alzheimer's disease risk.",
-        "Autosomal dominant mutations in $APP$, $PSEN1$, or $PSEN2$ are high-penetrance, largely deterministic causes of early-onset familial Alzheimer's disease, whereas $APOE\\ \\varepsilon4$ is a common susceptibility allele that raises probabilistic risk without guaranteeing disease."
+        "Autosomal dominant mutations in $APP$, $PSEN1$, or $PSEN2$ are high-penetrance, largely deterministic causes of early-onset familial Alzheimer's disease, whereas $APOE\\ \\varepsilon4$ is a common susceptibility allele that raises probabilistic risk without guaranteeing disease.",
+        "APOE ε4 = probabilistic risk ('susceptibility'); APP/PSEN1/PSEN2 = deterministic familial mutations."
       ],
       [
         "What does \"polygenic\" mean in behavioural genetics?",
@@ -160,7 +179,8 @@
         "A single gene causes dozens of unrelated physical traits.",
         "A trait is determined solely by mitochondrial DNA.",
         "Only two alleles exist for a given behavioural trait in the human population.",
-        "Most complex behavioural traits are polygenic, arising from the cumulative additive effects of thousands of genetic variants each exerting a very small effect rather than a single Mendelian locus."
+        "Most complex behavioural traits are polygenic, arising from the cumulative additive effects of thousands of genetic variants each exerting a very small effect rather than a single Mendelian locus.",
+        "Poly- = 'many', -genic = 'genes': thousands of tiny genetic nudges adding up."
       ],
       [
         "What is pleiotropy?",
@@ -168,7 +188,8 @@
         "When environmental stress eliminates genetic variance",
         "When two identical twins share the exact same placenta",
         "When a recessive allele masks a dominant allele",
-        "Pleiotropy occurs when a single gene or genetic variant influences multiple distinct phenotypic traits or disorders, often because its protein product participates in several biological pathways or tissues."
+        "Pleiotropy occurs when a single gene or genetic variant influences multiple distinct phenotypic traits or disorders, often because its protein product participates in several biological pathways or tissues.",
+        "Pleio- = 'more/many' (Greek): one gene wearing many hats across multiple traits."
       ],
       [
         "A polygenic score (PGS) is:",
@@ -176,7 +197,8 @@
         "A definitive clinical diagnosis of a psychiatric disorder",
         "The total number of chromosomes in a karyotype",
         "A measure of telomere length in peripheral white blood cells",
-        "A polygenic score (PGS) sums many GWAS-identified risk alleles weighted by their estimated effect sizes to index an individual's probabilistic liability, rather than providing a deterministic clinical diagnosis."
+        "A polygenic score (PGS) sums many GWAS-identified risk alleles weighted by their estimated effect sizes to index an individual's probabilistic liability, rather than providing a deterministic clinical diagnosis.",
+        "Think of a PGS like a weather forecast (probabilistic liability), not a clinical diagnosis."
       ],
       [
         "What is \"genetic nurture\"?",
@@ -184,7 +206,8 @@
         "A child's own genes evoking specific responses from teachers",
         "Epigenetic silencing of paternal genes in the placenta",
         "The protective effect of high-calorie nutrition on DNA repair",
-        "Genetic nurture occurs when parents' non-transmitted alleles shape the parents' own traits and behaviours, thereby influencing the child's rearing environment and developmental outcomes indirectly."
+        "Genetic nurture occurs when parents' non-transmitted alleles shape the parents' own traits and behaviours, thereby influencing the child's rearing environment and developmental outcomes indirectly.",
+        "Parents' un-transmitted genes still 'nurture' the child by shaping the home environment they grow up in."
       ],
       [
         "A naturally sociable child elicits warm, frequent interactions from peers and adults. This is an example of:",
@@ -192,7 +215,8 @@
         "Passive gene–environment correlation",
         "Genetic drift",
         "Chromosomal nondisjunction",
-        "In evocative (reactive) gene–environment correlation, a child's genetically influenced traits—such as natural sociability—elicit systematic social responses from others that further reinforce those tendencies."
+        "In evocative (reactive) gene–environment correlation, a child's genetically influenced traits—such as natural sociability—elicit systematic social responses from others that further reinforce those tendencies.",
+        "Evocative = your traits EVOKE reactions from others (Passive = inherited home; Active = choosing your niche)."
       ],
       [
         "According to Plomin et al., most psychological traits are:",
@@ -200,7 +224,8 @@
         "Categorical, single-gene Mendelian disorders",
         "Completely unaffected by non-shared environmental factors",
         "Less heritable in adulthood than in early infancy",
-        "Behavioural genetics research shows that most psychological traits and common psychiatric liabilities behave as continuous quantitative dimensions shaped by many genes of small effect interacting with environmental factors."
+        "Behavioural genetics research shows that most psychological traits and common psychiatric liabilities behave as continuous quantitative dimensions shaped by many genes of small effect interacting with environmental factors.",
+        "Think dimmer switch (quantitative spectrum of many small-effect genes), not an on/off Mendelian switch."
       ],
       [
         "What happens to the heritability of intelligence from childhood to adulthood in most twin studies?",
@@ -208,7 +233,8 @@
         "It drops to zero.",
         "It remains strictly fixed at 20%.",
         "It becomes negative due to environmental noise.",
-        "Twin studies consistently show that IQ heritability increases from childhood into adulthood, largely because growing autonomy enables active gene–environment correlation as individuals select environments aligned with their genetic predispositions."
+        "Twin studies consistently show that IQ heritability increases from childhood into adulthood, largely because growing autonomy enables active gene–environment correlation as individuals select environments aligned with their genetic predispositions.",
+        "IQ heritability rises with age because adults gain autonomy to pick environments that fit their genes (active rGE)."
       ],
       [
         "What is the primary function of telomeres?",
@@ -216,7 +242,8 @@
         "Coding for essential neurotransmitter receptors",
         "Initiating transcription at the promoter region",
         "Transporting mRNA out of the nuclear pores",
-        "Telomeres are repetitive non-coding TTAGGG DNA sequences capping linear chromosome ends that prevent end-to-end chromosomal fusion and shield coding regions from progressive shortening during cell division."
+        "Telomeres are repetitive non-coding TTAGGG DNA sequences capping linear chromosome ends that prevent end-to-end chromosomal fusion and shield coding regions from progressive shortening during cell division.",
+        "Think of telomeres as the plastic aglets at the ends of shoelaces—they keep chromosomes from fraying."
       ],
       [
         "Chronic severe psychological stress has been associated with:",
@@ -224,7 +251,8 @@
         "Spontaneous duplication of sex chromosomes",
         "Permanent inactivation of all histone proteins",
         "Conversion of somatic cells into gametes",
-        "Chronic severe psychological stress elevates oxidative stress, inflammation, and cortisol signalling, which suppress telomerase activity and accelerate telomere attrition in dividing somatic cells."
+        "Chronic severe psychological stress elevates oxidative stress, inflammation, and cortisol signalling, which suppress telomerase activity and accelerate telomere attrition in dividing somatic cells.",
+        "Chronic stress burns the candle—and the chromosomal 'shoelace caps' (telomeres)—faster."
       ],
       [
         "Which statement accurately distinguishes genotype from phenotype?",
@@ -232,7 +260,8 @@
         "Genotype is the observable trait; phenotype is the DNA sequence.",
         "Genotype changes daily with diet; phenotype never changes.",
         "They are interchangeable terms in modern genetics.",
-        "Genotype refers to an organism's inherited genetic constitution (its DNA allele sequence), whereas phenotype is the observable structural, physiological, or behavioural expression resulting from genotype–environment interplay."
+        "Genotype refers to an organism's inherited genetic constitution (its DNA allele sequence), whereas phenotype is the observable structural, physiological, or behavioural expression resulting from genotype–environment interplay.",
+        "GENotype = GENes inside; PHenotype = PHysical/observable traits outside."
       ],
       [
         "Why does a high heritability estimate NOT mean a disorder is untreatable?",
@@ -240,7 +269,8 @@
         "Heritability only applies to non-human animals.",
         "High heritability means the disorder is caused entirely by epigenetics.",
         "Medications directly rewrite the patient's germline DNA.",
-        "Heritability reflects variance under current environmental conditions and does not imply immutability; introducing a targeted environmental intervention—such as a phenylalanine-restricted diet for PKU—can prevent disease even when heritability is near 100%."
+        "Heritability reflects variance under current environmental conditions and does not imply immutability; introducing a targeted environmental intervention—such as a phenylalanine-restricted diet for PKU—can prevent disease even when heritability is near 100%.",
+        "High heritability is not destiny—eyeglasses fix heritable nearsightedness, and diet fixes ~100%-heritable PKU."
       ]
     ]
   },
@@ -253,7 +283,8 @@
         "Coronal (frontal) plane",
         "Transverse (axial) plane",
         "Oblique plane passing through the diaphragm",
-        "The sagittal plane runs vertically from anterior to posterior, dividing the body into left and right portions, whereas the coronal plane separates anterior from posterior and the transverse plane separates superior from inferior."
+        "The sagittal plane runs vertically from anterior to posterior, dividing the body into left and right portions, whereas the coronal plane separates anterior from posterior and the transverse plane separates superior from inferior.",
+        "Sagitta = 'arrow' (Latin): an arrow shot straight from front to back splits the body into left and right."
       ],
       [
         "A coronal (frontal) section divides the brain into:",
@@ -261,7 +292,8 @@
         "Superior and inferior parts",
         "Left and right hemispheres",
         "Medial and lateral cortical strips",
-        "A coronal (frontal) plane slices vertically from side to side, dividing the brain into anterior (front) and posterior (back) parts."
+        "A coronal (frontal) plane slices vertically from side to side, dividing the brain into anterior (front) and posterior (back) parts.",
+        "Corona = 'crown/headband' (Latin): a headband runs ear-to-ear, slicing front (anterior) from back (posterior)."
       ],
       [
         "On a standard axial MRI scan viewed in radiological convention, a lesion in the patient's left hemisphere appears:",
@@ -269,7 +301,8 @@
         "On the left side of the image",
         "At the very bottom of the image",
         "Only if contrast dye is injected",
-        "Standard radiological convention displays axial scans as if viewing the supine patient from the feet upward, placing the patient's anatomical left hemisphere on the right side of the image."
+        "Standard radiological convention displays axial scans as if viewing the supine patient from the feet upward, placing the patient's anatomical left hemisphere on the right side of the image.",
+        "Radiological view = standing at the patient's FEET looking up, so their Left appears on your Right."
       ],
       [
         "In anatomical terminology, the wrist is ______ to the elbow.",
@@ -277,7 +310,8 @@
         "Proximal",
         "Medial",
         "Superior",
-        "On the limbs, 'distal' refers to a structure farther from the point of attachment to the trunk, so the wrist is distal to the elbow while the shoulder is proximal."
+        "On the limbs, 'distal' refers to a structure farther from the point of attachment to the trunk, so the wrist is distal to the elbow while the shoulder is proximal.",
+        "Distal = Distant from the trunk; Proximal = Proximity (closer) to the trunk."
       ],
       [
         "Which directional term means \"toward the midline of the body\"?",
@@ -285,7 +319,8 @@
         "Lateral",
         "Superficial",
         "Rostral",
-        "'Medial' indicates a position closer to the body's midsagittal midline, whereas 'lateral' means farther from the midline, 'superficial' refers to depth near the surface, and 'rostral' means toward the nose or forebrain."
+        "'Medial' indicates a position closer to the body's midsagittal midline, whereas 'lateral' means farther from the midline, 'superficial' refers to depth near the surface, and 'rostral' means toward the nose or forebrain.",
+        "Medial = toward the Middle (midline); Lateral = out to the side."
       ],
       [
         "The cranial cavity and vertebral canal together form the:",
@@ -293,7 +328,8 @@
         "Ventral body cavity",
         "Thoracic cavity",
         "Abdominopelvic cavity",
-        "The dorsal body cavity encloses the central nervous system and comprises the cranial cavity (containing the brain) and the vertebral canal (containing the spinal cord), in contrast to the anterior ventral cavity."
+        "The dorsal body cavity encloses the central nervous system and comprises the cranial cavity (containing the brain) and the vertebral canal (containing the spinal cord), in contrast to the anterior ventral cavity.",
+        "Dorsal = 'back' (like a shark's dorsal fin): brain and spinal cord run along the back."
       ],
       [
         "Which bone cells are responsible for resorbing (breaking down) bone matrix during remodelling?",
@@ -301,7 +337,8 @@
         "Osteoblasts",
         "Osteocytes",
         "Chondrocytes",
-        "Osteoclasts are large, multinucleated bone-resorbing cells that secrete acid and proteolytic enzymes to break down mineralized bone matrix during skeletal remodelling."
+        "Osteoclasts are large, multinucleated bone-resorbing cells that secrete acid and proteolytic enzymes to break down mineralized bone matrix during skeletal remodelling.",
+        "OsteoCLASTS = Crush/Clear bone ('C for Crush'); OsteoBLASTS = Build bone ('B for Build')."
       ],
       [
         "Which cells actively synthesize and deposit new bone matrix?",
@@ -309,7 +346,8 @@
         "Osteoclasts",
         "Microglia",
         "Schwann cells",
-        "Osteoblasts synthesize and secrete organic osteoid (rich in type I collagen) and promote its mineralization to deposit new bone matrix, whereas osteoclasts resorb bone."
+        "Osteoblasts synthesize and secrete organic osteoid (rich in type I collagen) and promote its mineralization to deposit new bone matrix, whereas osteoclasts resorb bone.",
+        "OsteoBLASTS = Build new bone ('B for Build')."
       ],
       [
         "Why is bone classified as living tissue rather than inert mineral scaffolding?",
@@ -317,7 +355,8 @@
         "It contracts voluntarily when stimulated by somatic motor neurons.",
         "It contains no blood vessels or nerve endings.",
         "It is composed exclusively of water and collagen.",
-        "Bone contains living cells (osteoblasts, osteoclasts, osteocytes) plus rich vascular and neural supplies that continuously remodel its architecture in response to mechanical load (Wolff's law) and systemic calcium demand."
+        "Bone contains living cells (osteoblasts, osteoclasts, osteocytes) plus rich vascular and neural supplies that continuously remodel its architecture in response to mechanical load (Wolff's law) and systemic calcium demand.",
+        "Wolff's law ('use it or lose it'): living bone constantly remodels to match mechanical load and calcium demand."
       ],
       [
         "Which muscle type is striated, involuntary, and connected by intercalated discs containing gap junctions?",
@@ -325,7 +364,8 @@
         "Skeletal muscle",
         "Smooth muscle",
         "Visceral voluntary muscle",
-        "Cardiac muscle shares sarcomeric striations with skeletal muscle but contracts involuntarily and is electrically and mechanically coupled by intercalated discs containing gap junctions and desmosomes."
+        "Cardiac muscle shares sarcomeric striations with skeletal muscle but contracts involuntarily and is electrically and mechanically coupled by intercalated discs containing gap junctions and desmosomes.",
+        "Intercalated discs = 'inter-connected' cardiac cells so the heart beats as one synced unit."
       ],
       [
         "Smooth muscle—found in the gut, airways, and blood vessels—is controlled by:",
@@ -333,7 +373,8 @@
         "Somatic motor neurons originating in the primary motor cortex",
         "Intercalated discs and the SA node",
         "Voluntary recruitment of large motor units",
-        "Non-striated smooth muscle in the walls of viscera, airways, and blood vessels is regulated involuntarily by autonomic nerves, circulating hormones, and local paracrine signals rather than somatic motor neurons."
+        "Non-striated smooth muscle in the walls of viscera, airways, and blood vessels is regulated involuntarily by autonomic nerves, circulating hormones, and local paracrine signals rather than somatic motor neurons.",
+        "Smooth muscle runs the 'smooth, automatic' background organs (gut, airways, vessels) under autonomic/hormonal control."
       ],
       [
         "What is the basic functional contractile unit of a skeletal muscle fibre?",
@@ -341,7 +382,8 @@
         "Sarcolemma",
         "Tendon",
         "Motor end-plate",
-        "The sarcomere, extending from one Z-disc to the next, is the repeating structural and functional contractile unit of a myofibril containing overlapping actin and myosin filaments."
+        "The sarcomere, extending from one Z-disc to the next, is the repeating structural and functional contractile unit of a myofibril containing overlapping actin and myosin filaments.",
+        "Sarco- = 'flesh/muscle' (Greek), -mere = 'unit': Z-disc to Z-disc is one contractile unit."
       ],
       [
         "During skeletal muscle contraction, which filaments slide past each other?",
@@ -349,7 +391,8 @@
         "Collagen and elastin",
         "Keratin and tubulin",
         "Troponin and dystrophin",
-        "According to the sliding filament model, myosin heads on thick filaments bind and pull thin actin filaments toward the centre (M-line) of the sarcomere, shortening the fibre without changing filament length."
+        "According to the sliding filament model, myosin heads on thick filaments bind and pull thin actin filaments toward the centre (M-line) of the sarcomere, shortening the fibre without changing filament length.",
+        "Actin is 'thin' (both short words); Myosin is 'thick' (myo- = muscle powerhouse)."
       ],
       [
         "What is the direct role of intracellular $Ca^{2+}$ in skeletal muscle contraction?",
@@ -357,7 +400,8 @@
         "It directly phosphorylates the myosin head without needing ATP.",
         "It breaks down acetylcholine in the synaptic cleft.",
         "It closes voltage-gated $Na^+$ channels on the sarcolemma.",
-        "Intracellular $Ca^{2+}$ released from the sarcoplasmic reticulum binds to troponin, triggering a conformational shift in tropomyosin that uncovers myosin-binding sites on actin so cross-bridge cycling can proceed."
+        "Intracellular $Ca^{2+}$ released from the sarcoplasmic reticulum binds to troponin, triggering a conformational shift in tropomyosin that uncovers myosin-binding sites on actin so cross-bridge cycling can proceed.",
+        "Calcium 'trips' Troponin, which rolls Tropomyosin out of the way so myosin can grab actin."
       ],
       [
         "In the cross-bridge cycle, what is the specific role of ATP binding to the myosin head?",
@@ -365,7 +409,8 @@
         "It triggers $Ca^{2+}$ release from the sarcoplasmic reticulum.",
         "It forces myosin to lock permanently onto actin.",
         "It opens nicotinic receptors at the neuromuscular junction.",
-        "Binding of a new ATP molecule to the myosin head reduces its affinity for actin and causes detachment; subsequent ATP hydrolysis re-cocks the myosin head for the next power stroke."
+        "Binding of a new ATP molecule to the myosin head reduces its affinity for actin and causes detachment; subsequent ATP hydrolysis re-cocks the myosin head for the next power stroke.",
+        "Fresh ATP is the 'release key' that lets myosin let go of actin."
       ],
       [
         "Why does rigor mortis occur after death?",
@@ -373,7 +418,8 @@
         "Excess ATP forces continuous rapid contraction.",
         "Acetylcholinesterase destroys the sarcolemma.",
         "Somatic motor neurons fire spontaneously for 24 hours.",
-        "After death, ATP synthesis halts, preventing ATP-dependent detachment of myosin heads from actin and stopping SERCA pumps from returning $Ca^{2+}$ to the sarcoplasmic reticulum, locking muscles in rigor."
+        "After death, ATP synthesis halts, preventing ATP-dependent detachment of myosin heads from actin and stopping SERCA pumps from returning $Ca^{2+}$ to the sarcoplasmic reticulum, locking muscles in rigor.",
+        "No life -> no ATP -> no 'release key' -> myosin stays locked onto actin (rigor mortis)."
       ],
       [
         "What neurotransmitter is released at the vertebrate neuromuscular junction?",
@@ -381,7 +427,8 @@
         "Dopamine",
         "GABA",
         "Glutamate",
-        "Vertebrate somatic alpha motor neurons exclusively release acetylcholine (ACh) at the neuromuscular junction to excite skeletal muscle fibres."
+        "Vertebrate somatic alpha motor neurons exclusively release acetylcholine (ACh) at the neuromuscular junction to excite skeletal muscle fibres.",
+        "Every vertebrate skeletal muscle command speaks one language: ACh ('All Contractions Happen' with ACh)."
       ],
       [
         "Which receptor type on the skeletal muscle end-plate binds acetylcholine?",
@@ -389,7 +436,8 @@
         "Muscarinic ACh receptor",
         "Beta-adrenergic receptor",
         "NMDA glutamate receptor",
-        "The skeletal muscle motor end-plate is densely populated with ligand-gated ionotropic nicotinic acetylcholine receptors, which open cation channels upon ACh binding to depolarise the sarcolemma."
+        "The skeletal muscle motor end-plate is densely populated with ligand-gated ionotropic nicotinic acetylcholine receptors, which open cation channels upon ACh binding to depolarise the sarcolemma.",
+        "Nicotinic = 'N for Neuromuscular' (skeletal muscle); Muscarinic = autonomic target organs."
       ],
       [
         "What triggers the release of ACh vesicles from the motor neuron axon terminal?",
@@ -397,7 +445,8 @@
         "Efflux of $K^+$ through leak channels",
         "Binding of troponin to the presynaptic membrane",
         "Active pumping of $Na^+$ into the synaptic cleft",
-        "Arrival of an action potential at the motor axon terminal opens voltage-gated $Ca^{2+}$ channels; the resulting $Ca^{2+}$ influx triggers synaptotagmin and SNARE proteins to fuse ACh vesicles with the presynaptic membrane."
+        "Arrival of an action potential at the motor axon terminal opens voltage-gated $Ca^{2+}$ channels; the resulting $Ca^{2+}$ influx triggers synaptotagmin and SNARE proteins to fuse ACh vesicles with the presynaptic membrane.",
+        "Calcium is the universal 'go' signal for vesicle fusion at axon terminals."
       ],
       [
         "How is acetylcholine rapidly cleared from the neuromuscular junction?",
@@ -405,7 +454,8 @@
         "Diffusion into the sarcoplasmic reticulum",
         "Reuptake by astrocytes",
         "Phagocytosis by osteoclasts",
-        "Acetylcholinesterase anchored in the synaptic cleft rapidly hydrolyzes acetylcholine into acetate and choline, terminating end-plate depolarisation so the muscle fibre can relax and respond to subsequent impulses."
+        "Acetylcholinesterase anchored in the synaptic cleft rapidly hydrolyzes acetylcholine into acetate and choline, terminating end-plate depolarisation so the muscle fibre can relax and respond to subsequent impulses.",
+        "'-esterase' = enzyme that chops the ester bond—acetylcholinesterase acts as molecular scissors clearing ACh."
       ],
       [
         "What is the underlying pathophysiology of Myasthenia Gravis?",
@@ -413,7 +463,8 @@
         "Degeneration of upper motor neurons in the cortex",
         "Genetic absence of actin filaments in skeletal muscle",
         "Excess production of acetylcholinesterase in the liver",
-        "Myasthenia Gravis is an autoimmune disorder in which autoantibodies bind postsynaptic nicotinic ACh receptors at the neuromuscular junction, blocking ACh binding and accelerating receptor internalization and complement-mediated destruction."
+        "Myasthenia Gravis is an autoimmune disorder in which autoantibodies bind postsynaptic nicotinic ACh receptors at the neuromuscular junction, blocking ACh binding and accelerating receptor internalization and complement-mediated destruction.",
+        "My- = muscle, -asthenia = weakness, Gravis = grave: autoantibodies attack postsynaptic nicotinic ACh receptors."
       ],
       [
         "Which clinical pattern is most characteristic of Myasthenia Gravis?",
@@ -421,7 +472,8 @@
         "Constant, rigid \"lead-pipe\" stiffness with resting tremor",
         "Complete loss of pain and temperature sensation in the feet",
         "Morning stiffness that disappears completely after heavy exercise",
-        "Loss of functional postsynaptic nicotinic receptors reduces the safety factor for neuromuscular transmission, causing fluctuating, fatigable weakness—typically ocular (ptosis, diplopia) and bulbar—that worsens with use and improves with rest."
+        "Loss of functional postsynaptic nicotinic receptors reduces the safety factor for neuromuscular transmission, causing fluctuating, fatigable weakness—typically ocular (ptosis, diplopia) and bulbar—that worsens with use and improves with rest.",
+        "Think 'battery draining with use, recharging with rest'—ptosis and diplopia worsen by evening."
       ],
       [
         "Why do acetylcholinesterase inhibitors improve strength in Myasthenia Gravis?",
@@ -429,7 +481,8 @@
         "They regenerate destroyed motor axons.",
         "They permanently block autoantibody production in the bone marrow.",
         "They directly open $Ca^{2+}$ channels in the sarcoplasmic reticulum.",
-        "Acetylcholinesterase inhibitors (such as pyridostigmine) slow enzymatic breakdown of ACh in the synaptic cleft, prolonging ACh availability to activate the remaining functional nicotinic receptors."
+        "Acetylcholinesterase inhibitors (such as pyridostigmine) slow enzymatic breakdown of ACh in the synaptic cleft, prolonging ACh availability to activate the remaining functional nicotinic receptors.",
+        "Blocking the ACh 'cleanup crew' leaves more ACh lingering to find the few surviving nicotinic receptors."
       ],
       [
         "How can physiology help distinguish the fatigable weakness of Myasthenia Gravis from the fatigue of depression?",
@@ -437,7 +490,8 @@
         "Depression always causes asymmetric drooping of one eyelid.",
         "Myasthenia Gravis never affects the muscles of the eyes or throat.",
         "Depression destroys nicotinic receptors at the motor end-plate.",
-        "Unlike subjective fatigue in depression, Myasthenia Gravis exhibits objective, electrophysiologically measurable failure of neuromuscular transmission (such as a decremental response on repetitive nerve stimulation) with repeated contraction."
+        "Unlike subjective fatigue in depression, Myasthenia Gravis exhibits objective, electrophysiologically measurable failure of neuromuscular transmission (such as a decremental response on repetitive nerve stimulation) with repeated contraction.",
+        ""
       ],
       [
         "What defines a motor unit?",
@@ -445,7 +499,8 @@
         "A single muscle fibre and all the neurons that innervate it",
         "An entire skeletal muscle and its opposing antagonist",
         "A group of sensory receptors inside a tendon",
-        "A motor unit comprises a single alpha motor neuron together with all the skeletal muscle fibres its axon branches innervate, which contract together whenever that neuron fires."
+        "A motor unit comprises a single alpha motor neuron together with all the skeletal muscle fibres its axon branches innervate, which contract together whenever that neuron fires.",
+        "One alpha motor neuron = one 'commander' plus all the muscle fibres in its squad."
       ],
       [
         "According to Henneman's size principle, how are motor units recruited as force demand increases?",
@@ -453,7 +508,8 @@
         "Largest, most fatigable units first, then smallest",
         "Randomly across the entire muscle belly",
         "All motor units fire simultaneously at maximum rate for every movement",
-        "Under Henneman's size principle, smaller alpha motor neurons have higher input resistance and reach threshold first, recruiting small, fatigue-resistant motor units before progressively larger, high-force units as demand rises."
+        "Under Henneman's size principle, smaller alpha motor neurons have higher input resistance and reach threshold first, recruiting small, fatigue-resistant motor units before progressively larger, high-force units as demand rises.",
+        "Small first, big later—like lifting a feather with tiny units before recruiting heavy-duty ones."
       ],
       [
         "The monosynaptic stretch reflex (e.g., knee-jerk reflex) is initiated by which sensory receptor?",
@@ -461,7 +517,8 @@
         "Pacinian corpuscle",
         "Free nerve ending in the skin",
         "Carotid baroreceptor",
-        "Rapid stretch of a muscle activates intrafusal sensory endings inside muscle spindles, sending Ia afferent impulses directly (monosynaptically) to spinal alpha motor neurons that contract the stretched muscle."
+        "Rapid stretch of a muscle activates intrafusal sensory endings inside muscle spindles, sending Ia afferent impulses directly (monosynaptically) to spinal alpha motor neurons that contract the stretched muscle.",
+        "Muscle SPindle senses SPeed and Stretch (all start with S)."
       ],
       [
         "Passive movement of a limb meets velocity-dependent resistance—stiff on fast stretch, yielding on slow stretch (\"clasp-knife\"). This is:",
@@ -469,7 +526,8 @@
         "Flaccidity",
         "Lead-pipe rigidity",
         "Myasthenic fatigue",
-        "Spasticity is characterized by velocity-dependent hypertonia—strong resistance to fast passive stretch that suddenly yields ('clasp-knife')—distinguishing it from velocity-independent rigidity or flaccidity."
+        "Spasticity is characterized by velocity-dependent hypertonia—strong resistance to fast passive stretch that suddenly yields ('clasp-knife')—distinguishing it from velocity-independent rigidity or flaccidity.",
+        "Spasticity = Speed-dependent ('clasp-knife' snaps stiff on fast stretch, then yields on slow stretch)."
       ],
       [
         "Spasticity and brisk (hyperactive) stretch reflexes indicate a lesion at which level?",
@@ -477,7 +535,8 @@
         "Neuromuscular junction",
         "Lower motor neuron axon in the periphery",
         "Skeletal muscle sarcomere",
-        "Upper motor neuron lesions disrupt descending CNS inhibitory control over spinal reflex arcs, releasing brisk (hyperactive) stretch reflexes and velocity-dependent spasticity, whereas lower motor neuron lesions produce flaccidity and hyporeflexia."
+        "Upper motor neuron lesions disrupt descending CNS inhibitory control over spinal reflex arcs, releasing brisk (hyperactive) stretch reflexes and velocity-dependent spasticity, whereas lower motor neuron lesions produce flaccidity and hyporeflexia.",
+        "UPper motor neuron lesions turn reflexes UP (hyperreflexia/spasticity); Lower motor neuron lesions leave limbs Limp."
       ],
       [
         "Lead-pipe or cogwheel rigidity (velocity-independent resistance) is classically associated with dysfunction of the:",
@@ -485,7 +544,8 @@
         "Neuromuscular junction",
         "Cerebellar vermis",
         "Dorsal root ganglia",
-        "Lead-pipe or cogwheel rigidity exhibits uniform, velocity-independent resistance throughout passive movement and is a classic extrapyramidal sign of basal ganglia dysfunction, as in Parkinson's disease."
+        "Lead-pipe or cogwheel rigidity exhibits uniform, velocity-independent resistance throughout passive movement and is a classic extrapyramidal sign of basal ganglia dysfunction, as in Parkinson's disease.",
+        "Parkinson's = Basal ganglia -> uniform 'lead-pipe' or ratcheting 'cogwheel' rigidity at any speed."
       ]
     ]
   },
@@ -498,7 +558,8 @@
         "Right atrium",
         "Right ventricle",
         "Left atrium",
-        "The thick-walled left ventricle generates the high systemic pressure required to eject oxygenated blood through the aortic valve into the aorta, whereas the right ventricle pumps deoxygenated blood into the pulmonary circulation."
+        "The thick-walled left ventricle generates the high systemic pressure required to eject oxygenated blood through the aortic valve into the aorta, whereas the right ventricle pumps deoxygenated blood into the pulmonary circulation.",
+        "Left = 'Large loop' (entire systemic body via the aorta); Right = 'short ride' (just to the lungs)."
       ],
       [
         "What causes the atrioventricular (AV) and semilunar heart valves to open and close?",
@@ -506,7 +567,8 @@
         "Active contraction of smooth muscle inside the valve leaflets",
         "Direct innervation by somatic motor neurons",
         "Hormonal signals from the adrenal medulla",
-        "Atrioventricular and semilunar valves lack intrinsic muscle; they open and close passively in response to pressure gradients across their leaflets, maintaining unidirectional blood flow."
+        "Atrioventricular and semilunar valves lack intrinsic muscle; they open and close passively in response to pressure gradients across their leaflets, maintaining unidirectional blood flow.",
+        "Heart valves are passive one-way swinging doors pushed open and shut solely by blood pressure gradients."
       ],
       [
         "When do the coronary arteries receive the majority of their blood flow?",
@@ -514,7 +576,8 @@
         "During ventricular systole",
         "Only during atrial contraction",
         "Equally during all phases regardless of ventricular wall tension",
-        "During ventricular systole, high myocardial wall tension compresses intramyocardial coronary vessels, so coronary arterial perfusion—especially to the left ventricle—occurs predominantly during ventricular diastole when the myocardium relaxes."
+        "During ventricular systole, high myocardial wall tension compresses intramyocardial coronary vessels, so coronary arterial perfusion—especially to the left ventricle—occurs predominantly during ventricular diastole when the myocardium relaxes.",
+        "Squeezing the heart (systole) pinches its own pipes—coronaries fill when the myocardium relaxes (diastole)."
       ],
       [
         "What is the normal primary pacemaker of the human heart?",
@@ -522,7 +585,8 @@
         "AV node",
         "Bundle of His",
         "Purkinje fibres",
-        "The sinoatrial (SA) node in the right atrium possesses the fastest intrinsic spontaneous depolarisation rate (~60–100 bpm), normally setting sinus rhythm and overriding slower latent pacemakers."
+        "The sinoatrial (SA) node in the right atrium possesses the fastest intrinsic spontaneous depolarisation rate (~60–100 bpm), normally setting sinus rhythm and overriding slower latent pacemakers.",
+        "SA = 'Starts All' (the heart's natural 60–100 bpm pacemaker)."
       ],
       [
         "On a standard ECG, what does the QRS complex represent?",
@@ -530,7 +594,8 @@
         "Atrial depolarisation",
         "Ventricular repolarisation",
         "Closure of the aortic valve",
-        "The QRS complex reflects rapid electrical depolarisation sweeping through the ventricular myocardium via the His–Purkinje system, whereas the P wave represents atrial depolarisation and the T wave represents ventricular repolarisation."
+        "The QRS complex reflects rapid electrical depolarisation sweeping through the ventricular myocardium via the His–Purkinje system, whereas the P wave represents atrial depolarisation and the T wave represents ventricular repolarisation.",
+        "P = atria Prep (depolarise), QRS = Quick ventricular Squeeze (depolarise), T = ventricles Take a break (repolarise)."
       ],
       [
         "On an ECG, the T wave corresponds to:",
@@ -538,7 +603,8 @@
         "Atrial contraction",
         "SA node firing",
         "AV node delay",
-        "The T wave records ventricular repolarisation as ventricular myocytes return to their resting membrane potential; atrial repolarisation is normally masked within the QRS complex."
+        "The T wave records ventricular repolarisation as ventricular myocytes return to their resting membrane potential; atrial repolarisation is normally masked within the QRS complex.",
+        "T = 'Time to reset' (ventricular repolarisation)."
       ],
       [
         "A patient has a normal-looking ECG rhythm at 75 bpm but no palpable pulse or blood pressure. What does this illustrate?",
@@ -546,7 +612,8 @@
         "The SA node has stopped firing.",
         "The T wave is masking atrial depolarisation.",
         "Coronary blood flow has reversed direction.",
-        "Pulseless electrical activity illustrates that electrical depolarisation (seen on the ECG) and mechanical myocardial contraction generating effective perfusion are separable physiological events."
+        "Pulseless electrical activity illustrates that electrical depolarisation (seen on the ECG) and mechanical myocardial contraction generating effective perfusion are separable physiological events.",
+        "ECG reads the electrical spark, not the mechanical squeeze—you can have a spark without a pulse."
       ],
       [
         "Which sequence correctly describes the three core steps of haemostasis?",
@@ -554,7 +621,8 @@
         "Fibrinolysis -> platelet plug -> vasodilation",
         "Coagulation cascade -> vasodilation -> platelet lysis",
         "Platelet plug -> vasoconstriction -> plasmin activation",
-        "Haemostasis proceeds sequentially through vascular spasm (vasoconstriction) to limit bleeding, platelet adhesion and aggregation to form a temporary plug, and the coagulation cascade to stabilize the clot with fibrin."
+        "Haemostasis proceeds sequentially through vascular spasm (vasoconstriction) to limit bleeding, platelet adhesion and aggregation to form a temporary plug, and the coagulation cascade to stabilize the clot with fibrin.",
+        "1. Pinch the hose (vasoconstriction) -> 2. Plug the hole (platelets) -> 3. Patch with a net (fibrin)."
       ],
       [
         "In the coagulation cascade, soluble fibrinogen is converted into an insoluble mesh of:",
@@ -562,7 +630,8 @@
         "Collagen",
         "Albumin",
         "Haemoglobin",
-        "Thrombin generated at the end of the coagulation cascade cleaves soluble plasma fibrinogen into insoluble fibrin strands that cross-link into a stabilizing clot mesh."
+        "Thrombin generated at the end of the coagulation cascade cleaves soluble plasma fibrinogen into insoluble fibrin strands that cross-link into a stabilizing clot mesh.",
+        "'-ogen' = 'maker of' (inactive precursor): thrombin turns soluble fibrinOGEN into insoluble FIBRIN threads."
       ],
       [
         "Where are the primary arterial baroreceptors located?",
@@ -570,7 +639,8 @@
         "Pulmonary alveoli and bronchioles",
         "Hepatic portal vein and inferior vena cava",
         "Choroid plexus and dural venous sinuses",
-        "Primary high-pressure arterial baroreceptors are stretch-sensitive nerve endings located in the walls of the carotid sinuses and aortic arch, continuously monitoring systemic arterial blood pressure."
+        "Primary high-pressure arterial baroreceptors are stretch-sensitive nerve endings located in the walls of the carotid sinuses and aortic arch, continuously monitoring systemic arterial blood pressure.",
+        "Baro- = 'pressure' (like barometer): sensors sit on the main exit (aortic arch) and the road to the brain (carotid sinuses)."
       ],
       [
         "When blood pressure suddenly drops upon standing, how does the baroreflex compensate?",
@@ -578,7 +648,8 @@
         "Decreases heart rate and dilates arterioles",
         "Suppresses all autonomic output to the heart",
         "Immediately triggers deep hyperventilation",
-        "A sudden drop in arterial pressure upon standing decreases baroreceptor stretch and firing, prompting the medullary cardiovascular centre to increase sympathetic outflow (raising heart rate and arteriolar vasoconstriction) and withdraw vagal tone."
+        "A sudden drop in arterial pressure upon standing decreases baroreceptor stretch and firing, prompting the medullary cardiovascular centre to increase sympathetic outflow (raising heart rate and arteriolar vasoconstriction) and withdraw vagal tone.",
+        "Pressure drops -> baroreceptor firing drops -> brainstem hits the sympathetic gas (faster HR + vasoconstriction)."
       ],
       [
         "What is the direct physiological cause of vasovagal syncope (fainting)?",
@@ -586,7 +657,8 @@
         "A sudden spike in arterial oxygen saturation",
         "Permanent occlusion of the left middle cerebral artery",
         "Excess CSF production in the lateral ventricles",
-        "Vasovagal syncope occurs when an autonomic reflex (bradycardia and/or peripheral vasodilation) causes a transient, global drop in arterial pressure and cerebral perfusion, briefly impairing cortical arousal."
+        "Vasovagal syncope occurs when an autonomic reflex (bradycardia and/or peripheral vasodilation) causes a transient, global drop in arterial pressure and cerebral perfusion, briefly impairing cortical arousal.",
+        "Vaso- (vessels dilate) + Vagal (vagus slows heart) -> brief drop in brain blood flow -> fainting."
       ],
       [
         "What is the primary protective function of the Circle of Willis?",
@@ -594,7 +666,8 @@
         "Filtering toxins out of the cerebrospinal fluid",
         "Draining venous blood directly into the internal jugular vein",
         "Generating the intrinsic rhythm of respiration",
-        "The Circle of Willis is an anastomotic arterial ring at the base of the brain linking the anterior (internal carotid) and posterior (vertebrobasilar) circulations, offering collateral blood supply if a major feeding artery is narrowed or blocked."
+        "The Circle of Willis is an anastomotic arterial ring at the base of the brain linking the anterior (internal carotid) and posterior (vertebrobasilar) circulations, offering collateral blood supply if a major feeding artery is narrowed or blocked.",
+        "Think of the Circle of Willis as a traffic roundabout at the base of the brain—if one road clogs, blood detours."
       ],
       [
         "A patient develops expressive aphasia and weakness of the right face and arm, with relative sparing of the leg. Which artery is most likely occluded?",
@@ -602,7 +675,8 @@
         "Left anterior cerebral artery",
         "Right middle cerebral artery",
         "Right posterior cerebral artery",
-        "The left middle cerebral artery supplies Broca's area (producing expressive aphasia) and the lateral primary motor cortex controlling the contralateral (right) face and arm, whereas the anterior cerebral artery supplies the medial leg territory."
+        "The left middle cerebral artery supplies Broca's area (producing expressive aphasia) and the lateral primary motor cortex controlling the contralateral (right) face and arm, whereas the anterior cerebral artery supplies the medial leg territory.",
+        "MCA supplies the lateral cortex (face, arm, and left-sided Broca's speech); ACA supplies the medial strip (leg)."
       ],
       [
         "What are \"watershed zones\" in the cerebral circulation?",
@@ -610,7 +684,8 @@
         "Venous sinuses that reabsorb CSF",
         "Areas of the cortex that lack a blood–brain barrier",
         "Capillary beds inside the choroid plexus",
-        "Watershed (borderzone) regions lie at the distal boundaries between major cerebral arterial territories (e.g., ACA–MCA or MCA–PCA), making them uniquely susceptible to ischaemia during global hypoperfusion."
+        "Watershed (borderzone) regions lie at the distal boundaries between major cerebral arterial territories (e.g., ACA–MCA or MCA–PCA), making them uniquely susceptible to ischaemia during global hypoperfusion.",
+        "Like the farthest fields between two irrigation canals, watershed borders dry up first when pressure drops."
       ],
       [
         "Venous blood from the brain drains into the internal jugular veins via the:",
@@ -618,7 +693,8 @@
         "Circle of Willis",
         "Coronary sinus",
         "Thoracic duct",
-        "Cerebral veins empty into endothelial-lined dural venous sinuses (such as the superior sagittal and transverse sinuses) housed between dural layers, which converge into the internal jugular veins."
+        "Cerebral veins empty into endothelial-lined dural venous sinuses (such as the superior sagittal and transverse sinuses) housed between dural layers, which converge into the internal jugular veins.",
+        "Brain veins empty into rigid dural 'storm drains' (dural venous sinuses) leading to the internal jugular veins."
       ],
       [
         "Why is the oxygen–haemoglobin dissociation curve S-shaped (sigmoidal)?",
@@ -626,7 +702,8 @@
         "Oxygen dissolves linearly in plasma regardless of pressure.",
         "Haemoglobin can only bind $O_2$ in the presence of high $CO_2$.",
         "Red blood cells actively pump $O_2$ using ATP.",
-        "Haemoglobin is a tetramer displaying positive cooperativity: binding of one $O_2$ molecule induces a conformational shift (T to R state) that increases the affinity of the remaining haem subunits for $O_2$, yielding a sigmoidal curve."
+        "Haemoglobin is a tetramer displaying positive cooperativity: binding of one $O_2$ molecule induces a conformational shift (T to R state) that increases the affinity of the remaining haem subunits for $O_2$, yielding a sigmoidal curve.",
+        "Cooperative binding works like a party—once the first O2 guest walks in, the other three seats fill much faster."
       ],
       [
         "What is the physiological advantage of the flat upper plateau of the oxygen dissociation curve?",
@@ -634,7 +711,8 @@
         "It prevents $O_2$ from ever leaving haemoglobin in active tissues.",
         "It forces $CO_2$ to bind to iron atoms in haem.",
         "It doubles the amount of $O_2$ dissolved directly in plasma.",
-        "Because the upper portion of the dissociation curve is flat above $P_{O_2} \\approx 60\\text{ mmHg}$, arterial haemoglobin remains highly saturated even when alveolar $P_{O_2}$ drops moderately, safeguarding oxygen loading."
+        "Because the upper portion of the dissociation curve is flat above $P_{O_2} \\approx 60\\text{ mmHg}$, arterial haemoglobin remains highly saturated even when alveolar $P_{O_2}$ drops moderately, safeguarding oxygen loading.",
+        "The flat upper plateau acts as a safety cushion—even at moderate altitude, haemoglobin still loads nearly full."
       ],
       [
         "In metabolically active tissue (higher $CO_2$, lower pH, higher temperature), the oxygen dissociation curve shifts to the:",
@@ -642,7 +720,8 @@
         "Left, increasing $O_2$ affinity",
         "Left, preventing $O_2$ release",
         "Right, blocking $CO_2$ transport",
-        "Elevated $CO_2$, lower pH, and higher temperature in active tissues shift the dissociation curve rightward (Bohr effect), lowering haemoglobin's $O_2$ affinity so more oxygen is unloaded to metabolically demanding cells."
+        "Elevated $CO_2$, lower pH, and higher temperature in active tissues shift the dissociation curve rightward (Bohr effect), lowering haemoglobin's $O_2$ affinity so more oxygen is unloaded to metabolically demanding cells.",
+        "CADET, face RIGHT! (CO2, Acid, 2,3-DPG, Exercise, Temperature all shift the curve right to unload O2)."
       ],
       [
         "How is the majority of $CO_2$ transported in the blood?",
@@ -650,7 +729,8 @@
         "Dissolved freely in plasma",
         "Bound to the iron atom of haem",
         "Attached to plasma albumin",
-        "Roughly 70% of blood $CO_2$ is converted inside erythrocytes into carbonic acid and transported in plasma as bicarbonate ions ($HCO_3^-$), with smaller portions bound to haemoglobin or dissolved directly in plasma."
+        "Roughly 70% of blood $CO_2$ is converted inside erythrocytes into carbonic acid and transported in plasma as bicarbonate ions ($HCO_3^-$), with smaller portions bound to haemoglobin or dissolved directly in plasma.",
+        "Think 'sparkling blood'—about 70% of CO2 travels in plasma as bicarbonate (HCO3-) ions."
       ],
       [
         "Which enzyme inside red blood cells rapidly converts $CO_2 + H_2O$ into carbonic acid?",
@@ -658,7 +738,8 @@
         "Acetylcholinesterase",
         "Pepsin",
         "Telomerase",
-        "Carbonic anhydrase inside red blood cells rapidly catalyzes the reversible hydration of $CO_2 + H_2O$ to carbonic acid ($H_2CO_3$), which immediately dissociates into $H^+$ and $HCO_3^-$."
+        "Carbonic anhydrase inside red blood cells rapidly catalyzes the reversible hydration of $CO_2 + H_2O$ to carbonic acid ($H_2CO_3$), which immediately dissociates into $H^+$ and $HCO_3^-$.",
+        "Carbonic ANHYDRASE adds or removes water (H2O) to/from CO2 to form carbonic acid."
       ],
       [
         "Under normal resting conditions, what is the primary chemical driver of minute-to-minute breathing?",
@@ -666,7 +747,8 @@
         "Arterial $O_2$ tension",
         "Plasma glucose concentration",
         "Serum calcium levels",
-        "Under normal resting conditions, central chemoreceptors in the medulla monitor CSF pH—which tracks arterial $P_{CO_2}$ closely—making arterial $CO_2$ the primary minute-to-minute chemical driver of ventilation."
+        "Under normal resting conditions, central chemoreceptors in the medulla monitor CSF pH—which tracks arterial $P_{CO_2}$ closely—making arterial $CO_2$ the primary minute-to-minute chemical driver of ventilation.",
+        "Your brainstem doesn't count O2 first—it watches CO2 (via CSF pH) like a breathing thermostat."
       ],
       [
         "Why do central chemoreceptors in the medulla respond to arterial $CO_2$ rather than directly to blood $H^+$?",
@@ -674,7 +756,8 @@
         "Blood $H^+$ is destroyed by the lungs before reaching the brain.",
         "Central chemoreceptors lack pH-sensitive ion channels.",
         "$CO_2$ is actively pumped across the BBB by astrocytes.",
-        "Lipophilic $CO_2$ diffuses readily across the blood–brain barrier into CSF where it generates $H^+$ via carbonic acid, whereas blood-borne $H^+$ ions are charged and largely excluded by the BBB."
+        "Lipophilic $CO_2$ diffuses readily across the blood–brain barrier into CSF where it generates $H^+$ via carbonic acid, whereas blood-borne $H^+$ ions are charged and largely excluded by the BBB.",
+        "Uncharged CO2 slips right through the BBB's lipid wall; charged H+ ions get bounced at the door."
       ],
       [
         "Rapid, deep breathing in a patient with diabetic ketoacidosis represents:",
@@ -682,7 +765,8 @@
         "Primary respiratory acidosis",
         "Brainstem failure of the respiratory centre",
         "Metabolic alkalosis",
-        "In diabetic ketoacidosis, excess acidic ketone bodies cause metabolic acidosis; chemoreceptors drive deep, rapid (Kussmaul) breathing to blow off $CO_2$ and partially compensate by raising blood pH."
+        "In diabetic ketoacidosis, excess acidic ketone bodies cause metabolic acidosis; chemoreceptors drive deep, rapid (Kussmaul) breathing to blow off $CO_2$ and partially compensate by raising blood pH.",
+        "Acidic blood -> lungs blow off acid-forming CO2 fast (Kussmaul breathing) to push pH back up."
       ],
       [
         "Sustained hyperventilation blows off excess $CO_2$, leading directly to:",
@@ -690,7 +774,8 @@
         "Hypercapnia and respiratory acidosis",
         "Metabolic acidosis",
         "Increased cerebral blood flow",
-        "Sustained hyperventilation eliminates $CO_2$ faster than metabolism produces it, lowering arterial $P_{CO_2}$ (hypocapnia) and reducing blood $H^+$ concentration to produce respiratory alkalosis."
+        "Sustained hyperventilation eliminates $CO_2$ faster than metabolism produces it, lowering arterial $P_{CO_2}$ (hypocapnia) and reducing blood $H^+$ concentration to produce respiratory alkalosis.",
+        "Capnia = CO2 ('hypo-capnia' = low CO2): blowing off acid-forming CO2 makes blood alkaline."
       ],
       [
         "Why does hyperventilation during a panic attack cause dizziness and lightheadedness?",
@@ -698,7 +783,8 @@
         "High $O_2$ causes massive cerebral vasodilation.",
         "Excess $CO_2$ directly narcotizes the cerebral cortex.",
         "Blood pressure rises too high for capillaries to open.",
-        "Cerebral arterioles respond strongly to arterial $P_{CO_2}$: hypocapnia from hyperventilation causes cerebral vasoconstriction, reducing cerebral blood flow and producing dizziness and lightheadedness."
+        "Cerebral arterioles respond strongly to arterial $P_{CO_2}$: hypocapnia from hyperventilation causes cerebral vasoconstriction, reducing cerebral blood flow and producing dizziness and lightheadedness.",
+        "Low CO2 tells cerebral arteries to clamp down (vasoconstrict), briefly cutting brain blood flow -> dizziness."
       ],
       [
         "Why can hyperventilation cause tingling around the mouth/fingers and muscle cramps (tetany)?",
@@ -706,7 +792,8 @@
         "Low $O_2$ blocks all voltage-gated $Na^+$ channels.",
         "High $CO_2$ destroys myelin sheaths in peripheral nerves.",
         "Hyperventilation depletes skeletal muscle ATP within seconds.",
-        "Respiratory alkalosis reduces blood $H^+$, freeing negatively charged binding sites on plasma albumin that bind more $Ca^{2+}$; the resulting drop in free ionised $Ca^{2+}$ lowers neuronal $Na^+$ channel threshold, causing paresthesias and tetany."
+        "Respiratory alkalosis reduces blood $H^+$, freeing negatively charged binding sites on plasma albumin that bind more $Ca^{2+}$; the resulting drop in free ionised $Ca^{2+}$ lowers neuronal $Na^+$ channel threshold, causing paresthesias and tetany.",
+        "Less H+ frees up albumin seats -> albumin grabs free Ca2+ -> low free Ca2+ makes nerves twitchy (tingling & cramps)."
       ],
       [
         "What is the core claim of Donald Klein's \"false suffocation alarm\" hypothesis of panic disorder?",
@@ -714,7 +801,8 @@
         "Panic attacks are caused exclusively by learned fear of open spaces.",
         "Panic patients have structurally blocked coronary arteries.",
         "Hyperventilation is the sole primary cause of every panic attack.",
-        "Donald Klein's false suffocation alarm hypothesis proposes that spontaneous panic attacks stem from an overly sensitive brainstem suffocation monitor misfiring without true asphyxia, triggering acute air hunger, hyperventilation, and flight."
+        "Donald Klein's false suffocation alarm hypothesis proposes that spontaneous panic attacks stem from an overly sensitive brainstem suffocation monitor misfiring without true asphyxia, triggering acute air hunger, hyperventilation, and flight.",
+        "Think of a hypersensitive smoke detector—no real suffocation, yet the brainstem alarm blares 'air hunger!'"
       ],
       [
         "Which gas exchange process moves $O_2$ from alveoli into pulmonary capillary blood?",
@@ -722,7 +810,8 @@
         "Active transport via $Na^+/K^+$ pumps",
         "Endocytosis by alveolar macrophages",
         "Facilitated transport by bicarbonate channels",
-        "Oxygen crosses the thin alveolar–capillary membrane strictly by passive diffusion down its partial pressure gradient from higher alveolar $P_{O_2}$ to lower pulmonary capillary blood $P_{O_2}$."
+        "Oxygen crosses the thin alveolar–capillary membrane strictly by passive diffusion down its partial pressure gradient from higher alveolar $P_{O_2}$ to lower pulmonary capillary blood $P_{O_2}$.",
+        "No ATP pumps needed—gases simply coast downhill from high partial pressure to low."
       ],
       [
         "Which muscle is the primary driver of quiet inspiration?",
@@ -730,7 +819,8 @@
         "Internal intercostals",
         "Rectus abdominis",
         "Sternocleidomastoid",
-        "Quiet inspiration is driven primarily by contraction of the diaphragm, which flattens downward to increase thoracic volume and reduce intrapulmonary pressure below atmospheric pressure, drawing air into the lungs."
+        "Quiet inspiration is driven primarily by contraction of the diaphragm, which flattens downward to increase thoracic volume and reduce intrapulmonary pressure below atmospheric pressure, drawing air into the lungs.",
+        "Diaphragm = 'Down to Draw air in' (flattens downward to expand thoracic volume)."
       ]
     ]
   },
@@ -743,7 +833,8 @@
         "Serosa -> muscularis -> submucosa -> mucosa",
         "Submucosa -> mucosa -> serosa -> muscularis",
         "Mucosa -> muscularis -> submucosa -> serosa",
-        "Moving outward from the inner lumen, the four concentric layers of the GI tract wall are the absorptive/secretory mucosa, the vascular/neural submucosa, the smooth-muscle muscularis externa, and the outer serosa."
+        "Moving outward from the inner lumen, the four concentric layers of the GI tract wall are the absorptive/secretory mucosa, the vascular/neural submucosa, the smooth-muscle muscularis externa, and the outer serosa.",
+        "M-S-M-S from inside out: Mucosa -> Submucosa -> Muscularis -> Serosa ('My Stomach Makes Soup')."
       ],
       [
         "Which layer of the GI wall lies directly beneath the mucosa and contains major blood vessels and the submucosal nerve plexus?",
@@ -751,7 +842,8 @@
         "Serosa",
         "Longitudinal muscle",
         "Epithelial lumen",
-        "Lying immediately beneath the mucosa, the submucosa is a connective tissue layer housing major blood and lymphatic vessels, glands, and the submucosal (Meissner's) nerve plexus."
+        "Lying immediately beneath the mucosa, the submucosa is a connective tissue layer housing major blood and lymphatic vessels, glands, and the submucosal (Meissner's) nerve plexus.",
+        "Sub- = 'under': directly under the mucosa, packing blood vessels and Meissner's submucosal plexus."
       ],
       [
         "Where does chemical digestion of starch begin?",
@@ -759,7 +851,8 @@
         "Esophagus",
         "Stomach (via pepsin)",
         "Large intestine",
-        "Chemical digestion of starch begins in the mouth when salivary amylase hydrolyzes starch polysaccharides into maltose and smaller dextrins before acidic gastric juice inactivates the enzyme."
+        "Chemical digestion of starch begins in the mouth when salivary amylase hydrolyzes starch polysaccharides into maltose and smaller dextrins before acidic gastric juice inactivates the enzyme.",
+        "Amyl- = 'starch' (Greek): salivary amylase starts breaking starch down on the very first chew."
       ],
       [
         "What is the primary role of stomach acid (HCl) in digestion?",
@@ -767,7 +860,8 @@
         "Emulsifying dietary fats into micelles",
         "Absorbing water-soluble B vitamins directly into the portal vein",
         "Neutralizing pancreatic bicarbonate",
-        "Hydrochloric acid secreted by gastric parietal cells denatures dietary proteins, converts inactive pepsinogen into active pepsin, and creates a strongly acidic barrier that kills most ingested microbes."
+        "Hydrochloric acid secreted by gastric parietal cells denatures dietary proteins, converts inactive pepsinogen into active pepsin, and creates a strongly acidic barrier that kills most ingested microbes.",
+        "Stomach acid does triple duty: unfolds proteins, wakes up pepsin, and sterilizes microbes."
       ],
       [
         "Where is the vast majority of chemical digestion completed and nutrient absorption carried out?",
@@ -775,7 +869,8 @@
         "Stomach",
         "Large intestine",
         "Esophagus",
-        "With its enormous surface area (circular folds, villi, and microvilli) plus pancreatic enzymes and bile, the small intestine completes most chemical digestion and absorbs the vast majority of nutrients."
+        "With its enormous surface area (circular folds, villi, and microvilli) plus pancreatic enzymes and bile, the small intestine completes most chemical digestion and absorbs the vast majority of nutrients.",
+        "Don't let 'small' fool you—villi and microvilli give the small intestine a huge surface for absorption."
       ],
       [
         "What is the main digestive function of bile, produced by the liver and stored in the gallbladder?",
@@ -783,7 +878,8 @@
         "Enzymatically cleaving peptide bonds",
         "Neutralizing salivary amylase",
         "Synthesizing vitamin $B_{12}$",
-        "Amphipathic bile salts emulsify large dietary fat globules into tiny droplets, greatly increasing the surface area accessible to water-soluble pancreatic lipase (bile itself contains no digestive enzymes)."
+        "Amphipathic bile salts emulsify large dietary fat globules into tiny droplets, greatly increasing the surface area accessible to water-soluble pancreatic lipase (bile itself contains no digestive enzymes).",
+        "Bile acts like dish soap—breaking big grease globs into tiny droplets for lipase without digesting them itself."
       ],
       [
         "Which organ secretes both bicarbonate (to neutralize gastric acid) and digestive enzymes (amylase, lipase, proteases) into the duodenum?",
@@ -791,7 +887,8 @@
         "Gallbladder",
         "Spleen",
         "Appendix",
-        "The exocrine pancreas secretes alkaline bicarbonate into the duodenum to neutralize acidic gastric chyme alongside digestive enzymes (amylase, lipase, and proteases) required to break down all major macronutrients."
+        "The exocrine pancreas secretes alkaline bicarbonate into the duodenum to neutralize acidic gastric chyme alongside digestive enzymes (amylase, lipase, and proteases) required to break down all major macronutrients.",
+        "The pancreas is the duodenum's 'antacid + all-in-one enzyme toolkit' (bicarbonate, amylase, lipase, proteases)."
       ],
       [
         "After dietary triglycerides are absorbed by intestinal epithelial cells, they enter the:",
@@ -799,7 +896,8 @@
         "Hepatic artery",
         "Coronary sinus",
         "Renal tubules",
-        "Re-esterified dietary triglycerides are packaged inside enterocytes into large chylomicrons that cannot enter fenestrated blood capillaries, so they enter intestinal lymphatic capillaries called lacteals."
+        "Re-esterified dietary triglycerides are packaged inside enterocytes into large chylomicrons that cannot enter fenestrated blood capillaries, so they enter intestinal lymphatic capillaries called lacteals.",
+        "Lact- = 'milk' (Latin): fat-filled lymph in intestinal lacteals looks milky white."
       ],
       [
         "What is the primary function of the large intestine?",
@@ -807,7 +905,8 @@
         "Complete digestion of proteins into amino acids",
         "Secretion of bile salts and pancreatic lipase",
         "Pumping chyme back into the stomach",
-        "The large intestine primarily reabsorbs remaining water and electrolytes from indigestible chyme, hosts fermentative gut microbiota, and compacts and stores faeces for elimination."
+        "The large intestine primarily reabsorbs remaining water and electrolytes from indigestible chyme, hosts fermentative gut microbiota, and compacts and stores faeces for elimination.",
+        "Small intestine absorbs the food; Large intestine reclaims the water and packs the waste."
       ],
       [
         "Which statement accurately describes catabolism?",
@@ -815,7 +914,8 @@
         "Endergonic, reductive pathways that build complex molecules",
         "The storage of glucose as glycogen in the liver",
         "The synthesis of proteins at the ribosome",
-        "Catabolic pathways (such as glycolysis and fatty-acid oxidation) are exergonic and oxidative, breaking down complex fuel molecules into simpler products to release usable energy."
+        "Catabolic pathways (such as glycolysis and fatty-acid oxidation) are exergonic and oxidative, breaking down complex fuel molecules into simpler products to release usable energy.",
+        "CATabolism = 'CATs scratch and tear things down' (breaks molecules apart to release energy)."
       ],
       [
         "Glycogen synthesis (storing glucose as glycogen) is an example of:",
@@ -823,7 +923,8 @@
         "Catabolism (exergonic and oxidative)",
         "Anaerobic fermentation",
         "Mechanical digestion",
-        "Glycogenesis joins glucose monomers into complex glycogen polymers using cellular energy (ATP/UTP), making it an endergonic, biosynthetic anabolic pathway."
+        "Glycogenesis joins glucose monomers into complex glycogen polymers using cellular energy (ATP/UTP), making it an endergonic, biosynthetic anabolic pathway.",
+        "ANAbolism = 'ANAbolic steroids build muscle' (builds complex molecules using energy)."
       ],
       [
         "Why is severe hypoglycaemia immediately dangerous to the brain?",
@@ -831,7 +932,8 @@
         "Low glucose causes the blood–brain barrier to permanently seal shut.",
         "The brain cannot use oxygen unless insulin is present.",
         "Hypoglycaemia rapidly converts neurons into glial cells.",
-        "Neurons have high continuous ATP demands for ion pumping and synaptic activity, lack substantial internal glycogen stores, and depend almost exclusively on a steady supply of blood glucose."
+        "Neurons have high continuous ATP demands for ion pumping and synaptic activity, lack substantial internal glycogen stores, and depend almost exclusively on a steady supply of blood glucose.",
+        "The brain has no 'fuel tank' (minimal glycogen) and runs almost strictly on live blood glucose."
       ],
       [
         "Deficiency of Vitamin $B_1$ (thiamin), a coenzyme in carbohydrate metabolism, causes:",
@@ -839,7 +941,8 @@
         "Pellagra",
         "Scurvy",
         "Rickets",
-        "Vitamin $B_1$ (thiamin) is required to form thiamin pyrophosphate (TPP), a key coenzyme in carbohydrate oxidation; deficiency impairs energy metabolism in nervous and cardiac tissue, causing beriberi."
+        "Vitamin $B_1$ (thiamin) is required to form thiamin pyrophosphate (TPP), a key coenzyme in carbohydrate oxidation; deficiency impairs energy metabolism in nervous and cardiac tissue, causing beriberi.",
+        "Vitamin B1 = BeriBeri ('B1-BB'—impairing carbohydrate energy metabolism in nerves and heart)."
       ],
       [
         "Deficiency of Vitamin $B_3$ (niacin), a component of NAD, classically presents with skin/mucous sores, diarrhoea, psychosis, and dementia—known as:",
@@ -847,7 +950,8 @@
         "Beriberi",
         "Pernicious anaemia",
         "Goitre",
-        "Vitamin $B_3$ (niacin) is a precursor for the redox coenzymes $NAD^+$ and $NADP^+$; deficiency causes pellagra, classically presenting with dermatitis, diarrhoea, and neuropsychiatric symptoms including psychosis and dementia."
+        "Vitamin $B_3$ (niacin) is a precursor for the redox coenzymes $NAD^+$ and $NADP^+$; deficiency causes pellagra, classically presenting with dermatitis, diarrhoea, and neuropsychiatric symptoms including psychosis and dementia.",
+        "Vitamin B3 = the 3 D's of Pellagra: Dermatitis, Diarrhoea, and Dementia."
       ],
       [
         "Vitamin $B_2$ (riboflavin) is an essential component of which coenzyme?",
@@ -855,7 +959,8 @@
         "NAD",
         "Acetyl-CoA",
         "ATP synthase",
-        "Vitamin $B_2$ (riboflavin) is an essential structural component of flavin adenine dinucleotide (FAD) and FMN, vital electron carriers in the citric acid cycle and oxidative phosphorylation."
+        "Vitamin $B_2$ (riboflavin) is an essential structural component of flavin adenine dinucleotide (FAD) and FMN, vital electron carriers in the citric acid cycle and oxidative phosphorylation.",
+        "RiboFLAVIN = FLAVIN adenine dinucleotide (FAD)—'flavin' is right in the name."
       ],
       [
         "Which enteric nervous system plexus lies between the circular and longitudinal smooth muscle layers and primarily coordinates motility?",
@@ -863,7 +968,8 @@
         "Submucosal (Meissner's) plexus",
         "Brachial plexus",
         "Choroid plexus",
-        "The myenteric (Auerbach's) plexus lies between the circular and longitudinal smooth muscle layers of the muscularis externa, where it primarily coordinates peristalsis and GI motility."
+        "The myenteric (Auerbach's) plexus lies between the circular and longitudinal smooth muscle layers of the muscularis externa, where it primarily coordinates peristalsis and GI motility.",
+        "Myo- = 'muscle': Myenteric plexus sits between muscle layers to drive Motility ('M for Muscle & Motility')."
       ],
       [
         "Which enteric plexus primarily regulates local gut secretion and mucosal blood flow?",
@@ -871,7 +977,8 @@
         "Myenteric plexus",
         "Cervical plexus",
         "Celiac ganglion",
-        "Located within the submucosa, the submucosal (Meissner's) plexus senses luminal conditions and primarily regulates local epithelial secretion, absorption, and mucosal blood flow."
+        "Located within the submucosa, the submucosal (Meissner's) plexus senses luminal conditions and primarily regulates local epithelial secretion, absorption, and mucosal blood flow.",
+        "Submucosal = 'S for Secretion' (and mucosal blood flow); Myenteric = 'M for Motility'."
       ],
       [
         "During peristalsis, which neurotransmitters are released by excitatory enteric motor neurons to contract smooth muscle *behind* the bolus?",
@@ -879,7 +986,8 @@
         "Nitric oxide (NO) and VIP",
         "GABA and glycine",
         "Dopamine and melatonin",
-        "During the peristaltic reflex, ascending excitatory enteric motor neurons release acetylcholine (ACh) and tachykinins (e.g., substance P) to contract smooth muscle proximal to (behind) the food bolus."
+        "During the peristaltic reflex, ascending excitatory enteric motor neurons release acetylcholine (ACh) and tachykinins (e.g., substance P) to contract smooth muscle proximal to (behind) the food bolus.",
+        "Behind the bolus, squeeze forward with ACh ('Accelerate/Contract')."
       ],
       [
         "Which neurotransmitters drive smooth muscle *relaxation* ahead of a moving food bolus?",
@@ -887,7 +995,8 @@
         "Acetylcholine and tachykinins",
         "Norepinephrine and cortisol",
         "Serotonin and histamine",
-        "Descending inhibitory enteric motor neurons release nitric oxide (NO), vasoactive intestinal peptide (VIP), and ATP to relax smooth muscle distal to (ahead of) the bolus, permitting forward propulsion."
+        "Descending inhibitory enteric motor neurons release nitric oxide (NO), vasoactive intestinal peptide (VIP), and ATP to relax smooth muscle distal to (ahead of) the bolus, permitting forward propulsion.",
+        "Ahead of the bolus, say 'NO' to contraction—Nitric Oxide (NO) and VIP relax the path."
       ],
       [
         "What are the three main communication channels of the bidirectional microbiome–gut–brain axis?",
@@ -895,7 +1004,8 @@
         "Somatic nerves, skeletal muscles, and synovial fluid",
         "Coronary arteries, alveoli, and nephrons",
         "Optic nerve, CSF, and bone marrow",
-        "Bidirectional microbiome–gut–brain communication operates via three integrated routes: neural pathways (vagus nerve and enteric nervous system), endocrine signalling (HPA axis and gut hormones), and immune/mucosal barrier mechanisms."
+        "Bidirectional microbiome–gut–brain communication operates via three integrated routes: neural pathways (vagus nerve and enteric nervous system), endocrine signalling (HPA axis and gut hormones), and immune/mucosal barrier mechanisms.",
+        "Remember the 3 gut–brain highways: Wires (neural/vagus), Mail (endocrine/hormones), and Guards (immune/barrier)."
       ],
       [
         "Which cranial nerve is the major neural highway carrying afferent signals from the gut to the brainstem?",
@@ -903,7 +1013,8 @@
         "Trigeminal nerve (CN V)",
         "Facial nerve (CN VII)",
         "Hypoglossal nerve (CN XII)",
-        "The vagus nerve (CN X) is the primary neural conduit between gut and brain, carrying extensive visceral afferent fibres from the GI tract to the brainstem nucleus tractus solitarius alongside parasympathetic efferents."
+        "The vagus nerve (CN X) is the primary neural conduit between gut and brain, carrying extensive visceral afferent fibres from the GI tract to the brainstem nucleus tractus solitarius alongside parasympathetic efferents.",
+        "Vagus = 'wandering' (Latin)—CN X wanders all the way from the brainstem down to the gut."
       ],
       [
         "How does chronic psychological stress (via central CRF and the HPA axis) affect the gastrointestinal tract?",
@@ -911,7 +1022,8 @@
         "It permanently halts all digestive enzyme secretion.",
         "It sterilizes the colon of all bacteria within hours.",
         "It strengthens tight junctions between mucosal cells.",
-        "Chronic stress activates central CRF and the HPA axis, altering gut motility, loosening mucosal tight junctions (increasing barrier permeability), and shifting gut microbial community composition."
+        "Chronic stress activates central CRF and the HPA axis, altering gut motility, loosening mucosal tight junctions (increasing barrier permeability), and shifting gut microbial community composition.",
+        "Chronic stress shakes all three gut pillars: motility, barrier tightness, and microbial balance."
       ],
       [
         "What is meant by increased intestinal permeability (\"leaky gut\") in the context of the gut–brain axis?",
@@ -919,7 +1031,8 @@
         "Physical perforation of the stomach wall by hydrochloric acid",
         "Failure of the lower oesophageal sphincter to close",
         "Loss of all smooth muscle layers in the small intestine",
-        "In gut–brain biology, increased intestinal permeability refers to weakening of epithelial tight junctions, allowing microbial products such as lipopolysaccharide (LPS) to cross the mucosa and trigger systemic or neuroimmune signalling."
+        "In gut–brain biology, increased intestinal permeability refers to weakening of epithelial tight junctions, allowing microbial products such as lipopolysaccharide (LPS) to cross the mucosa and trigger systemic or neuroimmune signalling.",
+        "Loosened tight junctions act like gaps in a castle wall, letting bacterial products (like LPS) alert the immune system."
       ],
       [
         "What are enteroendocrine cells in the gut lining?",
@@ -927,7 +1040,8 @@
         "Immune cells that phagocytose bacteria",
         "Motor neurons that contract the longitudinal muscle",
         "Stem cells that produce red blood cells",
-        "Enteroendocrine cells are specialized chemosensory epithelial cells lining the gut that detect luminal nutrients and microbial metabolites, releasing hormones and signalling molecules (e.g., CCK, GLP-1, serotonin) acting locally and on vagal afferents."
+        "Enteroendocrine cells are specialized chemosensory epithelial cells lining the gut that detect luminal nutrients and microbial metabolites, releasing hormones and signalling molecules (e.g., CCK, GLP-1, serotonin) acting locally and on vagal afferents.",
+        "Entero- = 'gut' + endocrine = 'hormone-secreting': gut sensors translating luminal nutrients into hormones."
       ],
       [
         "In germ-free animal studies, how does the absence of gut microbiota affect the HPA stress response?",
@@ -935,7 +1049,8 @@
         "It completely abolishes the adrenal glands.",
         "It has zero measurable effect on brain or behaviour.",
         "It makes the animals immune to all infections.",
-        "Germ-free rodent experiments demonstrate an exaggerated HPA axis stress response (elevated ACTH and corticosterone) compared with colonized controls, which can be normalized by early microbial colonization."
+        "Germ-free rodent experiments demonstrate an exaggerated HPA axis stress response (elevated ACTH and corticosterone) compared with colonized controls, which can be normalized by early microbial colonization.",
+        "No microbes -> jumpy stress axis (exaggerated HPA response), calmed down once healthy microbes colonize."
       ],
       [
         "When evaluating gut–brain microbiome research in humans, what is a key methodological limitation?",
@@ -943,7 +1058,8 @@
         "Humans do not possess a vagus nerve.",
         "Microbiota cannot be sequenced from human stool samples.",
         "The HPA axis does not exist in rodents.",
-        "Although germ-free and faecal-transplant animal studies provide strong causal evidence, most human gut–brain microbiome studies are observational and correlational, complicated by diet, medications, and reverse causality."
+        "Although germ-free and faecal-transplant animal studies provide strong causal evidence, most human gut–brain microbiome studies are observational and correlational, complicated by diet, medications, and reverse causality.",
+        ""
       ],
       [
         "What did twin microbiota-transplant studies in Multiple Sclerosis (transferring MS-twin microbiota into mice) suggest?",
@@ -951,7 +1067,8 @@
         "MS is caused solely by a single bacterial species.",
         "Genetics plays no role in Multiple Sclerosis.",
         "Antibiotics completely cure human MS.",
-        "Transplanting gut microbiota from the MS-affected twin of discordant monozygotic twin pairs into genetically susceptible mice increased autoimmune demyelination compared with healthy-twin microbiota, showing microbial modulation of neuroimmune risk."
+        "Transplanting gut microbiota from the MS-affected twin of discordant monozygotic twin pairs into genetically susceptible mice increased autoimmune demyelination compared with healthy-twin microbiota, showing microbial modulation of neuroimmune risk.",
+        ""
       ],
       [
         "What is GALT?",
@@ -959,7 +1076,8 @@
         "Gastric acid-lowering transporter",
         "Glial-astrocyte lipid tunnel",
         "General autonomic liver tract",
-        "Gut-associated lymphoid tissue (GALT)—including Peyer's patches and mucosal immune cells—is a major hub of the immune system that samples luminal antigens to balance commensal tolerance with pathogen defence."
+        "Gut-associated lymphoid tissue (GALT)—including Peyer's patches and mucosal immune cells—is a major hub of the immune system that samples luminal antigens to balance commensal tolerance with pathogen defence.",
+        "GALT = Gut-Associated Lymphoid Tissue—the immune system's largest 'border patrol' stationed in the gut."
       ],
       [
         "Which hormone released by the stomach stimulates appetite before a meal?",
@@ -967,7 +1085,8 @@
         "Leptin",
         "Insulin",
         "Secretin",
-        "Ghrelin is secreted primarily by gastric endocrine cells during fasting and acts on hypothalamic arcuate neurons to stimulate hunger and initiate meals."
+        "Ghrelin is secreted primarily by gastric endocrine cells during fasting and acts on hypothalamic arcuate neurons to stimulate hunger and initiate meals.",
+        "GHRelin makes your stomach 'GRR-owl' with hunger."
       ],
       [
         "Which hormone secreted by adipose tissue signals long-term energy sufficiency to the hypothalamus?",
@@ -975,7 +1094,8 @@
         "Ghrelin",
         "Glucagon",
         "Gastrin",
-        "Leptin is secreted by adipose tissue in proportion to fat stores and signals long-term energy sufficiency to the hypothalamus, suppressing appetite and promoting energy expenditure."
+        "Leptin is secreted by adipose tissue in proportion to fat stores and signals long-term energy sufficiency to the hypothalamus, suppressing appetite and promoting energy expenditure.",
+        "LEPtin tells you to 'LEAVE the table' (signals long-term fat stores are sufficient)."
       ]
     ]
   },
@@ -988,7 +1108,8 @@
         "Hormones are always faster than action potentials.",
         "Endocrine glands only target skeletal muscle fibres.",
         "Neurotransmitters are always lipid-soluble steroids.",
-        "Endocrine glands release hormones into the bloodstream to reach distant targets bearing specific receptors, producing slower-onset but more widespread and longer-lasting effects than rapid, localized synaptic neurotransmission."
+        "Endocrine glands release hormones into the bloodstream to reach distant targets bearing specific receptors, producing slower-onset but more widespread and longer-lasting effects than rapid, localized synaptic neurotransmission.",
+        "Synapses are like direct phone calls (fast, local); hormones are like radio broadcasts via blood (slower, widespread, lasting)."
       ],
       [
         "Where are receptors for water-soluble (peptide/amine) hormones located?",
@@ -996,7 +1117,8 @@
         "Inside the cell nucleus",
         "Exclusively on mitochondrial DNA",
         "Floating freely in blood plasma",
-        "Because water-soluble peptide and amine hormones cannot diffuse across the hydrophobic lipid bilayer, their receptors are embedded in the plasma membrane and signal via intracellular second messengers."
+        "Because water-soluble peptide and amine hormones cannot diffuse across the hydrophobic lipid bilayer, their receptors are embedded in the plasma membrane and signal via intracellular second messengers.",
+        "Water-soluble hormones can't cross oily cell membranes, so they knock on the front door (surface receptors)."
       ],
       [
         "How do lipid-soluble hormones (steroids and thyroid hormones) primarily exert their effects?",
@@ -1004,7 +1126,8 @@
         "By opening nicotinic $Na^+$ channels on the plasma membrane",
         "By activating rapid second-messenger cascades without entering the cell",
         "By directly phosphorylating actin filaments",
-        "Lipid-soluble steroid and thyroid hormones diffuse passively across the cell membrane and bind intracellular (cytoplasmic or nuclear) receptors that act directly as ligand-regulated transcription factors."
+        "Lipid-soluble steroid and thyroid hormones diffuse passively across the cell membrane and bind intracellular (cytoplasmic or nuclear) receptors that act directly as ligand-regulated transcription factors.",
+        "Lipid-soluble hormones slip straight through the fatty membrane into the control room (DNA transcription)."
       ],
       [
         "How does the hypothalamus regulate the *anterior* pituitary gland?",
@@ -1012,7 +1135,8 @@
         "Via direct synaptic action potentials onto anterior pituitary neurons",
         "Via the vagus nerve",
         "Via cerebrospinal fluid in the fourth ventricle",
-        "Hypothalamic neurosecretory neurons secrete releasing and inhibiting hormones into the hypophyseal portal capillary system, which delivers them directly to endocrine cells of the anterior pituitary."
+        "Hypothalamic neurosecretory neurons secrete releasing and inhibiting hormones into the hypophyseal portal capillary system, which delivers them directly to endocrine cells of the anterior pituitary.",
+        "Anterior pituitary is a true gland ('adeno-'), so the hypothalamus mails it chemical memos via portal blood vessels."
       ],
       [
         "What is the structural nature of the *posterior* pituitary?",
@@ -1020,7 +1144,8 @@
         "Glandular epithelial tissue that synthesizes six trophic hormones",
         "Lymphoid tissue that filters blood before it enters the brain",
         "A venous sinus draining the hypothalamus",
-        "The posterior pituitary (neurohypophysis) is neural tissue composed of unmyelinated axon terminals extending from hypothalamic supraoptic and paraventricular neurons that store and release oxytocin and ADH."
+        "The posterior pituitary (neurohypophysis) is neural tissue composed of unmyelinated axon terminals extending from hypothalamic supraoptic and paraventricular neurons that store and release oxytocin and ADH.",
+        "Posterior pituitary = 'neuro-hypophysis'—literally hypothalamic axon endings, not a separate hormone factory."
       ],
       [
         "Which two hormones are released by the posterior pituitary?",
@@ -1028,7 +1153,8 @@
         "TSH and ACTH",
         "Cortisol and aldosterone",
         "LH and FSH",
-        "Oxytocin and antidiuretic hormone (ADH/vasopressin) are synthesized in hypothalamic cell bodies, transported down axons, and released from posterior pituitary terminals into the bloodstream."
+        "Oxytocin and antidiuretic hormone (ADH/vasopressin) are synthesized in hypothalamic cell bodies, transported down axons, and released from posterior pituitary terminals into the bloodstream.",
+        "Remember 'POP-A': Posterior pituitary releases Oxytocin and ADH (vasopressin)."
       ],
       [
         "In the hypothalamic–pituitary–adrenal (HPA) axis, what is the correct hormone sequence?",
@@ -1036,7 +1162,8 @@
         "ACTH -> CRH -> Cortisol",
         "Cortisol -> CRH -> ACTH",
         "TRH -> TSH -> Cortisol",
-        "In the HPA stress axis, the hypothalamus secretes CRH, stimulating the anterior pituitary to release ACTH, which in turn drives cortisol synthesis and secretion from the adrenal cortex."
+        "In the HPA stress axis, the hypothalamus secretes CRH, stimulating the anterior pituitary to release ACTH, which in turn drives cortisol synthesis and secretion from the adrenal cortex.",
+        "CRH -> ACTH -> Cortisol: starts in the brain (Releasing), hits the pituitary (AdrenoCorticoTropic), ends at the adrenal Cortex."
       ],
       [
         "What happens to endogenous CRH and ACTH levels if a patient takes high-dose exogenous corticosteroids for several weeks?",
@@ -1044,7 +1171,8 @@
         "Both rise sharply due to positive feedback.",
         "CRH rises while ACTH falls.",
         "Neither changes because the hypothalamus ignores synthetic steroids.",
-        "High-dose exogenous corticosteroids activate glucocorticoid negative-feedback receptors in the hypothalamus and anterior pituitary, suppressing endogenous CRH and ACTH secretion."
+        "High-dose exogenous corticosteroids activate glucocorticoid negative-feedback receptors in the hypothalamus and anterior pituitary, suppressing endogenous CRH and ACTH secretion.",
+        "Flooding the body with outside steroids tricks the thermostat into shutting off its own CRH and ACTH furnace."
       ],
       [
         "In the hypothalamic–pituitary–thyroid (HPT) axis, which hormone is secreted by the anterior pituitary?",
@@ -1052,7 +1180,8 @@
         "TRH",
         "$T_3$",
         "Calcitonin",
-        "In the HPT axis, hypothalamic TRH stimulates anterior pituitary thyrotrophs to secrete thyroid-stimulating hormone (TSH), which stimulates the thyroid gland to release $T_4$ and $T_3$."
+        "In the HPT axis, hypothalamic TRH stimulates anterior pituitary thyrotrophs to secrete thyroid-stimulating hormone (TSH), which stimulates the thyroid gland to release $T_4$ and $T_3$.",
+        "Releasing hormones (TRH) come from the hypothalamus; Stimulating hormones (TSH) come from the anterior pituitary."
       ],
       [
         "In primary hypothyroidism (failure of the thyroid gland itself), what lab pattern is typically observed?",
@@ -1060,7 +1189,8 @@
         "Low thyroid hormones and low TSH",
         "High thyroid hormones and high TSH",
         "High thyroid hormones and low TSH",
-        "In primary hypothyroidism, failure of the thyroid gland lowers circulating $T_3$ and $T_4$; the resulting loss of negative feedback on the anterior pituitary causes TSH levels to rise sharply."
+        "In primary hypothyroidism, failure of the thyroid gland lowers circulating $T_3$ and $T_4$; the resulting loss of negative feedback on the anterior pituitary causes TSH levels to rise sharply.",
+        "When the thyroid 'worker' slacks off (low T3/T4), the pituitary 'boss' yells louder (high TSH)."
       ],
       [
         "Which psychiatric and cognitive symptoms are commonly associated with overt hypothyroidism?",
@@ -1068,7 +1198,8 @@
         "Euphoria, racing thoughts, and hyperactive speech",
         "Purely motor tics with intact mood and energy",
         "Acute auditory hallucinations with normal processing speed",
-        "Thyroid hormones sustain neuronal metabolism and neurotransmission, so overt hypothyroidism commonly produces low mood, apathy, psychomotor slowing, and reversible cognitive impairment resembling depression or dementia."
+        "Thyroid hormones sustain neuronal metabolism and neurotransmission, so overt hypothyroidism commonly produces low mood, apathy, psychomotor slowing, and reversible cognitive impairment resembling depression or dementia.",
+        "Thyroid sets the body's idle speed—low thyroid slows mood, energy, and thinking down to a crawl."
       ],
       [
         "Why is screening for thyroid dysfunction important in patients presenting with depression or cognitive decline?",
@@ -1076,7 +1207,8 @@
         "Antidepressants permanently destroy the thyroid gland.",
         "Thyroid hormones are the only neurotransmitters in the prefrontal cortex.",
         "All cases of major depression are caused by primary hypothyroidism.",
-        "Because hypothyroidism can closely mimic primary depression or cognitive decline while being readily treatable with thyroid hormone replacement, routine thyroid screening prevents misdiagnosis of a reversible medical cause."
+        "Because hypothyroidism can closely mimic primary depression or cognitive decline while being readily treatable with thyroid hormone replacement, routine thyroid screening prevents misdiagnosis of a reversible medical cause.",
+        "Always check TSH before calling it primary depression—a sluggish thyroid is a classic reversible mimic."
       ],
       [
         "What distinguishes subclinical hypothyroidism from overt hypothyroidism?",
@@ -1084,7 +1216,8 @@
         "Normal TSH with undetectable $T_4$ levels",
         "Complete surgical absence of the pituitary gland",
         "High $T_4$ accompanied by manic symptoms",
-        "Subclinical hypothyroidism is defined biochemically by an elevated TSH alongside a normal circulating free $T_4$ level, indicating early thyroid compensation before overt hormone deficiency develops."
+        "Subclinical hypothyroidism is defined biochemically by an elevated TSH alongside a normal circulating free $T_4$ level, indicating early thyroid compensation before overt hormone deficiency develops.",
+        "Subclinical = TSH is already yelling (high), keeping free T4 just barely in the normal range."
       ],
       [
         "Which phase of the 28-day ovarian cycle precedes ovulation?",
@@ -1092,7 +1225,8 @@
         "Luteal phase",
         "Secretory phase",
         "Menopausal phase",
-        "The follicular phase spans the first half of the ovarian cycle prior to ovulation, during which FSH promotes follicle maturation and rising oestrogen production; the luteal phase follows ovulation."
+        "The follicular phase spans the first half of the ovarian cycle prior to ovulation, during which FSH promotes follicle maturation and rising oestrogen production; the luteal phase follows ovulation.",
+        "First you grow the Follicle (follicular phase), then it pops (ovulation), leaving the corpus Luteum (luteal phase)."
       ],
       [
         "During the early follicular phase, how does oestrogen regulate GnRH and LH secretion?",
@@ -1100,7 +1234,8 @@
         "Positive feedback",
         "No feedback at all",
         "Direct inhibition of the posterior pituitary",
-        "At low-to-moderate concentrations during the early follicular phase, oestrogen exerts negative feedback on the hypothalamus and anterior pituitary, keeping GnRH and LH levels suppressed."
+        "At low-to-moderate concentrations during the early follicular phase, oestrogen exerts negative feedback on the hypothalamus and anterior pituitary, keeping GnRH and LH levels suppressed.",
+        "Low-to-moderate oestrogen keeps the brakes on (negative feedback); only sustained high oestrogen flips the switch."
       ],
       [
         "What triggers the mid-cycle LH surge that causes ovulation?",
@@ -1108,7 +1243,8 @@
         "A sudden drop in oestrogen to zero",
         "High progesterone levels from the corpus luteum",
         "A spike in prolactin from the hypothalamus",
-        "Once the dominant follicle sustains high circulating oestrogen for ~36–48 hours, hypothalamic–pituitary feedback switches from negative to positive, triggering the mid-cycle LH surge that causes ovulation."
+        "Once the dominant follicle sustains high circulating oestrogen for ~36–48 hours, hypothalamic–pituitary feedback switches from negative to positive, triggering the mid-cycle LH surge that causes ovulation.",
+        "Sustained high oestrogen flips from brake to gas (positive feedback), launching the LH surge -> ovulation."
       ],
       [
         "After ovulation, the ruptured follicle transforms into the corpus luteum, which primarily secretes:",
@@ -1116,7 +1252,8 @@
         "Testosterone",
         "Oxytocin",
         "TSH",
-        "Following ovulation, LH transforms the ruptured follicle into the corpus luteum, which secretes high levels of progesterone (and some oestrogen) to prepare and maintain the secretory endometrium."
+        "Following ovulation, LH transforms the ruptured follicle into the corpus luteum, which secretes high levels of progesterone (and some oestrogen) to prepare and maintain the secretory endometrium.",
+        "PROgesterone = 'PRO-gestation' (prepares and maintains the uterine lining for pregnancy)."
       ],
       [
         "If fertilization does not occur, what causes menstruation?",
@@ -1124,7 +1261,8 @@
         "A second LH surge strips the uterine lining.",
         "Cortisol spikes and constricts the ovarian arteries.",
         "Prolactin dissolves the myometrium.",
-        "Without implantation and embryonic hCG, the corpus luteum degenerates; the resulting sharp fall in progesterone and oestrogen triggers endometrial breakdown and menstrual shedding."
+        "Without implantation and embryonic hCG, the corpus luteum degenerates; the resulting sharp fall in progesterone and oestrogen triggers endometrial breakdown and menstrual shedding.",
+        "No embryo -> corpus luteum fades -> progesterone drops -> uterine lining sheds."
       ],
       [
         "Which pituitary hormones directly regulate the gonads (ovaries and testes)?",
@@ -1132,7 +1270,8 @@
         "GH and prolactin",
         "ADH and oxytocin",
         "ACTH and TSH",
-        "Luteinizing hormone (LH) and follicle-stimulating hormone (FSH) are anterior pituitary gonadotropins that act directly on the ovaries and testes to regulate gametogenesis and sex hormone production."
+        "Luteinizing hormone (LH) and follicle-stimulating hormone (FSH) are anterior pituitary gonadotropins that act directly on the ovaries and testes to regulate gametogenesis and sex hormone production.",
+        "LH and FSH are the two 'gonad-tropic' hormones (literally 'nourishing/stimulating the gonads')."
       ],
       [
         "In sexual differentiation, what are \"organisational\" effects of sex hormones?",
@@ -1140,7 +1279,8 @@
         "Temporary, reversible changes in adult behaviour",
         "Daily fluctuations in cortisol across the circadian cycle",
         "Rapid firing of action potentials in sensory nerves",
-        "Organisational effects occur during critical early developmental windows when sex hormones permanently shape the anatomy of reproductive structures and sexually dimorphic neural circuits."
+        "Organisational effects occur during critical early developmental windows when sex hormones permanently shape the anatomy of reproductive structures and sexually dimorphic neural circuits.",
+        "Organisational = 'Origin' (early, permanent structural wiring of tissues and circuits)."
       ],
       [
         "What are \"activational\" effects of sex hormones?",
@@ -1148,7 +1288,8 @@
         "Permanent prenatal formation of internal genitalia",
         "Chromosomal sex determination at fertilization",
         "Epigenetic silencing of the X chromosome",
-        "Activational effects are temporary, reversible modulations of already-organized neural circuits and behaviours driven by fluctuating circulating sex hormones in adulthood."
+        "Activational effects are temporary, reversible modulations of already-organized neural circuits and behaviours driven by fluctuating circulating sex hormones in adulthood.",
+        "Activational = 'Adult & Adjustable' (reversible, circulating hormone effects in adulthood)."
       ],
       [
         "What is the central thesis of Joel et al.'s \"human brain mosaic\" hypothesis?",
@@ -1156,7 +1297,8 @@
         "Human brains fall neatly into two completely distinct categories: \"male brain\" and \"female brain.\"",
         "Sex hormones have no effect on brain structure at any stage of life.",
         "Male and female brains differ only in the brainstem.",
-        "Joel et al. argued from neuroimaging analyses that despite average group differences, individual human brains rarely fit uniform 'male' or 'female' types, instead forming unique mosaics of features across regions."
+        "Joel et al. argued from neuroimaging analyses that despite average group differences, individual human brains rarely fit uniform 'male' or 'female' types, instead forming unique mosaics of features across regions.",
+        "Think of a mosaic tile—individual brains mix features rather than fitting two pure 'male' or 'female' moulds."
       ],
       [
         "What methodological counterpoint did critics (such as Del Giudice et al.) raise against the \"brain mosaic\" conclusion?",
@@ -1164,7 +1306,8 @@
         "MRI cannot measure brain volume in living humans.",
         "All brains are 100% identical in size and connectivity.",
         "Only rodents show any brain sex differences.",
-        "Critics such as Del Giudice et al. demonstrated that overlapping single-region distributions can still yield high sex-prediction accuracy when patterns across many brain regions are analysed multivariately."
+        "Critics such as Del Giudice et al. demonstrated that overlapping single-region distributions can still yield high sex-prediction accuracy when patterns across many brain regions are analysed multivariately.",
+        ""
       ],
       [
         "Which hormone is the primary driver of the \"fight-or-flight\" sympathetic adrenal medullary response?",
@@ -1172,7 +1315,8 @@
         "Melatonin",
         "Progesterone",
         "Insulin",
-        "Sympathetic preganglionic fibres stimulate adrenal medullary chromaffin cells to release adrenaline (epinephrine) into the bloodstream, rapidly driving the systemic 'fight-or-flight' response."
+        "Sympathetic preganglionic fibres stimulate adrenal medullary chromaffin cells to release adrenaline (epinephrine) into the bloodstream, rapidly driving the systemic 'fight-or-flight' response.",
+        "Ad-renal = 'on top of the kidney': adrenal medulla blasts adrenaline for instant fight-or-flight."
       ],
       [
         "Which gland secretes melatonin to help regulate circadian rhythms?",
@@ -1180,7 +1324,8 @@
         "Parathyroid gland",
         "Thyroid gland",
         "Adrenal cortex",
-        "The pineal gland synthesizes and secretes melatonin in response to darkness (controlled by the suprachiasmatic nucleus), helping entrain circadian sleep–wake rhythms."
+        "The pineal gland synthesizes and secretes melatonin in response to darkness (controlled by the suprachiasmatic nucleus), helping entrain circadian sleep–wake rhythms.",
+        "Pineal = 'pinecone-shaped' gland in the brain that releases melatonin when darkness falls."
       ],
       [
         "Why can lipid-soluble hormones cross the blood–brain barrier more easily than large peptide hormones?",
@@ -1188,7 +1333,8 @@
         "They are transported by red blood cells directly into neurons.",
         "They break open tight junctions in cerebral capillaries.",
         "They travel exclusively through the vagus nerve.",
-        "Small lipophilic steroid and thyroid hormones diffuse passively across the phospholipid bilayers of blood–brain barrier endothelial cells, whereas large polar peptide hormones are generally excluded without specific transporters."
+        "Small lipophilic steroid and thyroid hormones diffuse passively across the phospholipid bilayers of blood–brain barrier endothelial cells, whereas large polar peptide hormones are generally excluded without specific transporters.",
+        "Like dissolves like—lipid-soluble hormones glide straight across the BBB's lipid endothelial walls."
       ],
       [
         "Negative feedback in an endocrine axis functions primarily to:",
@@ -1196,7 +1342,8 @@
         "Amplify hormone levels until an explosive event occurs",
         "Permanently shut down the target gland after puberty",
         "Prevent hormones from entering the bloodstream",
-        "Negative feedback allows downstream target hormones to inhibit upstream hypothalamic and pituitary release, stabilizing circulating hormone levels within a narrow homeostatic range."
+        "Negative feedback allows downstream target hormones to inhibit upstream hypothalamic and pituitary release, stabilizing circulating hormone levels within a narrow homeostatic range.",
+        "Negative feedback works like a home thermostat—once levels rise enough, the heater switches off to stay steady."
       ],
       [
         "Which hormone lowers blood glucose by promoting cellular uptake and glycogen storage?",
@@ -1204,7 +1351,8 @@
         "Glucagon",
         "Cortisol",
         "Epinephrine",
-        "Secreted by pancreatic beta cells in response to elevated blood glucose, insulin promotes cellular glucose uptake and glycogen storage in liver and muscle, lowering blood glucose."
+        "Secreted by pancreatic beta cells in response to elevated blood glucose, insulin promotes cellular glucose uptake and glycogen storage in liver and muscle, lowering blood glucose.",
+        "INSulin puts glucose INto cells (lowering blood sugar)."
       ],
       [
         "Which hormone raises blood glucose by stimulating glycogen breakdown in the liver?",
@@ -1212,7 +1360,8 @@
         "Insulin",
         "Oxytocin",
         "Aldosterone",
-        "Secreted by pancreatic alpha cells during fasting, glucagon stimulates hepatic glycogenolysis (glycogen breakdown) and gluconeogenesis, raising blood glucose."
+        "Secreted by pancreatic alpha cells during fasting, glucagon stimulates hepatic glycogenolysis (glycogen breakdown) and gluconeogenesis, raising blood glucose.",
+        "When glucose is GONE, glucaGON brings it back up."
       ],
       [
         "Chronic elevation of cortisol during prolonged stress is most closely associated with:",
@@ -1220,7 +1369,8 @@
         "Permanent enlargement of the thyroid gland",
         "Immediate cessation of all synaptic transmission",
         "Increased bone density",
-        "Chronic cortisol elevation impairs synaptic plasticity and neurogenesis in the glucocorticoid-receptor-rich hippocampus while promoting systemic immune dysregulation."
+        "Chronic cortisol elevation impairs synaptic plasticity and neurogenesis in the glucocorticoid-receptor-rich hippocampus while promoting systemic immune dysregulation.",
+        "The hippocampus is packed with cortisol receptors—chronic stress floods it, blunting plasticity and dysregulating immunity."
       ]
     ]
   },
@@ -1233,7 +1383,8 @@
         "Myelin sheath",
         "Axon terminal",
         "Nodes of Ranvier",
-        "Dendrites form branched receptive processes studded with postsynaptic receptors that receive and integrate the majority of synaptic inputs from upstream neurons."
+        "Dendrites form branched receptive processes studded with postsynaptic receptors that receive and integrate the majority of synaptic inputs from upstream neurons.",
+        "Dendron = 'tree' (Greek): dendrites branch out like tree limbs to catch incoming signals."
       ],
       [
         "Where is an action potential typically initiated in a multipolar neuron?",
@@ -1241,7 +1392,8 @@
         "Dendritic spines",
         "Nucleus",
         "Presynaptic vesicle",
-        "The axon hillock (and axon initial segment) contains the highest density of voltage-gated $Na^+$ channels, giving it the lowest threshold for initiating an action potential from summed graded potentials."
+        "The axon hillock (and axon initial segment) contains the highest density of voltage-gated $Na^+$ channels, giving it the lowest threshold for initiating an action potential from summed graded potentials.",
+        "The axon hillock is the neuron's 'trigger zone'—densely packed with voltage-gated Na+ channels."
       ],
       [
         "What is the typical range of a neuron's resting membrane potential?",
@@ -1249,7 +1401,8 @@
         "$+30$ to $+50\\text{ mV}$",
         "$0\\text{ mV}$",
         "$-200\\text{ mV}$",
-        "Driven by selective resting $K^+$ permeability and maintained ion gradients, a typical neuron's resting membrane potential lies between $-50$ and $-100\\text{ mV}$ (commonly around $-70\\text{ mV}$, inside negative)."
+        "Driven by selective resting $K^+$ permeability and maintained ion gradients, a typical neuron's resting membrane potential lies between $-50$ and $-100\\text{ mV}$ (commonly around $-70\\text{ mV}$, inside negative).",
+        "A resting neuron sits negative inside—typically around -70 mV (range -50 to -100 mV)."
       ],
       [
         "Which ion's outward diffusion through leak channels is the largest contributor to the negative resting membrane potential?",
@@ -1257,7 +1410,8 @@
         "$Na^+$",
         "$Ca^{2+}$",
         "$Cl^-$",
-        "Resting neuronal membranes are far more permeable to $K^+$ than to other ions via open leak channels, so outward $K^+$ diffusion down its concentration gradient pulls the resting potential close to $E_K$."
+        "Resting neuronal membranes are far more permeable to $K^+$ than to other ions via open leak channels, so outward $K^+$ diffusion down its concentration gradient pulls the resting potential close to $E_K$.",
+        "At rest, the membrane is a 'K+ leaky bucket'—outward K+ drift pulls the inside negative."
       ],
       [
         "What is the stoichiometry and function of the $Na^+/K^+$ ATPase pump?",
@@ -1265,7 +1419,8 @@
         "Pumps $2\\ Na^+$ in and $3\\ K^+$ out to fire an action potential",
         "Allows passive diffusion of $Ca^{2+}$ during exocytosis",
         "Synthesizes neurotransmitters inside the soma",
-        "Each cycle of the electrogenic $Na^+/K^+$ ATPase uses one ATP to pump $3\\ Na^+$ out and $2\\ K^+$ in against their concentration gradients, maintaining the resting ion gradients essential for excitability."
+        "Each cycle of the electrogenic $Na^+/K^+$ ATPase uses one ATP to pump $3\\ Na^+$ out and $2\\ K^+$ in against their concentration gradients, maintaining the resting ion gradients essential for excitability.",
+        "Remember '3-2-1 NOKIA': 3 Na+ Out, 2 K+ In, per 1 ATP."
       ],
       [
         "Why is maintaining neuronal ion gradients so metabolically expensive for the brain?",
@@ -1273,7 +1428,8 @@
         "Action potentials require ATP to open each voltage-gated $Na^+$ channel.",
         "Myelin must be rebuilt after every single action potential.",
         "Dendrites actively pump glucose out of the cell.",
-        "Although action potentials rely on passive ion flow through channels, the $Na^+/K^+$ ATPase must continuously consume vast amounts of ATP to counteract resting leaks and restore ion gradients after spiking."
+        "Although action potentials rely on passive ion flow through channels, the $Na^+/K^+$ ATPase must continuously consume vast amounts of ATP to counteract resting leaks and restore ion gradients after spiking.",
+        "Action potentials are free downhill slides, but the Na+/K+ pump burns huge ATP hauling ions back uphill."
       ],
       [
         "What event directly causes the rapid depolarisation (rising phase) of an action potential?",
@@ -1281,7 +1437,8 @@
         "Opening of voltage-gated $K^+$ channels and $K^+$ efflux",
         "Activation of the $Na^+/K^+$ pump",
         "Influx of $Cl^-$ ions",
-        "Once depolarisation reaches threshold, voltage-gated $Na^+$ channels open rapidly in a positive-feedback loop, allowing explosive $Na^+$ influx that drives the rising phase of the action potential."
+        "Once depolarisation reaches threshold, voltage-gated $Na^+$ channels open rapidly in a positive-feedback loop, allowing explosive $Na^+$ influx that drives the rising phase of the action potential.",
+        "Na+ rushes IN -> voltage shoots UP (depolarisation)."
       ],
       [
         "What causes the repolarisation (falling phase) of an action potential?",
@@ -1289,7 +1446,8 @@
         "Sudden reversal of the $Na^+/K^+$ pump",
         "Opening of voltage-gated $Ca^{2+}$ channels",
         "Closure of all leak channels",
-        "Near the peak of the action potential, voltage-gated $Na^+$ channels inactivate while slower voltage-gated $K^+$ channels open, allowing outward $K^+$ efflux that repolarises the membrane."
+        "Near the peak of the action potential, voltage-gated $Na^+$ channels inactivate while slower voltage-gated $K^+$ channels open, allowing outward $K^+$ efflux that repolarises the membrane.",
+        "K+ kicks OUT -> voltage comes back DOWN (repolarisation)."
       ],
       [
         "What does the \"all-or-none\" principle of the action potential mean?",
@@ -1297,7 +1455,8 @@
         "Either all neurons in the brain fire at once, or none do.",
         "Stronger stimuli produce taller action potentials.",
         "Action potentials never require threshold depolarisation.",
-        "Because threshold triggers a self-regenerating $Na^+$ influx loop, any suprathreshold stimulus produces a full, uniform-amplitude action potential regardless of how much the stimulus exceeds threshold."
+        "Because threshold triggers a self-regenerating $Na^+$ influx loop, any suprathreshold stimulus produces a full, uniform-amplitude action potential regardless of how much the stimulus exceeds threshold.",
+        "Like firing a gun—once you pass threshold, you get the exact same full-amplitude spike every time."
       ],
       [
         "How does the nervous system encode stimulus intensity if action potentials have a constant amplitude?",
@@ -1305,7 +1464,8 @@
         "By increasing the voltage peak of each spike",
         "By reversing the direction of propagation",
         "By switching from $Na^+$ to $Ca^{2+}$ in the axon",
-        "Because individual action potentials have a constant amplitude, the nervous system encodes stimulus intensity through firing frequency (rate coding) and the number of active neurons recruited (population coding)."
+        "Because individual action potentials have a constant amplitude, the nervous system encodes stimulus intensity through firing frequency (rate coding) and the number of active neurons recruited (population coding).",
+        "Spikes never get taller—stronger stimuli fire FASTER (rate) and recruit MORE neurons (population)."
       ],
       [
         "Why does an action potential normally propagate in only one direction down an axon?",
@@ -1313,7 +1473,8 @@
         "Myelin blocks backward flow physically like a one-way valve.",
         "The $Na^+/K^+$ pump pushes ions forward.",
         "Dendrites repel positive charges.",
-        "Immediately behind an advancing action potential, voltage-gated $Na^+$ channels are inactivated (absolute refractory period), preventing local depolarising current from re-exciting the membrane in the backward direction."
+        "Immediately behind an advancing action potential, voltage-gated $Na^+$ channels are inactivated (absolute refractory period), preventing local depolarising current from re-exciting the membrane in the backward direction.",
+        "Like falling dominoes—the segment behind is 'down' (inactivated Na+ channels) so the wave can't bounce backward."
       ],
       [
         "What is saltatory conduction?",
@@ -1321,7 +1482,8 @@
         "Slow, continuous conduction along unmyelinated pain fibres",
         "Direct electrical current passing through gap junctions",
         "Diffusion of neurotransmitters across the synaptic cleft",
-        "In myelinated axons, insulating myelin restricts voltage-gated $Na^+$ channels to bare gaps called Nodes of Ranvier, allowing action potentials to regenerate rapidly ('jump') from node to node."
+        "In myelinated axons, insulating myelin restricts voltage-gated $Na^+$ channels to bare gaps called Nodes of Ranvier, allowing action potentials to regenerate rapidly ('jump') from node to node.",
+        "Saltare = 'to leap/dance' (Latin): impulses leap rapidly from Node of Ranvier to Node of Ranvier."
       ],
       [
         "What is the main advantage of myelination?",
@@ -1329,7 +1491,8 @@
         "Eliminates the need for voltage-gated $Na^+$ channels",
         "Allows neurons to divide by mitosis",
         "Prevents neurotransmitter release at the terminal",
-        "Myelination lowers membrane capacitance and reduces current leakage, dramatically increasing conduction velocity while conserving ATP because ion fluxes and pumping are confined to the nodes."
+        "Myelination lowers membrane capacitance and reduces current leakage, dramatically increasing conduction velocity while conserving ATP because ion fluxes and pumping are confined to the nodes.",
+        "Myelin = 'Faster and Cheaper'—boosts conduction speed while saving ATP by restricting ion pumping to the nodes."
       ],
       [
         "Which structures form an electrical synapse?",
@@ -1337,7 +1500,8 @@
         "SNARE proteins and synaptic vesicles",
         "Metabotropic G-protein coupled receptors",
         "Acetylcholinesterase enzymes",
-        "Electrical synapses are formed by gap junctions—clusters of paired connexon channels linking the cytoplasm of adjacent cells—allowing direct passive ionic current flow."
+        "Electrical synapses are formed by gap junctions—clusters of paired connexon channels linking the cytoplasm of adjacent cells—allowing direct passive ionic current flow.",
+        "Gap junctions are direct cytoplasmic tunnels (connexons)—no chemical middleman."
       ],
       [
         "Compared to chemical synapses, electrical synapses are generally:",
@@ -1345,7 +1509,8 @@
         "Slower and more easily modulated",
         "Dependent on presynaptic $Ca^{2+}$ influx",
         "Found only at the neuromuscular junction",
-        "Because ionic current flows directly through gap junctions without vesicle exocytosis or cleft diffusion, electrical synapses transmit signals with minimal delay and are often bidirectional."
+        "Because ionic current flows directly through gap junctions without vesicle exocytosis or cleft diffusion, electrical synapses transmit signals with minimal delay and are often bidirectional.",
+        "Direct wire (electrical) = ultra-fast and often two-way; chemical mail = slower but richly tunable."
       ],
       [
         "At a chemical synapse, what directly triggers synaptic vesicle fusion and neurotransmitter release?",
@@ -1353,7 +1518,8 @@
         "Outward flow of $K^+$",
         "Activation of postsynaptic $Cl^-$ channels",
         "Binding of ATP to the postsynaptic membrane",
-        "Depolarisation of the presynaptic terminal opens voltage-gated $Ca^{2+}$ channels; the resulting $Ca^{2+}$ influx directly triggers synaptic vesicle fusion and neurotransmitter exocytosis."
+        "Depolarisation of the presynaptic terminal opens voltage-gated $Ca^{2+}$ channels; the resulting $Ca^{2+}$ influx directly triggers synaptic vesicle fusion and neurotransmitter exocytosis.",
+        "Action potential opens Ca2+ gates -> Ca2+ floods in -> vesicles fuse and spill transmitter."
       ],
       [
         "Which presynaptic protein acts as the primary $Ca^{2+}$ sensor triggering SNARE-mediated vesicle exocytosis?",
@@ -1361,7 +1527,8 @@
         "Troponin",
         "Haemoglobin",
         "Myosin",
-        "Synaptotagmin is a synaptic-vesicle transmembrane protein that binds entering $Ca^{2+}$ ions and interacts with membrane lipids and SNARE complexes to trigger rapid vesicle fusion."
+        "Synaptotagmin is a synaptic-vesicle transmembrane protein that binds entering $Ca^{2+}$ ions and interacts with membrane lipids and SNARE complexes to trigger rapid vesicle fusion.",
+        "SynaptoTAGmin 'TAGs' calcium to trigger SNARE vesicle fusion."
       ],
       [
         "What is the role of CaMK II and synapsin in the presynaptic terminal?",
@@ -1369,7 +1536,8 @@
         "Breaking down glutamate in the synaptic cleft",
         "Forming the myelin sheath around the axon",
         "Repolarizing the postsynaptic dendrite",
-        "In resting terminals, synapsin tethers reserve vesicles to the actin cytoskeleton; $Ca^{2+}$-activated CaMK II phosphorylates synapsin, releasing reserve vesicles so they can mobilize and dock at the active zone."
+        "In resting terminals, synapsin tethers reserve vesicles to the actin cytoskeleton; $Ca^{2+}$-activated CaMK II phosphorylates synapsin, releasing reserve vesicles so they can mobilize and dock at the active zone.",
+        "Synapsin anchors reserve vesicles in the 'parking lot'; CaMK II unchains them so they can pull up to the dock."
       ],
       [
         "How do ionotropic receptors differ from metabotropic receptors?",
@@ -1377,7 +1545,8 @@
         "Ionotropic receptors are always inhibitory; metabotropic receptors are always excitatory.",
         "Ionotropic receptors are located inside the nucleus.",
         "Metabotropic receptors never affect ion channels.",
-        "Ionotropic receptors are ligand-gated ion channels that open directly for fast millisecond signalling, whereas metabotropic receptors act via G-proteins and second messengers to produce slower, longer-lasting modulatory effects."
+        "Ionotropic receptors are ligand-gated ion channels that open directly for fast millisecond signalling, whereas metabotropic receptors act via G-proteins and second messengers to produce slower, longer-lasting modulatory effects.",
+        "IONotropic = direct ION channel (fast); METAbotropic = 'Meta/indirect' via G-proteins and second messengers (slower, longer)."
       ],
       [
         "An excitatory postsynaptic potential (EPSP) typically results from:",
@@ -1385,7 +1554,8 @@
         "Opening of $K^+$ channels, hyperpolarising the membrane",
         "Opening of $Cl^-$ channels, clamping the membrane near resting potential",
         "Activation of the $Na^+/K^+$ pump",
-        "Excitatory neurotransmitters typically open ligand-gated $Na^+$ or non-selective cation channels, generating net inward positive current that depolarises the postsynaptic membrane toward firing threshold (EPSP)."
+        "Excitatory neurotransmitters typically open ligand-gated $Na^+$ or non-selective cation channels, generating net inward positive current that depolarises the postsynaptic membrane toward firing threshold (EPSP).",
+        "EPSP = Excitatory Push upward toward threshold (positive cations like Na+ rushing in)."
       ],
       [
         "An inhibitory postsynaptic potential (IPSP) commonly involves the opening of:",
@@ -1393,7 +1563,8 @@
         "Voltage-gated $Na^+$ channels",
         "Voltage-gated $Ca^{2+}$ channels",
         "Gap junctions",
-        "Inhibitory neurotransmitters commonly open $K^+$ channels (driving $K^+$ efflux) or $Cl^-$ channels (driving $Cl^-$ influx or clamping near resting potential), opposing depolarisation to generate an IPSP."
+        "Inhibitory neurotransmitters commonly open $K^+$ channels (driving $K^+$ efflux) or $Cl^-$ channels (driving $Cl^-$ influx or clamping near resting potential), opposing depolarisation to generate an IPSP.",
+        "IPSP = Inhibitory Pull away from threshold (positive K+ leaving OR negative Cl- entering)."
       ],
       [
         "What is \"shunting\" (short-circuiting) inhibition?",
@@ -1401,7 +1572,8 @@
         "Blocking all neurotransmitter synthesis in the soma.",
         "Destroying the myelin sheath to stop conduction.",
         "Rapidly firing two EPSPs at the same synapse.",
-        "Opening $Cl^-$ channels whose reversal potential lies near resting potential may cause little hyperpolarisation, but the resulting increase in membrane conductance ('shunts') leaks away excitatory current and dampens nearby EPSPs."
+        "Opening $Cl^-$ channels whose reversal potential lies near resting potential may cause little hyperpolarisation, but the resulting increase in membrane conductance ('shunts') leaks away excitatory current and dampens nearby EPSPs.",
+        "Shunting = opening a Cl- 'drain' that leaks away incoming excitatory current without needing big hyperpolarisation."
       ],
       [
         "What is temporal summation?",
@@ -1409,7 +1581,8 @@
         "Multiple inputs arriving simultaneously at different dendritic locations",
         "Two neurons firing in opposite directions",
         "The fusion of two axons into one",
-        "Temporal summation occurs when a single synapse fires repeatedly at high frequency so successive postsynaptic potentials overlap and add together before the previous potential decays."
+        "Temporal summation occurs when a single synapse fires repeatedly at high frequency so successive postsynaptic potentials overlap and add together before the previous potential decays.",
+        "Temporal = 'Time': one synapse firing rapidly in Time so its signals pile up."
       ],
       [
         "What is spatial summation?",
@@ -1417,7 +1590,8 @@
         "One synapse firing repeatedly at high frequency",
         "Diffusion of $K^+$ across the blood–brain barrier",
         "The distance between two Nodes of Ranvier",
-        "Spatial summation occurs when postsynaptic potentials arriving simultaneously at multiple different synaptic locations spread and combine at the axon hillock."
+        "Spatial summation occurs when postsynaptic potentials arriving simultaneously at multiple different synaptic locations spread and combine at the axon hillock.",
+        "Spatial = 'Space': multiple synapses spread across Space firing together."
       ],
       [
         "Which of the following is NOT a standard mechanism for terminating neurotransmitter action in the synaptic cleft?",
@@ -1425,7 +1599,8 @@
         "Enzymatic degradation",
         "Presynaptic reuptake via transporters",
         "Astrocytic uptake",
-        "Neurotransmitter action must be terminated reversibly via enzymatic degradation, presynaptic transporter reuptake, astrocytic uptake, or diffusion—never by permanent covalent bonding to the postsynaptic receptor."
+        "Neurotransmitter action must be terminated reversibly via enzymatic degradation, presynaptic transporter reuptake, astrocytic uptake, or diffusion—never by permanent covalent bonding to the postsynaptic receptor.",
+        "Synapses must reset in milliseconds—permanent covalent bonding would jam the receptor forever."
       ],
       [
         "What is the primary excitatory neurotransmitter in the human central nervous system?",
@@ -1433,7 +1608,8 @@
         "GABA",
         "Glycine",
         "Nitric oxide",
-        "Glutamate is the primary fast excitatory neurotransmitter throughout the human central nervous system, acting on AMPA, NMDA, kainate, and metabotropic glutamate receptors."
+        "Glutamate is the primary fast excitatory neurotransmitter throughout the human central nervous system, acting on AMPA, NMDA, kainate, and metabotropic glutamate receptors.",
+        "Glutamate = 'Go!' (main CNS accelerator); GABA = 'Give it A Break' (main CNS brake)."
       ],
       [
         "What is the primary inhibitory neurotransmitter in the adult brain?",
@@ -1441,7 +1617,8 @@
         "Glutamate",
         "Acetylcholine",
         "Substance P",
-        "Gamma-aminobutyric acid (GABA) is the principal inhibitory neurotransmitter in the adult brain, acting primarily through $Cl^-$-permeable $GABA_A$ channels and metabotropic $GABA_B$ receptors."
+        "Gamma-aminobutyric acid (GABA) is the principal inhibitory neurotransmitter in the adult brain, acting primarily through $Cl^-$-permeable $GABA_A$ channels and metabotropic $GABA_B$ receptors.",
+        "GABA = the brain's main brake ('Give it A Break, Already')."
       ],
       [
         "What is an end-plate potential (EPP)?",
@@ -1449,7 +1626,8 @@
         "A small subthreshold IPSP in the cortex",
         "The resting potential of an astrocyte",
         "The hyperpolarisation following a cardiac action potential",
-        "At the neuromuscular junction, ACh release opens abundant nicotinic receptors on the skeletal muscle end-plate, generating a large, reliable depolarisation (EPP) that normally always exceeds threshold to trigger a muscle action potential."
+        "At the neuromuscular junction, ACh release opens abundant nicotinic receptors on the skeletal muscle end-plate, generating a large, reliable depolarisation (EPP) that normally always exceeds threshold to trigger a muscle action potential.",
+        "Unlike tiny cortical EPSPs that need summation, a skeletal muscle EPP is a massive 'fail-safe' signal that fires every time."
       ],
       [
         "During the *relative* refractory period, a neuron:",
@@ -1457,7 +1635,8 @@
         "Cannot fire an action potential under any circumstances",
         "Fires spontaneously without any input",
         "Has a membrane potential of $+40\\text{ mV}$",
-        "During the relative refractory period, enough voltage-gated $Na^+$ channels have recovered from inactivation to fire, but lingering $K^+$ efflux (hyperpolarisation) requires a stronger-than-normal stimulus to reach threshold."
+        "During the relative refractory period, enough voltage-gated $Na^+$ channels have recovered from inactivation to fire, but lingering $K^+$ efflux (hyperpolarisation) requires a stronger-than-normal stimulus to reach threshold.",
+        "Absolute = Absolutely impossible to fire; Relative = Requires a Relatively stronger push."
       ],
       [
         "Why can glial cells NOT fire classical action potentials like neurons?",
@@ -1465,7 +1644,8 @@
         "They have no cell membranes.",
         "They contain no intracellular potassium.",
         "They are located exclusively outside the nervous system.",
-        "Although glial cells have resting potentials and $Ca^{2+}$ signalling, they lack the high density of voltage-gated $Na^+$ channels and specialized axon initial segment required to generate regenerative all-or-none action potentials."
+        "Although glial cells have resting potentials and $Ca^{2+}$ signalling, they lack the high density of voltage-gated $Na^+$ channels and specialized axon initial segment required to generate regenerative all-or-none action potentials.",
+        ""
       ]
     ]
   },
@@ -1478,7 +1658,8 @@
         "Schwann cell",
         "Astrocyte",
         "Microglia",
-        "Oligodendrocytes extend membrane processes that wrap around central nervous system axons to form insulating myelin sheaths, whereas Schwann cells perform myelination in the peripheral nervous system."
+        "Oligodendrocytes extend membrane processes that wrap around central nervous system axons to form insulating myelin sheaths, whereas Schwann cells perform myelination in the peripheral nervous system.",
+        "Oligodendrocytes = 'Only in CNS'; Schwann = 'Surrounding PNS'."
       ],
       [
         "Which glial cell forms myelin sheaths in the peripheral nervous system (PNS)?",
@@ -1486,7 +1667,8 @@
         "Oligodendrocyte",
         "Ependymal cell",
         "Microglia",
-        "Schwann cells are peripheral glial cells that wrap around peripheral nervous system axons to form myelin segments and assist in peripheral nerve repair."
+        "Schwann cells are peripheral glial cells that wrap around peripheral nervous system axons to form myelin segments and assist in peripheral nerve repair.",
+        "Schwann cells wrap the PNS ('Schwann = Surrounding PNS')."
       ],
       [
         "How does an oligodendrocyte differ structurally from a Schwann cell?",
@@ -1494,7 +1676,8 @@
         "Schwann cells myelinate up to 50 CNS axons at once.",
         "Oligodendrocytes are part of the adaptive immune system.",
         "Schwann cells produce cerebrospinal fluid.",
-        "A single CNS oligodendrocyte can myelinate internodal segments on multiple different axons simultaneously, whereas each PNS Schwann cell myelinates only one internodal segment of a single axon."
+        "A single CNS oligodendrocyte can myelinate internodal segments on multiple different axons simultaneously, whereas each PNS Schwann cell myelinates only one internodal segment of a single axon.",
+        "Oligo- = 'a few' (Greek): one oligodendrocyte reaches out like an octopus to wrap several axons; one Schwann cell wraps one segment."
       ],
       [
         "Which glial cell supports the blood–brain barrier with its end-feet and regulates extracellular $K^+$ and neurotransmitter clearance?",
@@ -1502,7 +1685,8 @@
         "Oligodendrocyte",
         "Microglia",
         "Ependymal cell",
-        "Astrocytes wrap cerebral capillaries with perivascular end-feet that support the blood–brain barrier while buffering extracellular $K^+$ and clearing synaptic neurotransmitters such as glutamate."
+        "Astrocytes wrap cerebral capillaries with perivascular end-feet that support the blood–brain barrier while buffering extracellular $K^+$ and clearing synaptic neurotransmitters such as glutamate.",
+        "Astro- = 'star' (Greek): star-shaped CNS housekeepers hugging blood vessels (BBB) and mopping up K+ and glutamate."
       ],
       [
         "Which glial cells line the brain's ventricles and help form the choroid plexus to produce and circulate CSF?",
@@ -1510,7 +1694,8 @@
         "Microglia",
         "Schwann cells",
         "Satellite cells",
-        "Ciliated ependymal cells line the cerebral ventricles and spinal central canal, forming the choroid plexus epithelium that produces cerebrospinal fluid and aids its circulation."
+        "Ciliated ependymal cells line the cerebral ventricles and spinal central canal, forming the choroid plexus epithelium that produces cerebrospinal fluid and aids its circulation.",
+        "Ependymal = 'lining garment' (Greek): ciliated cells lining the ventricles to make and sweep CSF."
       ],
       [
         "What are the resident innate immune cells of the central nervous system?",
@@ -1518,7 +1703,8 @@
         "Astrocytes",
         "Oligodendrocytes",
         "B lymphocytes",
-        "Microglia are yolk-sac-derived myeloid cells serving as the resident innate immune macrophages of the CNS parenchyma, continuously surveying for injury, debris, and pathogens."
+        "Microglia are yolk-sac-derived myeloid cells serving as the resident innate immune macrophages of the CNS parenchyma, continuously surveying for injury, debris, and pathogens.",
+        "Microglia = the CNS's tiny resident 'macrophages' (built-in innate immune patrol)."
       ],
       [
         "Beyond fighting pathogens, what key developmental role do microglia perform in the healthy brain?",
@@ -1526,7 +1712,8 @@
         "Synthesizing myelin around optic nerve axons",
         "Pumping CSF into the dural venous sinuses",
         "Generating resting membrane potentials",
-        "During neural development, microglia recognize complement-tagged (C1q/C3) weak or redundant synapses and engulf them via complement-mediated synaptic pruning to refine neural circuits."
+        "During neural development, microglia recognize complement-tagged (C1q/C3) weak or redundant synapses and engulf them via complement-mediated synaptic pruning to refine neural circuits.",
+        "Think of microglia as brain gardeners—pruning weak, complement-tagged synapses so circuits grow sharp."
       ],
       [
         "When activated during neuroinflammation, microglia release pro-inflammatory cytokines such as:",
@@ -1534,7 +1721,8 @@
         "Insulin, glucagon, and leptin",
         "Acetylcholine and dopamine",
         "Fibrinogen and thrombin",
-        "When activated by injury or infection, microglia secrete pro-inflammatory cytokines—notably IL-1$\\beta$, TNF-$\\alpha$, and IL-6—that orchestrate neuroinflammatory responses."
+        "When activated by injury or infection, microglia secrete pro-inflammatory cytokines—notably IL-1$\\beta$, TNF-$\\alpha$, and IL-6—that orchestrate neuroinflammatory responses.",
+        "Remember the classic neuroinflammatory trio: 'IL-1, TNF, IL-6' (the big three alarm bells)."
       ],
       [
         "What is the glymphatic system?",
@@ -1542,7 +1730,8 @@
         "The lymphatic network inside the small intestine",
         "The venous drainage of the spinal cord",
         "A set of cranial nerves controlling eye movement",
-        "The glymphatic system is an astroglial perivascular fluid-clearance pathway that drives CSF–interstitial fluid exchange to flush soluble metabolic waste products such as $\\beta$-amyloid and tau from the brain."
+        "The glymphatic system is an astroglial perivascular fluid-clearance pathway that drives CSF–interstitial fluid exchange to flush soluble metabolic waste products such as $\\beta$-amyloid and tau from the brain.",
+        "GLymphatic = Glial + Lymphatic—the brain's astrocyte-driven overnight waste-flushing system."
       ],
       [
         "When is glymphatic clearance most active?",
@@ -1550,7 +1739,8 @@
         "During intense aerobic exercise",
         "During acute panic attacks",
         "Immediately after a high-carbohydrate meal",
-        "During deep slow-wave sleep, reduced noradrenergic tone expands the brain's interstitial space, markedly increasing convective glymphatic clearance of neurotoxic metabolic waste."
+        "During deep slow-wave sleep, reduced noradrenergic tone expands the brain's interstitial space, markedly increasing convective glymphatic clearance of neurotoxic metabolic waste.",
+        "The brain's 'dishwasher' runs best during deep slow-wave sleep when interstitial spaces widen."
       ],
       [
         "Which astrocytic water channel is critical for convective fluid flow in the glymphatic system?",
@@ -1558,7 +1748,8 @@
         "Voltage-gated $Na^+$ channel",
         "Nicotinic ACh receptor",
         "Carbonic anhydrase",
-        "Polarized aquaporin-4 (AQP4) water channels densely localized on astrocytic perivascular end-feet facilitate the bulk convective fluid flow required for glymphatic waste clearance."
+        "Polarized aquaporin-4 (AQP4) water channels densely localized on astrocytic perivascular end-feet facilitate the bulk convective fluid flow required for glymphatic waste clearance.",
+        "Aqua-porin = 'water pore'—AQP4 on astrocyte end-feet is the plumbing valve of the glymphatic system."
       ],
       [
         "Impaired glymphatic clearance in aging or traumatic brain injury (TBI) is thought to contribute to:",
@@ -1566,7 +1757,8 @@
         "Immediate rupture of the Circle of Willis",
         "Overproduction of peripheral myelin",
         "Complete loss of adaptive immunity",
-        "Impaired glymphatic flow or loss of AQP4 polarization in aging or TBI slows interstitial clearance, promoting accumulation of aggregation-prone neurotoxic proteins such as $\\beta$-amyloid and tau."
+        "Impaired glymphatic flow or loss of AQP4 polarization in aging or TBI slows interstitial clearance, promoting accumulation of aggregation-prone neurotoxic proteins such as $\\beta$-amyloid and tau.",
+        "Clog the brain's overnight plumbing (aging/TBI), and toxic waste like beta-amyloid and tau piles up."
       ],
       [
         "How does innate immunity differ from adaptive immunity?",
@@ -1574,7 +1766,8 @@
         "Innate immunity relies solely on antibodies; adaptive immunity uses skin barriers.",
         "Adaptive immunity acts within seconds of first exposure.",
         "Innate immunity only operates inside the brain.",
-        "Innate immunity provides rapid, non-specific frontline defence (barriers, phagocytes, complement), whereas adaptive immunity develops more slowly, targets specific antigens, and establishes long-term immunological memory."
+        "Innate immunity provides rapid, non-specific frontline defence (barriers, phagocytes, complement), whereas adaptive immunity develops more slowly, targets specific antigens, and establishes long-term immunological memory.",
+        "Innate = 'Instant, non-specific' frontline guards; Adaptive = 'Aimed, slower, remembers' (antigen-specific memory)."
       ],
       [
         "Which cells are the primary effectors of adaptive immunity?",
@@ -1582,7 +1775,8 @@
         "Neutrophils and macrophages",
         "Red blood cells and platelets",
         "Osteoblasts and osteoclasts",
-        "T lymphocytes (cell-mediated immunity) and B lymphocytes (humoral antibody immunity) express antigen-specific receptors and serve as the core cellular effectors of adaptive immunity."
+        "T lymphocytes (cell-mediated immunity) and B lymphocytes (humoral antibody immunity) express antigen-specific receptors and serve as the core cellular effectors of adaptive immunity.",
+        "Adaptive immunity = the 'T & B' special forces (T for cell-mediated attack, B for antibodies)."
       ],
       [
         "What is the primary role of B lymphocytes (once differentiated into plasma cells)?",
@@ -1590,7 +1784,8 @@
         "Directly phagocytosing entire bacteria in the gut",
         "Myelinating peripheral nerves",
         "Producing histamine in allergic reactions",
-        "Upon antigen activation, B lymphocytes differentiate into plasma cells whose primary effector function is synthesizing and secreting large quantities of antigen-specific antibodies."
+        "Upon antigen activation, B lymphocytes differentiate into plasma cells whose primary effector function is synthesizing and secreting large quantities of antigen-specific antibodies.",
+        "B cells become Plasma cells that 'Blast out antiBodies' ('B for Bodies')."
       ],
       [
         "Multiple Sclerosis (MS) is best characterized as:",
@@ -1598,7 +1793,8 @@
         "A PNS disorder targeting Schwann cells",
         "A single-gene Mendelian autosomal recessive disease",
         "A bacterial infection of the meninges",
-        "Multiple Sclerosis is a chronic immune-mediated inflammatory disorder of the central nervous system characterized by focal demyelination alongside progressive axonal and neuronal degeneration."
+        "Multiple Sclerosis is a chronic immune-mediated inflammatory disorder of the central nervous system characterized by focal demyelination alongside progressive axonal and neuronal degeneration.",
+        "MS = 'Myelin Scarred' in the CNS (multiple sclerotic plaques in brain/spinal cord, not PNS)."
       ],
       [
         "In Multiple Sclerosis, which immune cells breach the blood–brain barrier to attack CNS myelin and axons?",
@@ -1606,7 +1802,8 @@
         "Platelets and erythrocytes",
         "Osteoclasts",
         "Ependymal cells",
-        "In active MS lesions, autoreactive peripheral T and B lymphocytes along with macrophages breach the compromised blood–brain barrier to attack CNS myelin sheaths and oligodendrocytes."
+        "In active MS lesions, autoreactive peripheral T and B lymphocytes along with macrophages breach the compromised blood–brain barrier to attack CNS myelin sheaths and oligodendrocytes.",
+        ""
       ],
       [
         "What is the role of the blood–brain barrier (BBB) in the early pathophysiology of MS?",
@@ -1614,7 +1811,8 @@
         "The BBB thickens and blocks glucose from entering the brain.",
         "The BBB directly secretes antibodies against neurons.",
         "The BBB is completely unaffected in MS.",
-        "Early MS lesion formation involves inflammatory disruption of blood–brain barrier tight junctions, enabling peripheral autoreactive immune cells and soluble mediators to infiltrate the CNS parenchyma."
+        "Early MS lesion formation involves inflammatory disruption of blood–brain barrier tight junctions, enabling peripheral autoreactive immune cells and soluble mediators to infiltrate the CNS parenchyma.",
+        "A leaky BBB is the open gate that lets peripheral autoimmune cells invade the CNS."
       ],
       [
         "What is happening in the brain during a clinical \"relapse\" in relapsing-remitting MS?",
@@ -1622,7 +1820,8 @@
         "Complete regeneration of all damaged neurons occurs.",
         "The ventricles collapse due to lack of CSF.",
         "Peripheral motor neurons lose their ACh receptors.",
-        "A clinical relapse in relapsing-remitting MS reflects acute focal inflammatory demyelination and conduction block within a specific CNS pathway, producing new or worsened neurological symptoms."
+        "A clinical relapse in relapsing-remitting MS reflects acute focal inflammatory demyelination and conduction block within a specific CNS pathway, producing new or worsened neurological symptoms.",
+        "Relapse = fresh focal inflammation strips myelin -> conduction stalls in that pathway."
       ],
       [
         "What explains clinical \"remission\" in early relapsing-remitting MS?",
@@ -1630,7 +1829,8 @@
         "Permanent elimination of all lymphocytes from the body",
         "Conversion of oligodendrocytes into neurons",
         "Complete disappearance of all MRI lesions",
-        "Clinical remission in early RRMS is explained by resolution of acute inflammation and oedema, partial remyelination by oligodendrocyte precursors, and redistribution of $Na^+$ channels along demyelinated axons to restore conduction."
+        "Clinical remission in early RRMS is explained by resolution of acute inflammation and oedema, partial remyelination by oligodendrocyte precursors, and redistribution of $Na^+$ channels along demyelinated axons to restore conduction.",
+        "Remission = swelling calms, partial remyelination occurs, and Na+ channels spread out to restore signal flow."
       ],
       [
         "In later, progressive stages of MS, pathology becomes increasingly dominated by:",
@@ -1638,7 +1838,8 @@
         "Purely reversible peripheral nerve compression",
         "Excess production of myelin",
         "Bacterial meningitis",
-        "In progressive stages of MS, acute focal BBB breakdown recedes while compartmentalized chronic microglial activation and ongoing axonal neurodegeneration increasingly drive irreversible disability."
+        "In progressive stages of MS, acute focal BBB breakdown recedes while compartmentalized chronic microglial activation and ongoing axonal neurodegeneration increasingly drive irreversible disability.",
+        "Early MS = acute peripheral flares; Late progressive MS = smouldering microglia and axonal loss behind a closed BBB."
       ],
       [
         "Which diagnostic test visualizes the spatial and temporal distribution of inflammatory white-matter lesions in MS?",
@@ -1646,7 +1847,8 @@
         "Electrocardiogram (ECG)",
         "Spirometry",
         "Bone density scan",
-        "Magnetic Resonance Imaging (MRI) directly visualizes focal inflammatory white-matter demyelinating lesions and establishes their dissemination in space and time for MS diagnosis."
+        "Magnetic Resonance Imaging (MRI) directly visualizes focal inflammatory white-matter demyelinating lesions and establishes their dissemination in space and time for MS diagnosis.",
+        "MRI catches MS lesions 'disseminated in space and time' across white matter."
       ],
       [
         "What do \"oligoclonal bands\" found in a patient's cerebrospinal fluid (via lumbar puncture) indicate in MS?",
@@ -1654,7 +1856,8 @@
         "Bacterial infection of the spinal cord",
         "Severe hypoglycaemia",
         "Rupture of a cerebral aneurysm",
-        "Oligoclonal IgG bands detected in CSF but absent from serum indicate clonal B-cell expansion and intrathecal (within-CNS) antibody synthesis, a classic supportive finding in MS."
+        "Oligoclonal IgG bands detected in CSF but absent from serum indicate clonal B-cell expansion and intrathecal (within-CNS) antibody synthesis, a classic supportive finding in MS.",
+        "Oligoclonal IgG bands in CSF (not blood) = 'home-brewed' antibodies made inside the CNS."
       ],
       [
         "Why are evoked electrophysiological potentials (e.g., visual evoked potentials) slowed in MS?",
@@ -1662,7 +1865,8 @@
         "Retinal rods and cones are destroyed by autoantibodies.",
         "The optic nerve has no myelin under normal conditions.",
         "Synaptic vesicles cannot release glutamate.",
-        "CNS demyelination disrupts rapid saltatory conduction and forces slower continuous conduction along affected tracts (such as the optic nerve), measurably prolonging latency on evoked potential tests."
+        "CNS demyelination disrupts rapid saltatory conduction and forces slower continuous conduction along affected tracts (such as the optic nerve), measurably prolonging latency on evoked potential tests.",
+        "Stripping myelin kills fast saltatory 'leaping', forcing signals to crawl—stretching out evoked-potential latency."
       ],
       [
         "What does current evidence say about the cause of Multiple Sclerosis?",
@@ -1670,7 +1874,8 @@
         "It is 100% genetic with zero environmental contribution.",
         "It is caused solely by a single head injury.",
         "It is strictly contagious through respiratory droplets.",
-        "MS arises from complex gene–environment interactions in which environmental triggers (e.g., Epstein–Barr virus, low vitamin D, smoking) act on a polygenic immune-susceptibility background."
+        "MS arises from complex gene–environment interactions in which environmental triggers (e.g., Epstein–Barr virus, low vitamin D, smoking) act on a polygenic immune-susceptibility background.",
+        "Genetics loads the polygenic gun; environment (e.g., EBV, low vitamin D, smoking) pulls the trigger."
       ],
       [
         "How do licensed disease-modifying therapies (DMTs) primarily help patients with MS?",
@@ -1678,7 +1883,8 @@
         "They completely cure progressive neurodegeneration within weeks.",
         "They replace dead neurons with stem cells.",
         "They permanently seal the blood–brain barrier against all molecules.",
-        "Licensed disease-modifying therapies (DMTs) modulate or suppress peripheral immune attack to reduce new inflammatory lesion formation and relapse frequency, though they do not reverse already-fixed axonal deficits."
+        "Licensed disease-modifying therapies (DMTs) modulate or suppress peripheral immune attack to reduce new inflammatory lesion formation and relapse frequency, though they do not reverse already-fixed axonal deficits.",
+        "DMTs are 'fire prevention'—they cut new inflammatory relapses, but can't rebuild already-burnt axons."
       ],
       [
         "Which barrier structure is formed by tight junctions between brain capillary endothelial cells, pericytes, and astrocytic end-feet?",
@@ -1686,7 +1892,8 @@
         "Myenteric plexus",
         "Neuromuscular junction",
         "Glomerular filtration barrier",
-        "The blood–brain barrier is a specialized neurovascular unit formed by tight junctions between brain capillary endothelial cells supported by pericytes and astrocytic end-feet."
+        "The blood–brain barrier is a specialized neurovascular unit formed by tight junctions between brain capillary endothelial cells supported by pericytes and astrocytic end-feet.",
+        "Tight endothelial junctions + pericytes + astrocyte end-feet = the 3-part neurovascular 'velvet rope'."
       ],
       [
         "Why can some psychoactive drugs cross the blood–brain barrier easily while others cannot?",
@@ -1694,7 +1901,8 @@
         "Only negatively charged proteins can cross the BBB.",
         "The BBB opens completely whenever a person is awake.",
         "All drugs enter the brain exclusively through the olfactory nerve.",
-        "The tight endothelial lipid bilayer of the BBB allows small, lipophilic molecules (or substrates of specific transporters) to cross readily while blocking large, polar, or charged compounds."
+        "The tight endothelial lipid bilayer of the BBB allows small, lipophilic molecules (or substrates of specific transporters) to cross readily while blocking large, polar, or charged compounds.",
+        "Small and fat-loving (lipophilic) slips right past the BBB; big and polar gets turned away."
       ],
       [
         "Which innate immune process involves engulfing and digesting cellular debris or pathogens?",
@@ -1702,7 +1910,8 @@
         "Translation",
         "Saltatory conduction",
         "Peristalsis",
-        "Phagocytosis is the innate immune mechanism by which phagocytes (such as microglia, macrophages, and neutrophils) engulf and digest pathogens or cellular debris."
+        "Phagocytosis is the innate immune mechanism by which phagocytes (such as microglia, macrophages, and neutrophils) engulf and digest pathogens or cellular debris.",
+        "Phago- = 'to eat' (Greek), cyto- = 'cell': literally 'cell-eating' of debris and microbes."
       ],
       [
         "Why is the CNS no longer considered completely \"immune-privileged\" in the strict sense of having zero immune surveillance?",
@@ -1710,7 +1919,8 @@
         "Lymph nodes are located directly inside the cerebral cortex.",
         "Red blood cells freely exit intact brain capillaries.",
         "The BBB does not exist in adult humans.",
-        "Rather than being devoid of immunity, the CNS undergoes constant parenchymal surveillance by resident microglia and communicates with peripheral immune cells at meningeal, choroid plexus, and perivascular borders."
+        "Rather than being devoid of immunity, the CNS undergoes constant parenchymal surveillance by resident microglia and communicates with peripheral immune cells at meningeal, choroid plexus, and perivascular borders.",
+        "The CNS isn't an immune desert—microglia patrol inside while peripheral immune cells monitor its meningeal borders."
       ]
     ]
   },
@@ -1723,7 +1933,8 @@
         "Pia mater -> arachnoid mater -> dura mater",
         "Arachnoid mater -> dura mater -> pia mater",
         "Dura mater -> pia mater -> arachnoid mater",
-        "From the inner skull surface inward to the brain parenchyma, the three meninges are ordered as the tough outer dura mater, the web-like middle arachnoid mater, and the delicate inner pia mater."
+        "From the inner skull surface inward to the brain parenchyma, the three meninges are ordered as the tough outer dura mater, the web-like middle arachnoid mater, and the delicate inner pia mater.",
+        "DAP from skull to brain (Dura -> Arachnoid -> Pia), or 'PAD' from brain outward (Pia hugs the brain, Dura is Durable)."
       ],
       [
         "In which space does cerebrospinal fluid (CSF) circulate around the brain and spinal cord?",
@@ -1731,7 +1942,8 @@
         "Epidural space",
         "Subdural space",
         "Intracellular space",
-        "Cerebrospinal fluid circulates within the subarachnoid space located between the arachnoid mater and the pia mater, cushioning the CNS and surrounding cerebral vessels."
+        "Cerebrospinal fluid circulates within the subarachnoid space located between the arachnoid mater and the pia mater, cushioning the CNS and surrounding cerebral vessels.",
+        "Sub-arachnoid = 'under the spider-web' (between arachnoid and pia), where CSF cushions the brain."
       ],
       [
         "Where is cerebrospinal fluid (CSF) primarily produced?",
@@ -1739,7 +1951,8 @@
         "Arachnoid granulations",
         "Pineal gland",
         "Dura mater",
-        "The choroid plexus—vascular folds lined by ependymal cells inside the cerebral ventricles—filters plasma and actively secretes the majority of cerebrospinal fluid."
+        "The choroid plexus—vascular folds lined by ependymal cells inside the cerebral ventricles—filters plasma and actively secretes the majority of cerebrospinal fluid.",
+        "Choroid plexus = the 'faucet' making CSF; Arachnoid granulations = the 'drain' reabsorbing it."
       ],
       [
         "What is the normal pathway of CSF flow through the ventricular system?",
@@ -1747,7 +1960,8 @@
         "Fourth ventricle -> third ventricle -> lateral ventricles",
         "Subarachnoid space -> lateral ventricles -> spinal canal",
         "Third ventricle -> lateral ventricles -> fourth ventricle",
-        "CSF flows from the lateral ventricles through the interventricular foramina into the third ventricle, down the cerebral aqueduct into the fourth ventricle, and out into the subarachnoid space."
+        "CSF flows from the lateral ventricles through the interventricular foramina into the third ventricle, down the cerebral aqueduct into the fourth ventricle, and out into the subarachnoid space.",
+        "Lateral -> 3rd -> Aqueduct -> 4th -> Subarachnoid ('1 & 2 -> 3 -> A -> 4 -> Space')."
       ],
       [
         "Where is CSF reabsorbed back into the venous bloodstream?",
@@ -1755,7 +1969,8 @@
         "Choroid plexus capillaries",
         "Circle of Willis",
         "Carotid bodies",
-        "Arachnoid granulations (villi) protrude from the subarachnoid space into the dural venous sinuses (notably the superior sagittal sinus), reabsorbing CSF back into venous blood along a pressure gradient."
+        "Arachnoid granulations (villi) protrude from the subarachnoid space into the dural venous sinuses (notably the superior sagittal sinus), reabsorbing CSF back into venous blood along a pressure gradient.",
+        "Arachnoid granulations act as one-way 'drains' returning CSF into the dural venous sinuses."
       ],
       [
         "What happens if CSF outflow is obstructed (e.g., at the cerebral aqueduct)?",
@@ -1763,7 +1978,8 @@
         "Immediate collapse of the ventricles",
         "Loss of peripheral myelin",
         "Systemic hypotension",
-        "Because CSF production continues despite a downstream blockage (such as aqueductal stenosis), fluid backs up, dilating the ventricles and raising intracranial pressure—a condition called hydrocephalus."
+        "Because CSF production continues despite a downstream blockage (such as aqueductal stenosis), fluid backs up, dilating the ventricles and raising intracranial pressure—a condition called hydrocephalus.",
+        "Hydro- = 'water', cephalus = 'head': block the drain while the faucet stays on, and pressure builds."
       ],
       [
         "Because the adult skull is a rigid, fixed-volume container (Monro–Kellie doctrine), an expanding haematoma or tumour can force brain tissue across dural folds or through the foramen magnum. This life-threatening event is called:",
@@ -1771,7 +1987,8 @@
         "Saltatory conduction",
         "Synaptic pruning",
         "Vasovagal syncope",
-        "Under the Monro–Kellie doctrine, the rigid adult skull cannot expand; an expanding mass elevates intracranial pressure and forces brain tissue across dural folds or through the foramen magnum, causing lethal brain herniation."
+        "Under the Monro–Kellie doctrine, the rigid adult skull cannot expand; an expanding mass elevates intracranial pressure and forces brain tissue across dural folds or through the foramen magnum, causing lethal brain herniation.",
+        "Monro–Kellie = 'fixed-size box' (skull): add an extra mass, and the brain gets squeezed out the only exits (herniation)."
       ],
       [
         "Which cerebral lobe is primarily responsible for executive functions, planning, and voluntary motor execution?",
@@ -1779,7 +1996,8 @@
         "Occipital lobe",
         "Parietal lobe",
         "Temporal lobe",
-        "The frontal lobe houses the prefrontal cortex for executive planning and decision-making as well as the premotor and primary motor cortices (precentral gyrus) that execute voluntary movement."
+        "The frontal lobe houses the prefrontal cortex for executive planning and decision-making as well as the premotor and primary motor cortices (precentral gyrus) that execute voluntary movement.",
+        "Frontal = 'Front office / CEO' (executive planning, decision-making, and voluntary motor launch)."
       ],
       [
         "Which cerebral lobe houses the primary visual cortex?",
@@ -1787,7 +2005,8 @@
         "Frontal lobe",
         "Temporal lobe",
         "Parietal lobe",
-        "Situated at the posterior pole of the cerebrum, the occipital lobe contains the primary visual cortex (V1, along the calcarine sulcus) and surrounding visual association areas."
+        "Situated at the posterior pole of the cerebrum, the occipital lobe contains the primary visual cortex (V1, along the calcarine sulcus) and surrounding visual association areas.",
+        "Occipital = 'Eyes in the back of your head' (primary visual cortex sits at the posterior pole)."
       ],
       [
         "Which cerebral lobe is primarily involved in somatosensory processing and spatial attention?",
@@ -1795,7 +2014,8 @@
         "Occipital lobe",
         "Frontal lobe",
         "Insular lobe",
-        "Located posterior to the central sulcus, the parietal lobe houses the primary somatosensory cortex (postcentral gyrus) and posterior association areas critical for spatial attention and multisensory integration."
+        "Located posterior to the central sulcus, the parietal lobe houses the primary somatosensory cortex (postcentral gyrus) and posterior association areas critical for spatial attention and multisensory integration.",
+        "Parietal = 'Perception & Position' (touch/somatosensation and spatial awareness)."
       ],
       [
         "Which structure connects the left and right cerebral hemispheres to allow interhemispheric communication?",
@@ -1803,7 +2023,8 @@
         "Cerebellar peduncle",
         "Cerebral aqueduct",
         "Internal capsule",
-        "The corpus callosum is the largest white-matter commissural tract in the human brain, carrying millions of myelinated axons that link the left and right cerebral hemispheres."
+        "The corpus callosum is the largest white-matter commissural tract in the human brain, carrying millions of myelinated axons that link the left and right cerebral hemispheres.",
+        "Corpus callosum = the brain's 'superhighway bridge' linking left and right hemispheres."
       ],
       [
         "Which deep brain structure acts as the major relay station for almost all sensory information (except olfaction) heading to the cerebral cortex?",
@@ -1811,7 +2032,8 @@
         "Hypothalamus",
         "Amygdala",
         "Pons",
-        "The diencephalic thalamus serves as the principal relay and gating hub for nearly all ascending sensory pathways (somatosensory, visual, auditory, gustatory)—except olfaction—projecting to the cerebral cortex."
+        "The diencephalic thalamus serves as the principal relay and gating hub for nearly all ascending sensory pathways (somatosensory, visual, auditory, gustatory)—except olfaction—projecting to the cerebral cortex.",
+        "Thalamus = 'Grand Central Station' for all senses heading to cortex—except smell (olfaction bypasses it)."
       ],
       [
         "Which brainstem division contains vital centres controlling heart rate, blood pressure, and breathing?",
@@ -1819,7 +2041,8 @@
         "Thalamus",
         "Cerebellum",
         "Basal ganglia",
-        "The medulla oblongata, the most caudal brainstem division, houses vital autonomic nuclei controlling heart rate, blood pressure (vasomotor tone), and respiratory rhythm."
+        "The medulla oblongata, the most caudal brainstem division, houses vital autonomic nuclei controlling heart rate, blood pressure (vasomotor tone), and respiratory rhythm.",
+        "Medulla = 'Must-have for life' (heart rate, blood pressure, and breathing)."
       ],
       [
         "What is the primary role of the cerebellum?",
@@ -1827,7 +2050,8 @@
         "Producing CSF",
         "Processing primary visual input",
         "Secreting pituitary hormones",
-        "The cerebellum integrates motor commands with proprioceptive and vestibular feedback to coordinate smooth, accurate movements, posture, balance, and error-based motor learning."
+        "The cerebellum integrates motor commands with proprioceptive and vestibular feedback to coordinate smooth, accurate movements, posture, balance, and error-based motor learning.",
+        "Cerebellum = 'Little brain' (Latin): the body's autopilot for smooth, balanced, coordinated movement."
       ],
       [
         "The peripheral nervous system (PNS) consists of:",
@@ -1835,7 +2059,8 @@
         "The brain and spinal cord",
         "Only the sympathetic nervous system",
         "The ventricles and meninges",
-        "The peripheral nervous system consists of all neural elements outside the brain and spinal cord—specifically cranial nerves (excluding CN II), spinal nerves, and peripheral ganglia."
+        "The peripheral nervous system consists of all neural elements outside the brain and spinal cord—specifically cranial nerves (excluding CN II), spinal nerves, and peripheral ganglia.",
+        "CNS = Brain + Spinal cord ('Center'); PNS = everything branching out to the Periphery (cranial/spinal nerves & ganglia)."
       ],
       [
         "How do the somatic and autonomic divisions of the PNS differ?",
@@ -1843,7 +2068,8 @@
         "Somatic controls the gut; autonomic controls the limbs.",
         "Autonomic nerves are always myelinated; somatic nerves are never myelinated.",
         "Somatic nerves only carry sensory information.",
-        "The somatic division voluntarily innervates skeletal muscle via a single lower motor neuron, whereas the autonomic division involuntarily regulates smooth muscle, cardiac muscle, and glands via a two-neuron chain."
+        "The somatic division voluntarily innervates skeletal muscle via a single lower motor neuron, whereas the autonomic division involuntarily regulates smooth muscle, cardiac muscle, and glands via a two-neuron chain.",
+        "Somatic = 'Voluntary Skeleton'; Autonomic = 'Automatic' (smooth muscle, heart, glands)."
       ],
       [
         "Which division of the autonomic nervous system prepares the body for \"fight-or-flight\" (increasing heart rate, dilating pupils and bronchi)?",
@@ -1851,7 +2077,8 @@
         "Parasympathetic division",
         "Enteric division",
         "Somatic division",
-        "The thoracolumbar sympathetic division mobilizes energy for 'fight-or-flight' responses—accelerating heart rate, dilating pupils and bronchi, and prioritizing blood flow to skeletal muscle."
+        "The thoracolumbar sympathetic division mobilizes energy for 'fight-or-flight' responses—accelerating heart rate, dilating pupils and bronchi, and prioritizing blood flow to skeletal muscle.",
+        "Sympathetic = 'Stress / Sprint' (fight-or-flight: fast heart, wide pupils and airways)."
       ],
       [
         "Which division of the autonomic nervous system promotes \"rest-and-digest\" (slowing heart rate, stimulating GI motility and secretion)?",
@@ -1859,7 +2086,8 @@
         "Sympathetic division",
         "Somatic motor division",
         "Central vestibular division",
-        "The craniosacral parasympathetic division promotes 'rest-and-digest' homeostasis, slowing heart rate (mainly via the vagus nerve) while stimulating gastrointestinal motility and digestive secretions."
+        "The craniosacral parasympathetic division promotes 'rest-and-digest' homeostasis, slowing heart rate (mainly via the vagus nerve) while stimulating gastrointestinal motility and digestive secretions.",
+        "Parasympathetic = 'Peaceful / Poop' (rest-and-digest: slow heart, active gut)."
       ],
       [
         "Why can the sympathetic and parasympathetic divisions not simply be \"fully on\" at the same time in most organs?",
@@ -1867,7 +2095,8 @@
         "They use the exact same axon to reach the heart.",
         "Parasympathetic nerves only exist during childhood.",
         "Sympathetic activation permanently destroys parasympathetic ganglia.",
-        "Because sympathetic and parasympathetic nerves exert opposing effects on shared target organs, reciprocal autonomic control allows the body to shift dynamically between mobilization and recovery rather than driving both maximally at once."
+        "Because sympathetic and parasympathetic nerves exert opposing effects on shared target organs, reciprocal autonomic control allows the body to shift dynamically between mobilization and recovery rather than driving both maximally at once.",
+        "They act like gas and brake pedals on the same organs—pushing both to the floor at once defeats dynamic control."
       ],
       [
         "Which cranial nerve (CN I) carries the sense of smell?",
@@ -1875,7 +2104,8 @@
         "Optic nerve",
         "Oculomotor nerve",
         "Facial nerve",
-        "The olfactory nerve (CN I) carries special sensory fibres from nasal olfactory receptor neurons through the cribriform plate to the olfactory bulb to mediate the sense of smell."
+        "The olfactory nerve (CN I) carries special sensory fibres from nasal olfactory receptor neurons through the cribriform plate to the olfactory bulb to mediate the sense of smell.",
+        "You have 1 nose -> CN I is Olfactory (smell)."
       ],
       [
         "Which cranial nerve (CN II) transmits visual information from the retina to the brain?",
@@ -1883,7 +2113,8 @@
         "Trochlear nerve",
         "Abducens nerve",
         "Vestibulocochlear nerve",
-        "The optic nerve (CN II) is formed by retinal ganglion cell axons transmitting visual information from the retina to the thalamus and midbrain."
+        "The optic nerve (CN II) is formed by retinal ganglion cell axons transmitting visual information from the retina to the thalamus and midbrain.",
+        "You have 2 eyes -> CN II is Optic (vision)."
       ],
       [
         "Which cranial nerve (CN V) is the primary sensory nerve of the face and motor nerve for chewing (mastication)?",
@@ -1891,7 +2122,8 @@
         "Facial nerve",
         "Glossopharyngeal nerve",
         "Accessory nerve",
-        "The trigeminal nerve (CN V) provides general sensation to the face via its three divisions (ophthalmic, maxillary, mandibular) and motor innervation to the muscles of mastication."
+        "The trigeminal nerve (CN V) provides general sensation to the face via its three divisions (ophthalmic, maxillary, mandibular) and motor innervation to the muscles of mastication.",
+        "Tri-geminal = 'three twins' (3 facial sensory branches: V1, V2, V3) plus chewing muscles."
       ],
       [
         "Which cranial nerve (CN VII) controls the muscles of facial expression?",
@@ -1899,7 +2131,8 @@
         "Trigeminal nerve",
         "Vagus nerve",
         "Hypoglossal nerve",
-        "The facial nerve (CN VII) supplies motor innervation to the muscles of facial expression (in addition to taste from the anterior two-thirds of the tongue and parasympathetic secretomotor fibres)."
+        "The facial nerve (CN VII) supplies motor innervation to the muscles of facial expression (in addition to taste from the anterior two-thirds of the tongue and parasympathetic secretomotor fibres).",
+        "CN VII = Facial expression (picture drawing a '7' across your face from forehead to cheek to jaw)."
       ],
       [
         "Which cranial nerve (CN VIII) carries auditory and balance (vestibular) information?",
@@ -1907,7 +2140,8 @@
         "Optic nerve",
         "Glossopharyngeal nerve",
         "Hypoglossal nerve",
-        "The vestibulocochlear nerve (CN VIII) combines a cochlear branch conveying hearing and a vestibular branch conveying head position and balance from the inner ear."
+        "The vestibulocochlear nerve (CN VIII) combines a cochlear branch conveying hearing and a vestibular branch conveying head position and balance from the inner ear.",
+        "Vestibulo- (balance) + cochlear (hearing)—remember '8 looks like two stacked ears/cochleas'."
       ],
       [
         "Which cranial nerve (CN XII) controls tongue movements?",
@@ -1915,7 +2149,8 @@
         "Vagus nerve",
         "Accessory nerve",
         "Trochlear nerve",
-        "The hypoglossal nerve (CN XII) provides somatic motor innervation to nearly all intrinsic and extrinsic tongue muscles required for speech and swallowing."
+        "The hypoglossal nerve (CN XII) provides somatic motor innervation to nearly all intrinsic and extrinsic tongue muscles required for speech and swallowing.",
+        "Hypo- = 'under', glossal = 'tongue' (Greek): CN XII drives tongue movement."
       ],
       [
         "What is sensory transduction?",
@@ -1923,7 +2158,8 @@
         "The transmission of an action potential down a motor axon",
         "The conscious naming of an object in the frontal lobe",
         "The release of hormones into the bloodstream",
-        "Sensory transduction is the receptor-level conversion of physical or chemical stimulus energy (light, sound, mechanical force, odorants) into an electrical receptor potential."
+        "Sensory transduction is the receptor-level conversion of physical or chemical stimulus energy (light, sound, mechanical force, odorants) into an electrical receptor potential.",
+        "Trans-duce = 'lead across': converting outside physics/chemistry into the brain's electrical currency."
       ],
       [
         "Which sensory category monitors the internal state of the body (e.g., blood pressure, gut stretch, visceral pain)?",
@@ -1931,7 +2167,8 @@
         "Exteroception",
         "Proprioception",
         "Nociception only",
-        "Interoception encompasses the sensing and central processing of internal bodily states—such as blood pressure, gut stretch, respiration, and visceral pain—distinct from external exteroception and proprioception."
+        "Interoception encompasses the sensing and central processing of internal bodily states—such as blood pressure, gut stretch, respiration, and visceral pain—distinct from external exteroception and proprioception.",
+        "Intero- = 'inside' (internal viscera), Extero- = 'outside', Proprio- = 'position'."
       ],
       [
         "In the eye, which photoreceptors are specialized for high-acuity colour vision in bright light?",
@@ -1939,7 +2176,8 @@
         "Rods",
         "Bipolar cells",
         "Hair cells",
-        "Cones contain wavelength-selective photopigments and show low neural convergence (especially in the fovea), enabling high-acuity colour vision in bright light, whereas rods mediate dim-light vision."
+        "Cones contain wavelength-selective photopigments and show low neural convergence (especially in the fovea), enabling high-acuity colour vision in bright light, whereas rods mediate dim-light vision.",
+        "Cones = Colour & Crisp detail (bright light); Rods = dim-light black-and-white."
       ],
       [
         "In the inner ear, which structure contains the hair cells responsible for transducing sound waves into neural signals?",
@@ -1947,7 +2185,8 @@
         "Semicircular canals",
         "Tympanic membrane",
         "Ossicles",
-        "The spiral cochlea contains the organ of Corti, where sound-induced basilar membrane vibrations bend hair-cell stereocilia to transduce acoustic waves into auditory nerve impulses."
+        "The spiral cochlea contains the organ of Corti, where sound-induced basilar membrane vibrations bend hair-cell stereocilia to transduce acoustic waves into auditory nerve impulses.",
+        "Cochlea = 'snail shell' (Greek): the spiral inner-ear shell that turns sound vibrations into neural signals."
       ],
       [
         "Which cutaneous mechanoreceptors respond rapidly to deep pressure and high-frequency vibration?",
@@ -1955,7 +2194,8 @@
         "Free nerve endings",
         "Muscle spindles",
         "Olfactory cilia",
-        "Pacinian corpuscles are deeply situated, rapidly adapting lamellar mechanoreceptors that respond selectively to deep transient pressure and high-frequency vibration."
+        "Pacinian corpuscles are deeply situated, rapidly adapting lamellar mechanoreceptors that respond selectively to deep transient pressure and high-frequency vibration.",
+        "Pacinian = 'Pressure & Pulsing vibration' (layered like an onion deep in the skin)."
       ]
     ]
   }

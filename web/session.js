@@ -116,6 +116,7 @@ function studyQuestion() {
     else
       content += `<strong class="${s.ok ? 'good' : 'bad'}">${s.ok ? 'Correct!' : 'Incorrect'} · ${s.help ? 'Assisted' : classify(s)}</strong>
   ${!s.ok && q.why ? `<div class="whyBox"><em>Why this answer is correct</em><p>${esc(q.why)}</p></div>` : ''}
+  ${!s.ok && q.tip ? `<div class="tipBox"><em>💡 Memory tip</em><p>${esc(q.tip)}</p></div>` : s.ok && q.tip ? `<p class="tipLine"><small>💡 Memory tip — ${esc(q.tip)}</small></p>` : ''}
   ${fast ? btn(a.k + 1 === a.ids.length ? 'See results' : 'Next question →', 'finishStep(false)', 'primary') : ''}
   ${typeof diagramFor === 'function' ? diagramFor(q) : ''}
   ${typeof hookBox === 'function' ? hookBox(q) : ''}
