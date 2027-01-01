@@ -106,16 +106,19 @@ function home() {
  <em>Course progress</em><h2>${Object.keys(state.last).length} / ${all.length}</h2>${stats(-1)}
  <button class="lime" onclick="setup(-1)">Mixed quiz &nbsp; ↗</button></section>
  <button class="row" onclick="courseMistakes()"><div><strong>Incorrect questions</strong><br><small>${wrong ? wrong + ' where last answer was wrong' : 'No incorrect questions right now'}</small></div>›</button>
+ ${wrong ? `<button onclick="copyCourseMistakes(this,-1)">Copy ${wrong} currently wrong question${wrong === 1 ? '' : 's'} for AI</button>` : ''}
  <div class="row"><h2>Topics</h2><small>${topics.length} topics · ${size} each</small></div>
  ${topics.map((t, i) => `<button class="row" onclick="setup(${i})"><span class="num">${String(i + 1).padStart(2, '0')}</span><div class="grow"><strong>${esc(t.title)}</strong>${stats(i)}</div>›</button>`).join('')}
  <p class="muted">Bars show the latest result for each question. Green means correct, red means wrong and yellow means skipped. Accuracy excludes skips.</p>`,
   )
 }
 function setup(t) {
+  const wrong = lastIncorrect().filter((x) => t < 0 || x.t === t).length
   show(
     'setup',
     back +
       `<em>${t < 0 ? 'Mixed quiz' : 'Topic ' + (t + 1)}</em><h1>${esc(title(t))}</h1>${stats(t)}
+ ${wrong ? `<button onclick="copyCourseMistakes(this,${t})">Copy ${wrong} currently wrong question${wrong === 1 ? '' : 's'} for AI</button>` : ''}
  <h2>How many questions?</h2><p class="muted">Unseen questions and past mistakes come first. Your first tap locks in your answer.</p>
  ${state.active || (typeof profile !== 'undefined' && profile.sessions['manual' + courses.indexOf(course)]) ? '<p>Starting a new quiz replaces your unfinished quiz. Recorded answers stay in your progress.</p>' : ''}
  ${[...new Set([10, Math.min(20, pool(t).length)])].map((n) => `<button class="primary" onclick="start(${t},${n})">Start ${n} questions →</button>`).join('')}`,

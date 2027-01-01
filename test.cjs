@@ -119,6 +119,14 @@ console.log('Mixed and topic priority, fallback and corrected answers passed')
  for(const id of ids.slice(2)){q.selectAnswer(id);q.answer(false)}
  q.home()
  assert(q.document.querySelector('[onclick="courseMistakes()"]').textContent.includes('2 where last answer was wrong'))
+ const homeCopyBtn=q.document.querySelector('[onclick="copyCourseMistakes(this,-1)"]')
+ assert(homeCopyBtn&&homeCopyBtn.textContent.includes('2 currently wrong'))
+ let homeCopied=''
+ q.StudyClipboard={copy:text=>homeCopied=text}
+ q.copyCourseMistakes(homeCopyBtn,-1)
+ assert(homeCopied.includes(p0)&&homeCopied.includes(p1)&&!homeCopied.includes(p2))
+ q.setup(0)
+ assert(q.document.querySelector('[onclick="copyCourseMistakes(this,0)"]'))
  q.courseMistakes()
  assert.equal(q.document.querySelectorAll('article').length,2)
  let copied=''

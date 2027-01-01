@@ -623,6 +623,12 @@ console.log(
   respond('2.x1', 1, 3)
   w.openCourse(0)
   assert(w.document.querySelector('[onclick="courseMistakes()"]').textContent.includes('2 where last answer was wrong'))
+  const courseCopyBtn = w.document.querySelector('[onclick="copyCourseMistakes(this,-1)"]')
+  assert(courseCopyBtn && courseCopyBtn.textContent.includes('2 currently wrong'))
+  let directCopied = ''
+  w.StudyClipboard = { copy: (value) => (directCopied = value) }
+  w.copyCourseMistakes(courseCopyBtn, -1)
+  assert(directCopied.includes(run('bank["0.0"].prompt')) && directCopied.includes(run('bank["0.2"].prompt')) && !directCopied.includes(run('bank["0.1"].prompt')))
   w.courseMistakes()
   assert.equal(w.document.querySelectorAll('article').length, 2)
   let aiPrompt = ''
