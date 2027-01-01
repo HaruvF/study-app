@@ -226,6 +226,16 @@ details {
 .hookBox {
   margin: 10px 0;
 }
+.whyBox {
+  margin: 12px 0;
+  padding: 13px 15px;
+  border-radius: 14px;
+  background: #f6f6ef;
+  border-left: 4px solid #388760;
+}
+.whyBox p {
+  margin: 6px 0 0;
+}
 .hookBox label {
   margin: 6px 0;
   font-size: 13px;
@@ -242,9 +252,13 @@ details {
   opacity: 0.65;
 }
 @media (prefers-color-scheme: dark) {
-  .diagram {
+  .diagram,
+  .whyBox {
     background: #142b24;
     border-color: #456d5b;
+  }
+  .whyBox {
+    border-left-color: #9fe7bc;
   }
   .diagram figcaption {
     color: #b4ccbe;

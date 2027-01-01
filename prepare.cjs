@@ -13,9 +13,9 @@ for(const [file,name,count] of [
  for(const t of topics){
   assert.equal(t.items.length,topics[0].items.length)
   for(const row of t.items){
-   assert.equal(row.length,5)
-   assert(row.every(x=>x?.trim()&&!x.includes('�')))
-   assert.equal(new Set(row).size,row.length)
+   assert.equal(row.length,6)
+   assert(row.every(x=>x?.trim()&&!x.includes('\uFFFD')))
+   assert.equal(new Set(row.slice(0,5)).size,5)
   }
  }
  courses.push({name,topics})

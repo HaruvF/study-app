@@ -104,9 +104,10 @@ function studyQuestion() {
     content += '</section>'
   }
   if (s.revealed) {
-    content += `<section id="controls" role="status"><p class="good">Correct answer — ${esc(correctText(q))}</p><p>${esc(q.why || '')}</p>`
+    content += `<section id="controls" role="status"><p class="good">Correct answer — ${esc(correctText(q))}</p>`
     if (s.ok == null)
       content +=
+        `<p>${esc(q.why || '')}</p>` +
         rubric(q, s) +
         '<p>Compare your explanation with the model answer.</p><div class="grid">' +
         btn('Missed key points', 'selfMark(false)') +
@@ -114,6 +115,7 @@ function studyQuestion() {
         '</div>'
     else
       content += `<strong class="${s.ok ? 'good' : 'bad'}">${s.ok ? 'Correct!' : 'Incorrect'} · ${s.help ? 'Assisted' : classify(s)}</strong>
+  ${!s.ok && q.why ? `<div class="whyBox"><em>Why this answer is correct</em><p>${esc(q.why)}</p></div>` : ''}
   ${fast ? btn(a.k + 1 === a.ids.length ? 'See results' : 'Next question →', 'finishStep(false)', 'primary') : ''}
   ${typeof diagramFor === 'function' ? diagramFor(q) : ''}
   ${typeof hookBox === 'function' ? hookBox(q) : ''}

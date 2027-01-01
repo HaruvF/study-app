@@ -73,7 +73,8 @@ courses.forEach((c, s) =>
         for (let i = lo; i <= hi; i++) tags[i - 1].push(name)
       }
     }
-    topic.items.forEach(([prompt, ...options], i) => {
+    topic.items.forEach(([prompt, c, d1, d2, d3, why], i) => {
+      const options = [c, d1, d2, d3]
       const id = s + '.' + (t * topic.items.length + i)
       // Conservative editorial defaults, editable in the concept manager.
       const format = /example of|illustrates|a (child|student|patient|researcher) |scenario/i.test(prompt)
@@ -89,6 +90,7 @@ courses.forEach((c, s) =>
         t,
         prompt,
         options,
+        why: why || '',
         tags: tags[i],
         format,
         d: format === 'Scenario' ? 2 : format === 'Comparison' ? 1 : 0,

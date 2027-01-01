@@ -31,6 +31,9 @@ for(let t=-1;t<9;t++)for(const n of [10,20]){
   assert.equal(w.document.querySelectorAll('.right').length,1)
   assert.equal(w.document.querySelectorAll('.wrong').length,i===1?1:0)
   assert(w.document.querySelector('[role=status]').textContent.startsWith(i===1?'Incorrect':'Correct'))
+  const whyBox=w.document.querySelector('#why')
+  if(i===1){assert(!whyBox.hidden&&whyBox.textContent.includes('Why this answer is correct')&&whyBox.textContent.length>35)}
+  else assert(whyBox.hidden)
   w.answer(false)
  }
  assert.equal(w.document.querySelectorAll('article').length,n)

@@ -7,140 +7,160 @@
         "The active child",
         "Continuity vs. discontinuity",
         "Mechanisms of change",
-        "Individual differences"
+        "Individual differences",
+        "The 'active child' theme highlights how children contribute to their own development through attention, curiosity, play, and intentional practice rather than passively absorbing environmental input. The other themes address developmental pacing, underlying causal processes, or individual variation rather than the child's agency."
       ],
       [
         "What does the Flynn Effect demonstrate about IQ scores across the 20th century?",
         "Mean IQ scores have steadily risen across world regions over generations.",
         "Genetic mutations have rapidly increased human brain size.",
         "IQ scores have remained completely stable since 1909.",
-        "Only European populations experienced cognitive gains."
+        "Only European populations experienced cognitive gains.",
+        "James Flynn documented a steady, cross-national rise in average IQ test performance across generations during the 20th century, occurring far too rapidly to be explained by genetic evolution. Instead, it reflects environmental gains such as expanded schooling, better nutrition, and increased familiarity with abstract visual reasoning."
       ],
       [
         "In Meaney's classic rat studies, high levels of maternal licking and grooming led to:",
         "Epigenetic changes that improved stress regulation in offspring.",
         "Permanent mutations in the offspring's DNA sequence.",
         "Delayed physical maturation in the litter.",
-        "Decreased exploratory behavior in adulthood."
+        "Decreased exploratory behavior in adulthood.",
+        "Meaney's studies showed that high maternal licking and grooming altered DNA methylation of the glucocorticoid receptor gene in the hippocampus, enhancing HPA-axis feedback and lowering stress reactivity. Because these changes regulate gene expression without altering the DNA sequence, they are epigenetic rather than mutational."
       ],
       [
         "How does a sensitive period differ from a critical period?",
         "Development is most responsive during a sensitive period, though change can still occur later.",
         "A sensitive period only occurs during the prenatal stage.",
         "Learning is completely impossible once a sensitive period ends.",
-        "Sensitive periods are strictly governed by genetics without environmental input."
+        "Sensitive periods are strictly governed by genetics without environmental input.",
+        "A sensitive period is a window of heightened neural plasticity when experience has its strongest effect, yet learning or reorganization remains possible afterward. By contrast, a critical period implies a rigid boundary after which the skill or system cannot normally be acquired."
       ],
       [
         "According to Albert Bandura, what is self-efficacy?",
         "A child's belief in their capability to execute behaviors needed to reach specific goals.",
         "General pride in one's overall worth as a human being.",
         "The innate drive to seek social approval from peers.",
-        "The ability to delay gratification during stressful tasks."
+        "The ability to delay gratification during stressful tasks.",
+        "Bandura defined self-efficacy as a domain-specific judgment of one's capability to organize and execute actions required for a particular goal. This distinguishes it from global self-esteem (overall personal worth), social approval motives, or self-regulation skills like delaying gratification."
       ],
       [
         "Which of the following is NOT listed as a component of \"Subjective task value\" in motivational beliefs?",
         "Self-efficacy",
         "Perceived utility",
         "Perceived cost",
-        "Interest / enjoyment"
+        "Interest / enjoyment",
+        "In Eccles and Wigfield's expectancy-value framework, subjective task value comprises interest/enjoyment (intrinsic value), perceived utility, attainment value, and perceived cost. Self-efficacy belongs to the separate 'expectancies for success' component rather than task value."
       ],
       [
         "Ryan and Deci's Self-Determination Theory focuses primarily on:",
         "Basic psychological needs in motivation, development, and wellness.",
         "Classical conditioning in early infancy.",
         "Unconscious psychosexual stages of childhood.",
-        "Strictly biological maturation of motor reflexes."
+        "Strictly biological maturation of motor reflexes.",
+        "Ryan and Deci's Self-Determination Theory proposes that intrinsic motivation and psychological well-being depend on fulfilling three basic psychological needs: autonomy, competence, and relatedness. It is a motivational framework rather than a conditioning, psychosexual, or purely maturational model."
       ],
       [
         "Which core developmental question asks whether development happens gradually or in distinct stages?",
         "Continuity vs. Discontinuity",
         "Nature x Nurture",
         "The Sociocultural Context",
-        "Normal Development"
+        "Normal Development",
+        "The continuity vs. discontinuity debate asks whether developmental change is gradual and quantitative (like incremental growth) or occurs in abrupt, qualitative stages (like Piaget's cognitive stages). The other themes focus on gene-environment interaction, cultural context, or typical developmental norms."
       ],
       [
         "What did the Dutch Famine studies provide major evidence for in developmental psychology?",
         "Prenatal undernutrition can leave lasting epigenetic marks affecting later health.",
         "Intelligence is 100% determined by postnatal schooling.",
         "Infants born during famines have higher birth weights due to adaptation.",
-        "Epigenetic changes are completely erased by age two."
+        "Epigenetic changes are completely erased by age two.",
+        "Follow-up studies of individuals conceived during the 1944–1945 Dutch Hunger Winter found altered DNA methylation on growth- and metabolism-related genes (such as IGF2) decades later, linked to elevated cardiovascular and metabolic risk. This provided landmark human evidence for prenatal epigenetic programming."
       ],
       [
         "In developmental psychology, why do researchers study \"mechanisms of change\"?",
         "To understand how biological, cognitive, and environmental processes actually produce growth.",
         "To categorize children into fixed personality types.",
         "To prove that nature is more important than nurture.",
-        "To replace longitudinal studies with cross-sectional surveys."
+        "To replace longitudinal studies with cross-sectional surveys.",
+        "Studying mechanisms of change moves beyond describing what develops to identifying the specific biological, cognitive, and environmental processes—such as synaptic pruning, strategy selection, or social scaffolding—that drive developmental transitions."
       ],
       [
         "Which of the following is a primary reason for studying child development?",
         "Developing effective social and educational policies.",
         "Eliminating all individual differences among children.",
         "Predicting a child's exact adult career at birth.",
-        "Proving that all developmental milestones occur at identical ages."
+        "Proving that all developmental milestones occur at identical ages.",
+        "A core applied goal of developmental psychology is translating empirical findings into evidence-based educational practices, clinical interventions, and social policies that support children's well-being. Developmental science does not aim to erase individual differences or claim universal fixed timelines."
       ],
       [
         "In the motivational beliefs model, \"Expectancies for success\" include self-confidence, self-efficacy, and:",
         "Mindset",
         "Identity",
         "Perceived cost",
-        "Peer acceptance"
+        "Peer acceptance",
+        "In the motivational beliefs model, expectancies for success encompass self-confidence, self-efficacy, and mindset (beliefs about whether ability is fixed or malleable through effort). Perceived cost belongs to subjective task value, while identity and peer acceptance are distinct constructs."
       ],
       [
         "What does epigenetics refer to?",
         "Changes in gene expression that do not alter the underlying DNA sequence.",
         "The process of replacing damaged genes through cell division.",
         "Inheriting traits solely from the maternal side.",
-        "Random genetic errors that occur during fertilization."
+        "Random genetic errors that occur during fertilization.",
+        "Epigenetics refers to biochemical modifications—such as DNA methylation and histone modification—that turn genes on or off without changing the underlying nucleotide sequence. Unlike genetic mutations, epigenetic marks are responsive to environmental experiences."
       ],
       [
         "Which statement best reflects the \"Nature x Nurture\" perspective?",
         "Biological and environmental factors continuously interact to shape development.",
         "Genes set a fixed blueprint that the environment cannot modify.",
         "Environment completely overrides biological predispositions.",
-        "Nature governs infancy, while nurture governs adolescence."
+        "Nature governs infancy, while nurture governs adolescence.",
+        "The 'Nature x Nurture' perspective emphasizes continuous, bidirectional interaction between genetic predispositions and environmental experiences throughout the lifespan. Neither genes nor environment operate in isolation or dominate only a single developmental stage."
       ],
       [
         "How does deliberate practice illustrate the concept of the \"active child\"?",
         "Children intentionally direct effort and attention to improve their own abilities.",
         "Children passively absorb skills simply by watching adults.",
         "Parents force children to repeat tasks until mastery is reached.",
-        "Skills emerge automatically once myelination is complete."
+        "Skills emerge automatically once myelination is complete.",
+        "Deliberate practice exemplifies the active child because the learner purposefully selects goals, monitors errors, and sustains focused effort to refine a skill. This contrasts with passive observation, purely adult-coerced repetition, or automatic biological maturation."
       ],
       [
         "What does the ALSPAC study contribute to our understanding of development?",
         "Longitudinal data on how genetic and environmental factors interact from pregnancy onward.",
         "Evidence that early childhood experiences have no effect on adult health.",
         "A cross-sectional snapshot of adolescent identity in the 1950s.",
-        "Proof that tutoring has no effect on academic achievement."
+        "Proof that tutoring has no effect on academic achievement.",
+        "The Avon Longitudinal Study of Parents and Children (ALSPAC) prospectively follows a large UK birth cohort from pregnancy onward, measuring genetic, biological, social, and environmental variables over time. Its longitudinal design allows researchers to trace how early exposures and genetics jointly shape later outcomes."
       ],
       [
         "Which question addresses why siblings raised in the same home can turn out very differently?",
         "How do children become so different from one another?",
         "What constitutes normal development?",
         "In what ways is development discontinuous?",
-        "How can research promote children's well-being?"
+        "How can research promote children's well-being?",
+        "The question 'How do children become so different from one another?' focuses on individual differences, including genetic variation, non-shared environmental experiences, and how siblings actively elicit different responses even within the same household."
       ],
       [
         "Under Bloom's comparison of instructional methods, which approach produced the highest summative achievement distribution?",
         "Tutorial 1-1 instruction",
         "Conventional 1-30 instruction",
         "Mastery learning 1-30",
-        "Unstructured peer learning"
+        "Unstructured peer learning",
+        "In Benjamin Bloom's '2 sigma problem' comparison, one-to-one tutorial instruction shifted the average student's summative achievement roughly two standard deviations above conventional 1-to-30 classroom instruction, outperforming group mastery learning as well."
       ],
       [
         "Effortful attention is best described as a child's ability to:",
         "Voluntarily focus on a task while ignoring distractions.",
         "Automatically orient toward loud noises in the room.",
         "Memorize facts without understanding their meaning.",
-        "Sleep through environmental disturbances."
+        "Sleep through environmental disturbances.",
+        "Effortful attention is a voluntary, top-down executive control process that enables children to sustain focus on goal-relevant information while inhibiting competing distractions. This differs from automatic, stimulus-driven orienting toward sudden loud noises."
       ],
       [
         "Considering how cultural values, socioeconomic status, and historical era shape a child addresses which theme?",
         "Sociocultural context",
         "The active child",
         "Biological determinism",
-        "Discontinuity"
+        "Discontinuity",
+        "The sociocultural context theme examines how nested environments—ranging from family practices and socioeconomic resources to cultural values and historical era—shape developmental opportunities and trajectories."
       ]
     ]
   },
@@ -152,140 +172,160 @@
         "Regular, sustained, increasingly complex, reciprocal interactions between the child and their immediate environment.",
         "Broad cultural ideologies and national laws.",
         "The biological maturation of the central nervous system.",
-        "Financial policies that indirectly affect a parent's workplace."
+        "Financial policies that indirectly affect a parent's workplace.",
+        "In Bronfenbrenner's Bioecological Model, proximal processes are the primary engines of development: enduring, reciprocal, and progressively more complex interactions between the child and people, objects, or symbols in the immediate environment. Broader policies and ideologies operate at outer systemic levels."
       ],
       [
         "Which system in Bronfenbrenner's model includes a child's family, peers, and school?",
         "Microsystem",
         "Exosystem",
         "Macrosystem",
-        "Chronosystem"
+        "Chronosystem",
+        "The microsystem consists of the immediate settings in which the child directly participates and has face-to-face interactions, including family, peers, classroom, and neighborhood. Outer systems (exosystem, macrosystem) influence the child indirectly."
       ],
       [
         "A parent's stressful workplace hours indirectly reduce their patience with their child at home. Which system does the workplace represent?",
         "Exosystem",
         "Microsystem",
         "Mesosystem",
-        "Macrosystem"
+        "Macrosystem",
+        "The exosystem comprises settings the child does not directly enter—such as a parent's workplace—that nonetheless affect the child's microsystem indirectly by altering caregiver stress, time, or resources."
       ],
       [
         "Connections between two microsystems—such as parent-teacher communication—belong to the:",
         "Mesosystem",
         "Exosystem",
         "Macrosystem",
-        "Individual system"
+        "Individual system",
+        "The mesosystem represents the interconnections and relationships among two or more of the child's microsystems, such as communication and alignment between parents and teachers."
       ],
       [
         "According to Bronfenbrenner, proximal processes can occur with people, as well as with:",
         "Objects and symbols",
         "Genetic mutations only",
         "National economies",
-        "Unconscious drives"
+        "Unconscious drives",
+        "Bronfenbrenner specified that proximal processes are not limited to interpersonal interactions; children also engage in progressively complex, reciprocal interactions with objects (like toys or instruments) and symbols (like books, numbers, or language)."
       ],
       [
         "What is the main idea of Siegler's \"overlapping waves\" theory?",
         "Children use multiple strategies at any given age, with the frequency of more adaptive strategies shifting over time.",
         "Children abandon old strategies overnight when they enter a new stage.",
         "Cognitive development is strictly linear with no regression.",
-        "All children use the exact same strategy to solve a problem at age five."
+        "All children use the exact same strategy to solve a problem at age five.",
+        "Siegler's overlapping waves theory proposes that cognitive development is not a sudden replacement of one strategy by another; instead, multiple strategies coexist at any age, and experience gradually shifts which strategies are chosen most often."
       ],
       [
         "How does the violation-of-expectation (VOE) paradigm measure infant cognition?",
         "By measuring whether infants look longer at an \"impossible\" event than a \"possible\" one.",
         "By asking infants to point to the correct object.",
         "By recording how quickly infants crawl toward a novel toy.",
-        "By tracking heart rate deceleration during sleep."
+        "By tracking heart rate deceleration during sleep.",
+        "The violation-of-expectation (VOE) paradigm leverages infants' natural preference for novelty and surprise: if infants look reliably longer at a physically impossible event than a perceptually similar possible event, researchers infer they held an expectation that was violated."
       ],
       [
         "What is a major advantage of a longitudinal research design?",
         "It tracks actual developmental change within the same individuals over time.",
         "It is faster and cheaper than cross-sectional research.",
         "It completely eliminates practice effects and participant dropout.",
-        "It always proves causal relationships without experimental manipulation."
+        "It always proves causal relationships without experimental manipulation.",
+        "Because a longitudinal design measures the same individuals repeatedly across ages, it directly captures within-person developmental trajectories and individual stability or change—something cross-sectional designs cannot observe directly."
       ],
       [
         "Why are genetically informed perinatal designs (such as IVF studies by Rice et al.) valuable?",
         "They allow researchers to disentangle inherited genetic influences from prenatal environmental effects.",
         "They require smaller sample sizes than standard surveys.",
         "They eliminate the need for ethical review boards.",
-        "They measure only postnatal parenting styles."
+        "They measure only postnatal parenting styles.",
+        "In IVF designs (such as Rice et al.), comparing genetically related and genetically unrelated (donor-egg/embryo) mother-child pairs separates inherited genetic confounding from true prenatal environmental effects in utero."
       ],
       [
         "In Bronfenbrenner's model, cultural attitudes and ideologies belong to the:",
         "Macrosystem",
         "Microsystem",
         "Mesosystem",
-        "Exosystem"
+        "Exosystem",
+        "The macrosystem is the outermost cultural layer of Bronfenbrenner's model, encompassing overarching cultural values, beliefs, ideologies, laws, and socioeconomic norms that shape all inner systems."
       ],
       [
         "Which research method is best suited for establishing a true cause-and-effect relationship?",
         "Experimental design with random assignment",
         "Correlational study",
         "Naturalistic observation",
-        "Case study"
+        "Case study",
+        "Random assignment to experimental and control conditions balances preexisting individual differences across groups, allowing researchers to isolate the manipulated variable as the cause of observed behavioral differences."
       ],
       [
         "What does it mean for a proximal process to be \"reciprocal\"?",
         "Both the developing individual and the environment mutually influence each other.",
         "Only the adult shapes the child's behavior.",
         "Interactions occur only once a year.",
-        "The child passively receives cultural norms."
+        "The child passively receives cultural norms.",
+        "Reciprocity in a proximal process means influence flows bidirectionally: the child's temperament, bids, and abilities shape how caregivers or environments respond, which in turn shapes the child's ongoing development."
       ],
       [
         "Which limitation is most common in cross-sectional developmental studies?",
         "Cohort effects, since age groups were born in different historical periods.",
         "High rates of participant attrition over many years.",
         "Inability to compare different age groups at all.",
-        "Excessive cost compared to 20-year longitudinal studies."
+        "Excessive cost compared to 20-year longitudinal studies.",
+        "Because cross-sectional designs test different age groups at a single point in time, age differences are confounded with cohort effects—differences arising from growing up in different historical eras or cultural conditions."
       ],
       [
         "In developmental research, what does the question \"How does change occur?\" require as evidence?",
         "Evidence that distinguishes between proposed underlying mechanisms.",
         "Simple descriptions of what 6-month-olds can do.",
         "A list of average ages for walking and talking.",
-        "Parent satisfaction surveys."
+        "Parent satisfaction surveys.",
+        "Answering 'How does change occur?' goes beyond describing age norms or milestones; it requires empirical evidence—such as experimental manipulations or microgenetic data—that discriminates among competing causal mechanisms."
       ],
       [
         "Why must researchers be cautious when interpreting correlational studies on prenatal stress?",
         "Confounding factors like shared genetics or postnatal environment may explain the link.",
         "Stress cannot be measured in pregnant women.",
         "Correlational studies always underestimate effect sizes.",
-        "Prenatal stress only affects animal models, never humans."
+        "Prenatal stress only affects animal models, never humans.",
+        "In observational studies of prenatal stress, mothers who experience high stress during pregnancy may also share stress-related genetic predispositions with their children or provide more stressful postnatal environments, making causal inference impossible without controlling for confounds."
       ],
       [
         "Which developmental framework emphasizes how social interaction and cultural tools scaffold cognitive growth?",
         "Sociocultural theory",
         "Classical behaviorism",
         "Strict genetic determinism",
-        "Psychodynamic theory"
+        "Psychodynamic theory",
+        "Sociocultural theory (rooted in Vygotsky's work) centers on how guided participation with more knowledgeable others and culturally developed tools—such as language and number systems—scaffold and transform cognitive development."
       ],
       [
         "If an infant looks significantly longer at a screen where a hidden object appears to vanish, researchers infer:",
         "The infant's expectation about object permanence was violated.",
         "The infant is bored with the task.",
         "The infant has poor visual acuity.",
-        "The infant prefers darker colors."
+        "The infant prefers darker colors.",
+        "In the VOE paradigm, significantly longer looking at an apparently vanished object than at an expected outcome indicates that the infant represented the hidden object's continued existence (object permanence) and detected a discrepancy."
       ],
       [
         "Which characteristic is essential for a scientific theory to be useful in developmental psychology?",
         "It must be falsifiable through empirical testing.",
         "It must explain behavior using only innate mechanisms.",
         "It must apply exclusively to Western populations.",
-        "It must avoid making specific predictions."
+        "It must avoid making specific predictions.",
+        "Falsifiability is a foundational criterion of scientific theories: a useful theory must generate specific, testable predictions that empirical data could potentially refute."
       ],
       [
         "Why do developmentalists compare trajectories across different individuals and environments?",
         "To answer the question \"Why do trajectories differ?\"",
         "To prove that all children follow one universal timeline.",
         "To eliminate the need for longitudinal data.",
-        "To show that biology is irrelevant to motor skills."
+        "To show that biology is irrelevant to motor skills.",
+        "Comparing developmental pathways across diverse individuals and contexts allows researchers to identify which biological, social, and environmental factors explain why trajectories diverge rather than assuming a single universal path."
       ],
       [
         "Which of the following is an example of a proximal process?",
         "A mother and toddler reading a picture book together every night, with increasingly complex questions.",
         "A city council voting on a new park budget.",
         "A child inheriting their father's eye color.",
-        "A national economic recession."
+        "A national economic recession.",
+        "Nightly shared book reading with increasingly complex dialogue meets all criteria of a proximal process: it is regular, sustained over time, reciprocal, and progressively more challenging within the child's immediate environment."
       ]
     ]
   },
@@ -297,140 +337,160 @@
         "22 completed weeks of gestation to 7 days after birth.",
         "Conception to birth.",
         "Birth to 28 days after birth.",
-        "Pregnancy through the child's second birthday."
+        "Pregnancy through the child's second birthday.",
+        "Under the WHO/ICD-10 obstetric definition, the perinatal period begins at 22 completed weeks of gestation (the threshold of fetal viability) and ends 7 completed days after birth, capturing late fetal and early neonatal mortality risk."
       ],
       [
         "What does the \"first 1,000 days\" concept cover?",
         "From conception to the child's second birthday.",
         "From birth to age three.",
         "The embryonic and fetal stages combined.",
-        "The first 1,000 days of formal schooling."
+        "The first 1,000 days of formal schooling.",
+        "The 'first 1,000 days' spans roughly 270 days of pregnancy plus 730 days of the first two postnatal years (conception to age 2), representing a foundational window of rapid brain, physical, and metabolic development."
       ],
       [
         "The neonatal period is defined as:",
         "The first 28 days after birth.",
         "The first 7 days after birth.",
         "The final trimester of pregnancy.",
-        "The first year of life."
+        "The first year of life.",
+        "In pediatrics and developmental science, the neonatal period specifically denotes the first 28 days following birth, a critical transition window for physiological adaptation outside the womb."
       ],
       [
         "During which prenatal stage (weeks 3–8/9) does organogenesis occur, creating peak risk for major structural defects?",
         "Embryonic stage",
         "Germinal stage",
         "Fetal stage",
-        "Neonatal stage"
+        "Neonatal stage",
+        "During the embryonic stage (weeks 3–8/9), rapid cell differentiation and organogenesis establish the major body structures and organs, making the embryo maximally vulnerable to teratogens that cause major structural malformations."
       ],
       [
         "The \"all-or-none\" principle of teratogen exposure applies primarily to which stage?",
         "Germinal stage (weeks 0–2)",
         "Embryonic stage (weeks 3–8)",
         "Fetal stage (week 9–birth)",
-        "Postnatal period"
+        "Postnatal period",
+        "During the germinal stage (weeks 0–2), before implantation and organ differentiation, severe teratogenic damage typically either causes loss of the zygote/blastocyst or leaves surviving totipotent cells able to compensate without structural defects ('all-or-none')."
       ],
       [
         "Teratogen exposure during the fetal stage (week 9 to birth) is most likely to cause:",
         "Functional and behavioral impairments, especially in the developing brain.",
         "Failure of implantation.",
         "Major missing limbs.",
-        "No effects whatsoever, because organs are fully mature."
+        "No effects whatsoever, because organs are fully mature.",
+        "By the fetal stage (week 9 to birth), most major organ structures are already formed, so teratogens primarily disrupt ongoing brain growth, synaptogenesis, and physiological maturation, resulting in functional and behavioral deficits rather than missing limbs."
       ],
       [
         "Which three factors heavily determine the impact of a teratogen?",
         "Timing, dose-response, and duration",
         "Maternal height, diet, and sleep",
         "Birth order, sex, and hair color",
-        "Hospital location, delivery type, and birth weight"
+        "Hospital location, delivery type, and birth weight",
+        "Teratogenic impact depends critically on timing (which organ systems are in sensitive periods), dose-response (higher exposure generally raises risk), and duration of exposure, alongside genetic susceptibility."
       ],
       [
         "Why can birth history alone (such as preterm birth) NOT predict a child's exact developmental outcome?",
         "Outcomes depend on ongoing interactions between biology and the postnatal environment.",
         "Preterm birth has no biological impact on the brain.",
         "All preterm infants catch up completely by 28 days.",
-        "Medical records are too unreliable to use."
+        "Medical records are too unreliable to use.",
+        "Birth risk factors like prematurity shift developmental probabilities rather than fixing destiny; sensitive caregiving, medical support, and enriching postnatal environments continuously interact with early biological vulnerability to shape outcomes."
       ],
       [
         "Which brain cells are particularly vulnerable in preterm infants, affecting CNS myelination?",
         "Oligodendrocytes",
         "Erythrocytes",
         "Motor neurons in the spinal cord",
-        "Olfactory receptors"
+        "Olfactory receptors",
+        "Pre-oligodendrocytes (immature oligodendrocytes) are highly vulnerable to hypoxia-ischemia and inflammation in preterm infants; damage to these myelin-producing glial cells impairs CNS white-matter myelination."
       ],
       [
         "What is Horsthemke's critical view regarding \"fetal programming\" and epigenetic inheritance?",
         "True transgenerational epigenetic inheritance in humans is rarely proven and often overstated.",
         "Epigenetics completely explains all psychiatric disorders.",
         "Teratogens never cross the placenta.",
-        "Prenatal nutrition has no effect on the fetus."
+        "Prenatal nutrition has no effect on the fetus.",
+        "Horsthemke emphasized that while prenatal exposures can induce epigenetic marks within the exposed fetus (intergenerational effects), rigorous evidence for true transgenerational epigenetic inheritance across unexposed generations in humans remains scarce and frequently overstated."
       ],
       [
         "In clinical decisions about psychotropic medication during pregnancy, doctors must weigh medication risks against:",
         "The risks of untreated maternal mental illness.",
         "The infant's future academic grades.",
         "Paternal blood type.",
-        "The baby's expected birth length."
+        "The baby's expected birth length.",
+        "Clinical perinatal psychiatry balances potential fetal medication risks against the well-documented maternal and fetal harms of untreated severe mental illness (such as relapse, impaired prenatal care, stress physiology, and bonding difficulties)."
       ],
       [
         "Which prenatal medication is a well-known teratogen associated with high risk of neural tube defects and cognitive impairment?",
         "Valproate",
         "Folic acid",
         "Vitamin D",
-        "Iron supplements"
+        "Iron supplements",
+        "Valproate (an anticonvulsant and mood stabilizer) is a potent human teratogen that significantly increases the risk of neural tube defects (such as spina bifida), congenital malformations, and long-term neurodevelopmental and cognitive impairments."
       ],
       [
         "What did DeCasper and Fifer's classic newborn study demonstrate?",
         "Newborns prefer their mother's voice over a stranger's voice shortly after birth.",
         "Newborns cannot hear until two weeks after birth.",
         "Newborns prefer silence over human speech.",
-        "Newborns can distinguish all 200 world languages visually."
+        "Newborns can distinguish all 200 world languages visually.",
+        "Using a high-amplitude non-nutritive sucking paradigm, DeCasper and Fifer showed that newborns adjust their sucking rate to hear their own mother's voice over a stranger's, demonstrating prenatal auditory learning in utero."
       ],
       [
         "What did Mampe et al.'s study of newborn cry melodies reveal?",
         "French and German newborns' cries reflect the intonation patterns of their native language heard in utero.",
         "All newborns cry with the exact same flat pitch contour.",
         "Cry melody is determined strictly by genetics, not prenatal hearing.",
-        "Newborns only cry when they are cold."
+        "Newborns only cry when they are cold.",
+        "Mampe et al. analyzed cry pitch contours of French and German newborns and found that French babies tended to cry with rising intonation while German babies cried with falling intonation, mirroring the prosody of the native language heard prenatally."
       ],
       [
         "How is \"maternity blues\" distinguished from postnatal depression?",
         "Maternity blues is mild, common, and typically resolves within a couple of weeks after birth.",
         "Maternity blues lasts for more than two years.",
         "Postnatal depression only affects fathers.",
-        "Maternity blues requires immediate hospitalization."
+        "Maternity blues requires immediate hospitalization.",
+        "Maternity blues ('baby blues') is a common, mild, transient mood fluctuation driven by rapid postpartum hormonal shifts that typically resolves on its own within two weeks, whereas postnatal depression is more severe, persistent, and clinically impairing."
       ],
       [
         "In perinatal psychology and psychiatry (NICE guidelines), the perinatal period refers to:",
         "Pregnancy and the first year after birth.",
         "Only the 24 hours of labor and delivery.",
         "Ages 2 to 5.",
-        "The embryonic stage alone."
+        "The embryonic stage alone.",
+        "In mental health frameworks such as UK NICE guidelines, the perinatal period is defined broadly as pregnancy through the first postnatal year to capture the full window of elevated psychiatric vulnerability for parents."
       ],
       [
         "What are Prechtl's states used to describe in newborns?",
         "Distinct states of sleep and wakefulness (e.g., quiet sleep, active sleep, quiet alert).",
         "Stages of moral reasoning.",
         "Levels of attachment security.",
-        "Types of teratogenic birth defects."
+        "Types of teratogenic birth defects.",
+        "Prechtl's behavioral states classify newborn arousal along a structured continuum—from quiet sleep and active sleep to quiet alert, active alert, and crying—because an infant's state strongly governs responsiveness and assessment."
       ],
       [
         "Why is there ongoing scientific debate over \"neonatal imitation\" (e.g., tongue protrusion)?",
         "Some researchers argue it reflects general arousal rather than true social imitation.",
         "Newborns are physically unable to move their tongues.",
         "It has only been observed in preterm infants.",
-        "Infants only imitate inanimate objects."
+        "Infants only imitate inanimate objects.",
+        "Although classic studies reported newborn tongue protrusion to modeled faces, large replication studies (e.g., Oostenbroek et al.) found newborns also protrude their tongues to non-matching or interesting stimuli, suggesting general arousal rather than true social imitation."
       ],
       [
         "Which organ system remains vulnerable to teratogens throughout the entire fetal period, according to Siegler Fig. 2.16?",
         "Central nervous system (brain)",
         "Upper limbs",
         "External ears",
-        "Palate"
+        "Palate",
+        "Unlike limbs, palate, or external ears—whose major structural sensitive periods close during the embryonic stage—the central nervous system undergoes continuous neurogenesis, migration, and synaptogenesis throughout the entire fetal period and remains vulnerable to teratogens."
       ],
       [
         "Perinatal mental health research shows that birth-related PTSD and depression:",
         "Can affect both mothers and fathers.",
         "Occur exclusively in mothers who have cesarean sections.",
         "Never influence early parent-infant interaction.",
-        "Are caused solely by lack of vitamin C."
+        "Are caused solely by lack of vitamin C.",
+        "Perinatal mental health research demonstrates that childbirth-related PTSD, anxiety, and postpartum depression can affect both birthing mothers and fathers/partners, with potential downstream effects on family well-being and parent-infant interaction."
       ]
     ]
   },
@@ -442,140 +502,160 @@
         "Dendrite",
         "Axon",
         "Myelin sheath",
-        "Mitochondrion"
+        "Mitochondrion",
+        "Dendrites are the branched extensions of a neuron specialized for receiving electrochemical signals from other neurons and conducting them toward the cell body, whereas the axon transmits outgoing signals."
       ],
       [
         "What is the primary function of myelination?",
         "To insulate axons and dramatically increase the speed of neural transmission.",
         "To produce cellular energy (ATP).",
         "To eliminate unused synapses during adolescence.",
-        "To store DNA inside the cell nucleus."
+        "To store DNA inside the cell nucleus.",
+        "Myelination wraps axons in lipid-rich myelin sheaths (produced by oligodendrocytes in the CNS), enabling saltatory conduction that dramatically increases action potential speed and neural processing efficiency."
       ],
       [
         "What is synaptogenesis?",
         "The rapid formation of new synaptic connections between neurons.",
         "The death of unneeded brain cells.",
         "The thickening of the skull during infancy.",
-        "The loss of myelin in old age."
+        "The loss of myelin in old age.",
+        "Synaptogenesis is the exuberant formation of new synaptic junctions between neurons, occurring rapidly during prenatal life and early infancy to create a dense scaffold of potential neural circuits."
       ],
       [
         "How does synaptic pruning benefit the developing brain?",
         "It removes weak or unused connections, making neural networks more efficient.",
         "It increases total brain weight by 50%.",
         "It stops all future learning after age two.",
-        "It replaces neurons with glial cells."
+        "It replaces neurons with glial cells.",
+        "Synaptic pruning selectively eliminates weak or infrequently activated synapses while preserving frequently used pathways, streamlining neural networks for faster, more specialized processing."
       ],
       [
         "Which type of plasticity relies on universal environmental inputs that all humans typically encounter (like patterned light and speech)?",
         "Experience-expectant plasticity",
         "Experience-dependent plasticity",
         "Structural rigidity",
-        "Reflexive plasticity"
+        "Reflexive plasticity",
+        "Experience-expectant plasticity relies on species-typical environmental inputs—such as patterned light, gravity, and human speech—that virtually all humans encounter, which fine-tune pre-wired neural systems during sensitive periods."
       ],
       [
         "Learning to play the violin or read a specific alphabet is an example of:",
         "Experience-dependent plasticity",
         "Experience-expectant plasticity",
         "Innate motor maturation",
-        "Prenatal organogenesis"
+        "Prenatal organogenesis",
+        "Experience-dependent plasticity involves forming and strengthening neural connections in response to idiosyncratic, culturally specific, or individual experiences—such as violin training or learning a specific writing system—across the lifespan."
       ],
       [
         "What major pattern of cortical maturation did Gogtay et al. (2004) observe from ages 4 to 21?",
         "Heterochronicity: primary sensorimotor and phylogenetically older areas mature before higher-order association areas.",
         "Prefrontal association areas mature before primary sensorimotor areas.",
         "All cortical regions thin at the exact same rate simultaneously.",
-        "Gray matter volume increases steadily until age 21."
+        "Gray matter volume increases steadily until age 21.",
+        "Gogtay et al. (2004) mapped cortical gray-matter maturation longitudinally from ages 4 to 21 and found heterochronicity: primary sensorimotor and phylogenetically older cortices matured earliest, while higher-order association areas (especially prefrontal cortex) matured last."
       ],
       [
         "Which is a key methodological limitation of Gogtay et al. (2004)?",
         "It had a small sample size (n = 13), began at age 4, and MRI gray-matter thinning does not directly measure synaptic pruning.",
         "It only scanned newborns during the first week of life.",
         "It used behavioral surveys instead of brain imaging.",
-        "It excluded all female participants."
+        "It excluded all female participants.",
+        "Gogtay et al.'s landmark MRI study tracked only 13 children starting at age 4 (missing infancy and toddlerhood), and macroscopic MRI gray-matter thinning reflects multiple cellular processes (including intracortical myelination) rather than directly measuring synaptic pruning."
       ],
       [
         "What did Gao et al. (2015) find regarding resting-state functional networks in the first two years of life?",
         "Neonates show adult-like spatial organization in primary networks, though this does not mean adult-level behavioral competence.",
         "No functional brain networks exist until 18 months of age.",
         "Higher-order executive networks are fully mature at birth.",
-        "Primary visual networks do not form until age 4."
+        "Primary visual networks do not form until age 4.",
+        "Gao et al. (2015) showed that primary resting-state networks (e.g., sensorimotor and visual) already exhibit adult-like spatial topology in neonates, yet functional maturation, efficiency, and cross-network integration develop substantially afterward."
       ],
       [
         "Inside a typical human cell, which organelle produces most of the cell's usable energy (ATP)?",
         "Mitochondria",
         "Nucleus",
         "Ribosome",
-        "Cell membrane"
+        "Cell membrane",
+        "Mitochondria are the cell's powerhouses, generating most of the cell's adenosine triphosphate (ATP) via oxidative phosphorylation to fuel cellular and neural activity."
       ],
       [
         "What is the correct biological hierarchy from smallest to largest?",
         "Cell -> Tissue -> Organ -> Organ system",
         "Tissue -> Cell -> Organ -> Organ system",
         "Organ -> Tissue -> Cell -> Organ system",
-        "Cell -> Organ -> Tissue -> Organ system"
+        "Cell -> Organ -> Tissue -> Organ system",
+        "Biological organization progresses hierarchically from the basic structural unit (cell) to groups of similar cells (tissue), to functional structures made of multiple tissues (organ), to coordinated groups of organs (organ system)."
       ],
       [
         "Which organelle builds proteins using genetic instructions?",
         "Ribosome",
         "Cell membrane",
         "Myelin",
-        "Synapse"
+        "Synapse",
+        "Ribosomes translate messenger RNA (mRNA) transcribed from DNA into amino acid chains, synthesizing the proteins essential for cellular structure and function."
       ],
       [
         "Why might an infant demonstrate a motor or cognitive ability in one situation but fail in another?",
         "Because performance depends on the interaction of neural systems, bodily constraints (like posture), and task context.",
         "Because infants intentionally hide their abilities from researchers.",
         "Because the ability has not actually developed yet.",
-        "Because motor development is strictly genetic and unaffected by context."
+        "Because motor development is strictly genetic and unaffected by context.",
+        "Dynamic systems and embodied views of infancy show that abilities are not isolated mental modules; whether an infant succeeds depends on the real-time assembly of neural readiness, physical constraints (like head/trunk stability), and task demands."
       ],
       [
         "According to the integrated, reciprocal view of infancy, how do perception and motor action relate?",
         "Perception and movement continuously shape each other through the infant's own actions.",
         "Motor skills develop first, and perception follows years later.",
         "Perception is completely independent of bodily movement.",
-        "Only visual perception influences motor development."
+        "Only visual perception influences motor development.",
+        "In an integrated perception-action system, perception guides movement (e.g., seeing a toy guides reaching) while self-produced movement generates new perceptual information (e.g., crawling reveals depth and layout), creating a continuous reciprocal loop."
       ],
       [
         "Which four parameters define a sensitive period in brain development?",
         "Timing, duration, content, and developmental system",
         "Age, gender, weight, and height",
         "Genetics, nutrition, sleep, and income",
-        "Reflexes, posture, vision, and hearing"
+        "Reflexes, posture, vision, and hearing",
+        "A sensitive period is characterized by four key parameters: its timing (onset), duration (length of the window), content (specific environmental input required), and the particular developmental system affected."
       ],
       [
         "In infancy, successful reaching emerges jointly from visual information, arm strength, and:",
         "Postural control",
         "Explicit language skills",
         "Moral reasoning",
-        "Complete prefrontal myelination"
+        "Complete prefrontal myelination",
+        "Reaching requires stabilizing the head and trunk against gravity so the arms can extend accurately toward a visual target; without sufficient postural control, infants struggle to coordinate arm movements even when visually motivated."
       ],
       [
         "What does the cell membrane do?",
         "Controls movement of substances into and out of the cell.",
         "Stores the cell's DNA.",
         "Transmits electrical impulses down the axon.",
-        "Synthesizes proteins."
+        "Synthesizes proteins.",
+        "The cell membrane is a selectively permeable lipid bilayer that encloses the cell and regulates the transport of ions, nutrients, and signaling molecules into and out of the cytoplasm."
       ],
       [
         "Which region of the cortex is among the very last to mature in Gogtay et al.'s (2004) mapping?",
         "Prefrontal / higher-order association cortex",
         "Primary visual cortex",
         "Primary motor cortex",
-        "Brainstem"
+        "Brainstem",
+        "In Gogtay et al.'s (2004) longitudinal cortical mapping, higher-order association regions—particularly the dorsolateral prefrontal cortex supporting executive functions—were the last cortical regions to complete gray-matter maturation."
       ],
       [
         "Why is an adult-like spatial pattern in a neonate's resting-state network (Gao et al., 2015) NOT equivalent to adult competence?",
         "Spatial organization is only a foundation; functional efficiency and cross-network integration still require extensive maturation and experience.",
         "MRI scans cannot detect infant brains accurately.",
         "Neonates have more myelin than adults.",
-        "Functional networks disappear at 6 months and regrow later."
+        "Functional networks disappear at 6 months and regrow later.",
+        "Having an adult-like spatial layout of resting-state correlations at birth provides an early architectural scaffold, but mature behavioral competence still depends on prolonged myelination, synaptic refinement, and experience-driven integration across networks."
       ],
       [
         "Which question about developmental change is answered by observing that infants become increasingly successful at reaching?",
         "What changes?",
         "Why do trajectories differ?",
         "What is the genetic code?",
-        "Which culture is superior?"
+        "Which culture is superior?",
+        "Observing that infants become progressively more accurate and successful at reaching describes the observable developmental trajectory itself—answering 'What changes?' rather than explaining the underlying mechanism or individual differences."
       ]
     ]
   },
@@ -587,140 +667,160 @@
         "Inhibitory control, working memory, and cognitive flexibility",
         "Language, motor coordination, and empathy",
         "Reflexes, perception, and attachment",
-        "Moral reasoning, identity, and self-esteem"
+        "Moral reasoning, identity, and self-esteem",
+        "Miyake and Diamond's widely accepted framework identifies three core executive functions: inhibitory control (suppressing prepotent responses), working memory (holding and updating information), and cognitive flexibility (shifting between rules or perspectives)."
       ],
       [
         "A child waiting patiently for their turn in a game is primarily using which component of cognitive control?",
         "Inhibitory control",
         "Working memory",
         "Cognitive flexibility",
-        "Joint attention"
+        "Joint attention",
+        "Waiting patiently for a turn requires suppressing an immediate, prepotent impulse to act out of turn—the defining function of inhibitory control."
       ],
       [
         "Remembering a multi-step set of instructions while completing a task relies mainly on:",
         "Working memory",
         "Inhibitory control",
         "Implicit false belief",
-        "Social referencing"
+        "Social referencing",
+        "Holding multiple sequential steps actively in mind while executing them relies primarily on working memory, which temporarily maintains and manipulates goal-relevant information."
       ],
       [
         "Switching from sorting cards by color to sorting them by shape requires:",
         "Cognitive flexibility",
         "Joint attention",
         "Phonetic parsing",
-        "Perceptual constancy"
+        "Perceptual constancy",
+        "Shifting sorting criteria from color to shape (as in the Dimensional Change Card Sort task) requires disengaging from a previously relevant rule and adopting a new mental set, which is cognitive flexibility."
       ],
       [
         "When does the development of cognitive control begin and end?",
         "Begins in infancy and continues into early adulthood.",
         "Begins in preschool and finishes by age 7.",
         "Begins in adolescence and continues into old age.",
-        "Fully mature at birth."
+        "Fully mature at birth.",
+        "Rudimentary executive functions (such as basic attention control and overcoming perseveration) emerge in infancy, while complex cognitive control continues refining alongside protracted prefrontal cortex maturation into early adulthood."
       ],
       [
         "According to Yuko Munakata, what is a key developmental transition in children's cognitive control?",
         "Shifting from reactive control to proactive control as goal representations strengthen.",
         "Shifting from proactive control to reactive control.",
         "Relying less on the prefrontal cortex with age.",
-        "Eliminating working memory in favor of habits."
+        "Eliminating working memory in favor of habits.",
+        "Yuko Munakata's research shows a developmental shift from reactive control (mobilizing control only when a conflict occurs) to proactive control (maintaining goal representations in advance to anticipate and guide behavior)."
       ],
       [
         "How do young children overcome strong habits when directed, according to Munakata?",
         "By building stronger active goal representations in working memory.",
         "By avoiding all new tasks.",
         "By waiting for motor reflexes to disappear.",
-        "By suppressing all inner speech."
+        "By suppressing all inner speech.",
+        "According to Munakata's active-latent memory framework, young children overcome strong latent habits by strengthening active prefrontal goal representations in working memory so they can outcompete automatic responses."
       ],
       [
         "In Frick & Chevalier's (2023) model of self-directed cognitive control, which three processes are involved?",
         "Context tracking, goal selection, and goal execution",
         "Sensation, perception, and motor output",
         "Encoding, storage, and retrieval",
-        "Diffusion, moratorium, and achievement"
+        "Diffusion, moratorium, and achievement",
+        "Frick and Chevalier's (2023) model breaks self-directed cognitive control into three sequential processes: context tracking (monitoring environmental cues), goal selection (deciding what to pursue), and goal execution (implementing the chosen goal)."
       ],
       [
         "According to Cragg & Nation (2010), how does language support the development of cognitive control?",
         "Inner speech and verbal labeling help children activate, maintain, and switch task rules.",
         "Language interferes with executive function until adolescence.",
         "Only written language improves inhibitory control.",
-        "Language has no measurable link to cognitive flexibility."
+        "Language has no measurable link to cognitive flexibility.",
+        "Cragg and Nation (2010) showed that language—especially self-directed inner speech and verbal labeling—acts as a cognitive tool that helps children represent, maintain, and switch between abstract task rules."
       ],
       [
         "At what age does joint attention (gaze following, pointing, shared attention) typically emerge?",
         "9–12 months",
         "2–3 months",
         "24–30 months",
-        "4 years"
+        "4 years",
+        "Triadic joint attention—where infants coordinate attention between a social partner and an external object through gaze following and declarative pointing—typically emerges between 9 and 12 months of age."
       ],
       [
         "What did Onishi & Baillargeon (2005) demonstrate in 15-month-old infants?",
         "Implicit false-belief understanding using a non-verbal violation-of-expectation task.",
         "Explicit verbal success on the Sally-Anne task.",
         "Complete inability to track where another person thinks an object is.",
-        "Mastery of recursive adolescent perspective-taking."
+        "Mastery of recursive adolescent perspective-taking.",
+        "Onishi and Baillargeon (2005) used a non-verbal violation-of-expectation paradigm to show that 15-month-olds looked longer when an actor searched for a toy in its true location despite holding a false belief, indicating implicit false-belief tracking."
       ],
       [
         "Around what age do children typically pass explicit verbal false-belief tasks like Sally-Anne or Smarties?",
         "~4 years",
         "15 months",
         "2 years",
-        "8 years"
+        "8 years",
+        "Explicit verbal false-belief tasks (such as Sally-Anne or the Smarties deceptive-box task) require verbally predicting behavior based on another's mistaken belief, a milestone most children pass around age 4."
       ],
       [
         "In the Sally-Anne task, a child who has NOT yet developed explicit false-belief understanding will say Sally will look for her marble:",
         "In the box where Anne secretly moved it.",
         "In the basket where Sally originally left it.",
         "Outside the room.",
-        "Nowhere, because the marble is gone."
+        "Nowhere, because the marble is gone.",
+        "Before mastering explicit false-belief reasoning, children commit a reality bias: they report where the marble actually is (Anne's box) rather than representing Sally's outdated belief that it remains in the basket."
       ],
       [
         "Why does failing the verbal Sally-Anne task at age 3 NOT prove that a child lacks all belief tracking?",
         "Because 15-month-olds already show implicit false-belief tracking on non-verbal tasks.",
         "Because 3-year-olds cannot see baskets or boxes.",
         "Because the Sally-Anne task only measures memory for colors.",
-        "Because Theory of Mind does not begin until age 10."
+        "Because Theory of Mind does not begin until age 10.",
+        "Failing verbal false-belief tasks at age 3 may reflect high linguistic and executive-function demands (such as inhibiting one's own knowledge) rather than a total absence of belief tracking, since 15-month-olds succeed on non-verbal implicit tasks."
       ],
       [
         "Which factors work together to support the gradual development of Theory of Mind?",
         "Brain maturation, language, executive function, and social interaction",
         "Strictly genetic maturation without social input",
         "Motor strength and physical height",
-        "Classical conditioning alone"
+        "Classical conditioning alone",
+        "Theory of Mind does not unfold from a single source; it emerges through the interplay of neural maturation, mental-state language, executive functions (inhibiting one's own perspective), and rich social interactions with caregivers and peers."
       ],
       [
         "In the A-not-B task, why do 9-month-old infants often reach back to location A even after seeing the toy hidden at B?",
         "They struggle to inhibit a previously rewarded reaching habit and update their response.",
         "They forget what the toy looks like.",
         "They cannot see location B.",
-        "They prefer location A's color."
+        "They prefer location A's color.",
+        "In Piaget's A-not-B task, 9-month-olds often perseverate to location A because their immature prefrontal working memory and inhibitory control struggle to override the strong motor habit built from repeated prior reaches to A."
       ],
       [
         "What does \"demand avoidance\" refer to in Frick & Chevalier's framework?",
         "Monitoring cognitive effort and preferring less mentally demanding options when possible.",
         "Children refusing to speak to adults.",
         "Avoiding all physical exercise.",
-        "Ignoring social cues in a group."
+        "Ignoring social cues in a group.",
+        "In Frick and Chevalier's framework, demand avoidance reflects metacognitive monitoring of mental effort: as children become aware of cognitive costs, they tend to choose less effortful strategies when incentives do not justify extra control."
       ],
       [
         "Which classic researcher used the Sally-Anne task to study Theory of Mind in children with autism?",
         "Simon Baron-Cohen",
         "B.F. Skinner",
         "John Bowlby",
-        "James Marcia"
+        "James Marcia",
+        "Simon Baron-Cohen, Alan Leslie, and Uta Frith (1985) famously used the Sally-Anne false-belief task to investigate Theory of Mind development in autistic children compared with neurotypical and Down syndrome controls."
       ],
       [
         "Ignoring a noisy classmate to finish a puzzle is an everyday example of:",
         "Attention control",
         "Moral realism",
         "Joint attention",
-        "Neural commitment"
+        "Neural commitment",
+        "Filtering out a noisy classmate to stay focused on a puzzle exemplifies selective attention control, a core aspect of executive regulation that protects goal-directed behavior from distraction."
       ],
       [
         "Which statement best summarizes the modern view of Theory of Mind development?",
         "It develops gradually from early social understanding to implicit tracking and then explicit reasoning.",
         "It appears suddenly and completely on a child's fourth birthday.",
         "It is fully present at birth.",
-        "It is unrelated to language or executive function."
+        "It is unrelated to language or executive function.",
+        "Contemporary research views Theory of Mind as a gradual, multi-step trajectory progressing from early social precursors (like joint attention) to implicit non-verbal belief tracking and finally to explicit verbal and recursive mental-state reasoning."
       ]
     ]
   },
@@ -732,140 +832,160 @@
         "Self-concept asks \"Who am I?\" whereas self-esteem asks \"How good am I as a person?\"",
         "Self-concept is strictly emotional, while self-esteem is purely factual.",
         "Self-esteem develops in infancy, while self-concept appears only in adulthood.",
-        "They are identical terms with no conceptual difference."
+        "They are identical terms with no conceptual difference.",
+        "Self-concept is the descriptive, cognitive representation of one's traits, roles, and attributes ('Who am I?'), whereas self-esteem (self-worth) is the evaluative, affective judgment of one's value as a person ('How good am I?')."
       ],
       [
         "Around what age do infants typically demonstrate mirror self-recognition?",
         "15 months",
         "6 months",
         "3.5 years",
-        "5 years"
+        "5 years",
+        "Using the rouge (mark) test, infants begin recognizing their own mirror reflection—touching the mark on their own face rather than the mirror—around 15 to 18 months of age, signaling emerging objective self-awareness."
       ],
       [
         "The \"autobiographical self\"—an integrated sense of personal memories—typically emerges around:",
         "3.5 years",
         "9 months",
         "15 months",
-        "10 years"
+        "10 years",
+        "Around 3.5 years of age, advances in language, memory, and parent-child reminiscing allow children to weave personal experiences into a continuous timeline, forming the autobiographical self."
       ],
       [
         "How do preschoolers (ages 2–6) typically evaluate their own abilities?",
         "With upbeat overconfidence and concrete, observable traits.",
         "With harsh self-criticism and low confidence.",
         "With abstract comparisons to societal standards.",
-        "By reconciling contradictory personality traits."
+        "By reconciling contradictory personality traits.",
+        "Preschoolers describe themselves using concrete, observable characteristics (e.g., physical traits, favorite activities) and typically display unrealistically positive overconfidence because they have not yet internalized social comparison."
       ],
       [
         "What is \"self-handicapping\"?",
         "Creating obstacles (like procrastinating) to provide an excuse for potential failure and protect self-worth.",
         "Asking a teacher for extra help before an exam.",
         "Practicing a difficult skill until it becomes automatic.",
-        "Comparing oneself favorably to younger children."
+        "Comparing oneself favorably to younger children.",
+        "Self-handicapping is a defensive strategy in which individuals deliberately create obstacles—such as procrastinating or withholding effort—so that any subsequent failure can be attributed to the obstacle rather than low ability."
       ],
       [
         "A teenager who believes everyone at the mall is staring at and judging their new haircut is experiencing:",
         "Imaginary audience",
         "Personal fable",
         "Identity foreclosure",
-        "Gender constancy"
+        "Gender constancy",
+        "David Elkind's concept of the 'imaginary audience' describes adolescent egocentrism in which teens assume others are as preoccupied with their appearance and behavior as they are themselves."
       ],
       [
         "The \"personal fable\" in early adolescence refers to the belief that:",
         "One's experiences are completely unique and one is invulnerable to harm.",
         "Everyone is watching one's every move.",
         "One must adopt parents' career choices without question.",
-        "One's self-worth depends entirely on grades."
+        "One's self-worth depends entirely on grades.",
+        "The 'personal fable' is the complementary form of adolescent egocentrism in which teens believe their feelings and life story are uniquely special and that they are immune to ordinary risks and harm."
       ],
       [
         "According to James Marcia, an adolescent who commits to a career path chosen by their parents without exploring alternatives is in:",
         "Identity foreclosure",
         "Identity diffusion",
         "Identity moratorium",
-        "Identity achievement"
+        "Identity achievement",
+        "In James Marcia's identity status model, identity foreclosure occurs when an adolescent makes a firm commitment (often adopting parents' expectations) without undergoing an active period of exploration."
       ],
       [
         "An adolescent who is actively exploring different values and careers but has not yet made a firm commitment is in:",
         "Identity moratorium",
         "Identity diffusion",
         "Identity foreclosure",
-        "Identity achievement"
+        "Identity achievement",
+        "Identity moratorium is defined by high exploration coupled with low commitment: the adolescent is actively questioning and testing different values, roles, and career paths before settling on one."
       ],
       [
         "Which Marcia identity status describes a teen who has neither explored options nor made any commitments?",
         "Identity diffusion",
         "Identity foreclosure",
         "Identity moratorium",
-        "Identity achievement"
+        "Identity achievement",
+        "Identity diffusion represents both low exploration and low commitment, characterizing an adolescent who has neither actively searched for identity options nor committed to clear personal goals or values."
       ],
       [
         "What is a central focus of Margaret Beale Spencer's PVEST model?",
         "Children actively interpret risk and protective factors, developing adaptive or maladaptive coping skills that shape identity.",
         "Children passively absorb trauma from poverty without interpretation.",
         "Identity is determined solely by biological puberty.",
-        "Ethnic identity has no effect on coping with discrimination."
+        "Ethnic identity has no effect on coping with discrimination.",
+        "Margaret Beale Spencer's Phenomenological Variant of Ecological Systems Theory (PVEST) emphasizes that youth actively perceive and interpret environmental risks and supports, forming reactive coping strategies that consolidate into emergent identities."
       ],
       [
         "By age 4–5, understanding that one's gender remains permanent despite superficial changes in clothing or hair is called:",
         "Gender constancy",
         "Gender schema",
         "Self-socialization",
-        "Contingent self-worth"
+        "Contingent self-worth",
+        "Gender constancy (Kohlberg's final stage of gender understanding, typically consolidated by ages 4–5 to 6) is the recognition that gender remains stable across time and invariant despite superficial changes in clothing, hairstyle, or activities."
       ],
       [
         "What is \"contingent self-worth\"?",
         "Self-worth that depends heavily on meeting external standards or gaining others' approval.",
         "Stable self-esteem that is unaffected by setbacks.",
         "High self-esteem in athletics only.",
-        "A toddler's pride in stacking blocks."
+        "A toddler's pride in stacking blocks.",
+        "Contingent self-worth occurs when a person's sense of personal value rises and falls based on external validation, grades, appearance, or approval rather than being grounded in stable, internal self-acceptance."
       ],
       [
         "How do individualistic and collectivistic cultures typically differ in fostering the self?",
         "Individualistic cultures emphasize personal confidence; collectivistic cultures emphasize group harmony and humility.",
         "Collectivistic cultures discourage any sense of group belonging.",
         "Individualistic cultures prohibit self-esteem.",
-        "Both cultures emphasize identical self-presentation norms."
+        "Both cultures emphasize identical self-presentation norms.",
+        "Individualistic cultures tend to encourage independent self-construals focused on personal uniqueness and self-enhancement, whereas collectivistic cultures emphasize interdependent self-construals centered on social harmony, modesty, and relational roles."
       ],
       [
         "What happens to self-esteem for many youth during early adolescence (ages 10–14)?",
         "It often experiences a temporary drop during puberty and school transitions.",
         "It reaches its highest lifetime peak.",
         "It disappears completely until age 18.",
-        "It becomes immune to peer feedback."
+        "It becomes immune to peer feedback.",
+        "Self-esteem frequently dips temporarily during early adolescence (ages 10–14) due to the convergence of pubertal body changes, heightened peer comparison, and the shift to larger, more evaluative middle schools."
       ],
       [
         "What is \"social referencing,\" which emerges around 12 months?",
         "Checking a caregiver's emotional expression to decide how to react to an ambiguous situation.",
         "Naming one's best friends in preschool.",
         "Comparing test scores with classmates.",
-        "Recognizing oneself in a photograph."
+        "Recognizing oneself in a photograph.",
+        "Social referencing emerges around 12 months when infants actively look to a caregiver's facial or vocal emotional cues to interpret an ambiguous object or event (such as the visual cliff) and guide their own response."
       ],
       [
         "In late adolescence (ages 14–18), youth become increasingly able to:",
         "Reconcile contradictory personas (\"multiple selves\") into a coherent identity.",
         "Use pronouns like \"I\" and \"me\" for the first time.",
         "Rely exclusively on concrete physical descriptions of themselves.",
-        "Eliminate all abstract thinking."
+        "Eliminate all abstract thinking.",
+        "By late adolescence (ages 14–18), gains in abstract reasoning allow youth to recognize that seeming contradictions (e.g., being outgoing with friends yet shy with strangers) reflect context-dependent roles within one coherent identity."
       ],
       [
         "Which strategy is MOST effective for teachers to foster healthy self-perceptions in students?",
         "Scaffolding challenging tasks so students earn genuine mastery, paired with honest feedback.",
         "Offering constant, empty praise regardless of effort.",
         "Shielding students from all difficult assignments.",
-        "Ranking students publicly by ability."
+        "Ranking students publicly by ability.",
+        "Authentic, resilient self-perceptions grow from genuine competence; scaffolding challenging tasks with honest, process-focused feedback lets students earn real mastery, whereas empty praise or shielding undermines resilience."
       ],
       [
         "What role does a strong, achieved ethnic identity play for minority youth?",
         "It often acts as a protective buffer against discrimination.",
         "It increases vulnerability to academic failure.",
         "It prevents adolescents from forming friendships.",
-        "It only develops in infancy."
+        "It only develops in infancy.",
+        "Research on racial and ethnic identity shows that an achieved, positively regarded ethnic identity provides belonging and self-affirmation, acting as a psychological buffer that mitigates the harms of discrimination."
       ],
       [
         "In middle childhood (ages 6–10), children's self-evaluations become:",
         "More domain-specific (e.g., academics vs. athletics) and realistic due to peer comparison.",
         "Less influenced by peers than in early childhood.",
         "Completely abstract and focused on future careers.",
-        "Identical across all areas of life."
+        "Identical across all areas of life.",
+        "During middle childhood (ages 6–10), children shift from global, inflated self-views to differentiated, domain-specific evaluations (e.g., separating academic, social, and athletic competence) calibrated by peer comparison."
       ]
     ]
   },
@@ -877,140 +997,160 @@
         "The amount of physical damage or consequences caused.",
         "The actor's underlying intentions.",
         "Universal human rights.",
-        "Whether the group voted to change the rule."
+        "Whether the group voted to change the rule.",
+        "In Piaget's stage of moral realism (heteronomous morality, roughly ages 5–7), young children treat rules as fixed and evaluate wrongdoing by the objective magnitude of physical damage rather than the actor's intentions."
       ],
       [
         "According to Piaget, children in \"autonomous morality\" recognize that:",
         "Rules are social agreements that can be changed if the group agrees, and intentions matter.",
         "Rules are unchangeable laws of nature.",
         "Only adults can decide what is fair.",
-        "Accidental damage is worse than intentional damage."
+        "Accidental damage is worse than intentional damage.",
+        "In autonomous morality (emerging around ages 9–10 through peer cooperation), children understand that rules are socially negotiated agreements that can be revised by consensus and that moral blame depends primarily on intention."
       ],
       [
         "In Kohlberg's theory, reasoning driven by avoiding punishment (Stage 1) or exchanging favors (Stage 2) is at which level?",
         "Preconventional",
         "Conventional",
         "Postconventional",
-        "Autonomous"
+        "Autonomous",
+        "Kohlberg's preconventional level centers on self-interested, external consequences: Stage 1 focuses on avoiding punishment, while Stage 2 focuses on instrumental exchange and mutual favors."
       ],
       [
         "A teenager argues Heinz should NOT steal the drug because \"if everyone broke the law, society would collapse.\" Which Kohlberg stage is this?",
         "Stage 4: Law and order",
         "Stage 1: Punishment and obedience",
         "Stage 3: Good boy / good girl",
-        "Stage 6: Universal ethical principles"
+        "Stage 6: Universal ethical principles",
+        "Arguing that laws must be upheld to maintain social order and prevent societal collapse is the hallmark of Kohlberg's Stage 4 (Law and Order) within the conventional level."
       ],
       [
         "Reasoning based on flexible social contracts (Stage 5) and universal ethical principles of justice (Stage 6) belongs to Kohlberg's:",
         "Postconventional level",
         "Preconventional level",
         "Conventional level",
-        "Heteronomous level"
+        "Heteronomous level",
+        "Kohlberg's postconventional level moves beyond uncritical conformity to social rules, grounding moral judgment in democratically modifiable social contracts (Stage 5) and self-chosen universal ethical principles of justice (Stage 6)."
       ],
       [
         "What was Carol Gilligan's main critique of Kohlberg's moral stages?",
         "Kohlberg emphasized a \"justice orientation\" (rights/fairness) and undervalued a \"care orientation\" (relationships/compassion).",
         "Kohlberg's stages were too easy for preschoolers to pass.",
         "Moral reasoning is strictly genetic.",
-        "Boys cannot use a justice orientation."
+        "Boys cannot use a justice orientation.",
+        "Carol Gilligan argued that Kohlberg's stage hierarchy—derived initially from an all-male sample—privileged an abstract 'ethic of justice' (rights and rules) while undervaluing an equally mature 'ethic of care' centered on empathy and interpersonal responsibility."
       ],
       [
         "According to Elliot Turiel's Social Domain Theory, hitting another child is an example of a:",
         "Moral transgression",
         "Conventional transgression",
         "Personal matter",
-        "Legal contract"
+        "Legal contract",
+        "In Turiel's Social Domain Theory, moral transgressions involve intrinsic harm, welfare, or fairness violations (such as hitting another child) that children judge as wrong regardless of whether an authority figure or rule permits them."
       ],
       [
         "Wearing pajamas to a formal school assembly violates a cultural norm of etiquette. Turiel classifies this as a:",
         "Conventional transgression",
         "Moral transgression",
         "Personal matter",
-        "Universal ethical violation"
+        "Universal ethical violation",
+        "Social conventions are arbitrary, culturally specific norms (like dress codes or etiquette) that coordinate group behavior; violating them is a conventional transgression because they would be acceptable if the local rule changed."
       ],
       [
         "Choosing which hobby to pursue or which friend to sit with is classified by Turiel as a:",
         "Personal matter",
         "Moral transgression",
         "Conventional transgression",
-        "Postconventional dilemma"
+        "Postconventional dilemma",
+        "Personal matters—such as choosing hobbies, friends, or personal preferences—fall outside moral harm and social convention and are regarded as domains of individual autonomy."
       ],
       [
         "Around what age do children begin showing signs of guilt—discomfort over causing someone else harm?",
         "22 months",
         "6 months",
         "5 years",
-        "10 years"
+        "10 years",
+        "Research (e.g., Kochanska) shows that early behavioral indicators of guilt—such as distress, gaze aversion, and attempts to repair a mishap after causing harm—emerge late in the second year, around 22 months."
       ],
       [
         "How does guilt generally differ from shame in moral development?",
         "Guilt focuses on a specific harmful action and deters wrongdoing; shame focuses on the whole self and can trigger defensiveness.",
         "Shame is always healthier than guilt.",
         "Guilt only appears in adolescence.",
-        "They have identical behavioral outcomes."
+        "They have identical behavioral outcomes.",
+        "Guilt targets a specific harmful behavior ('I did a bad thing'), motivating empathy, apology, and reparation, whereas shame condemns the global self ('I am a bad person'), often triggering withdrawal or defensive anger."
       ],
       [
         "How does children's sense of distributive justice (fairness) typically evolve?",
         "Self-serving (preschool) -> strict equality/parity (early elementary) -> equity/merit and special needs (~age 8)",
         "Merit/equity -> strict equality -> self-serving",
         "Strict equality from birth through adulthood",
-        "Self-serving throughout all of childhood"
+        "Self-serving throughout all of childhood",
+        "Children's distributive justice progresses from self-serving bias in preschool, to strict equality/parity in early elementary school, and then around age 8 to equity—incorporating merit, effort, and special need."
       ],
       [
         "What is the relationship between cognitive development and moral reasoning?",
         "Advanced cognitive development is necessary, but not sufficient, for advanced moral reasoning and action.",
         "Cognitive development has no link to moral reasoning.",
         "High IQ automatically guarantees moral behavior.",
-        "Moral reasoning develops before any cognitive skills."
+        "Moral reasoning develops before any cognitive skills.",
+        "Advanced perspective-taking and abstract reasoning are necessary prerequisites for higher-stage moral judgment, yet cognitive maturity alone does not guarantee moral reasoning or moral action, which also depend on empathy and motivation."
       ],
       [
         "Which parenting technique—explaining how a child's misbehavior hurts others—most effectively promotes moral growth?",
         "Induction",
         "Physical punishment",
         "Permissive neglect",
-        "Public shaming"
+        "Public shaming",
+        "Inductive discipline explains how a child's actions affect others' feelings and well-being, fostering empathy, perspective-taking, and internalized moral standards far more effectively than punitive or shaming methods."
       ],
       [
         "In Nancy Eisenberg's model of prosocial reasoning, what is the earliest orientation?",
         "Hedonistic (self-focused) orientation",
         "Empathic orientation",
         "Internalized values",
-        "Approval-focused orientation"
+        "Approval-focused orientation",
+        "In Eisenberg's developmental model of prosocial moral reasoning, preschoolers begin with a hedonistic, self-focused orientation—deciding whether to help based on personal gain or direct convenience—before advancing to needs-oriented and empathic reasoning."
       ],
       [
         "Spreading rumors or excluding a peer from a lunch table is an example of:",
         "Relational aggression",
         "Physical aggression",
         "Prosocial mediation",
-        "Distributive justice"
+        "Distributive justice",
+        "Relational aggression harms others by damaging their peer relationships or social standing through exclusion, gossip, or rumor-spreading, contrasting with overt physical aggression."
       ],
       [
         "A child who frequently misinterprets accidental bumps in the hallway as intentional attacks displays:",
         "A hostile attributional bias",
         "Proactive bullying",
         "Autonomous morality",
-        "Care orientation"
+        "Care orientation",
+        "A hostile attributional bias is a social-cognitive distortion in which a child consistently interprets ambiguous or accidental peer actions (like an accidental bump) as deliberate hostility, fueling retaliatory aggression."
       ],
       [
         "How does proactive aggression differ from reactive aggression?",
         "Proactive aggression is deliberate and goal-directed (typical of bullies); reactive aggression is an impulsive response to frustration.",
         "Proactive aggression is impulsive and angry; reactive aggression is calm and planned.",
         "Only girls use proactive aggression.",
-        "Reactive aggression is never linked to hostile attributional bias."
+        "Reactive aggression is never linked to hostile attributional bias.",
+        "Proactive (instrumental) aggression is cool, deliberate, and used to achieve a desired goal or dominance (characteristic of bullying), whereas reactive aggression is a hot, impulsive emotional response to perceived provocation or frustration."
       ],
       [
         "To stimulate moral growth in classroom discussions, teachers are advised to present reasoning:",
         "One Kohlberg stage above the student's current level.",
         "Two stages below the student's current level.",
         "Exclusively at Stage 1.",
-        "Without allowing students to share their own views."
+        "Without allowing students to share their own views.",
+        "Research on Kohlbergian moral education ('plus-one' convention) shows that exposing students to reasoning one stage above their current level creates optimal cognitive disequilibrium that stimulates moral advancement without being incomprehensible."
       ],
       [
         "In the three-tier schoolwide model for preventing violence, Level I focuses on:",
         "Building a positive, nonviolent school climate for all students.",
         "Intensive multidisciplinary mental health intervention for chronically violent youth.",
         "Expelling students after a single rule violation.",
-        "Targeted social skills training only for at-risk youth."
+        "Targeted social skills training only for at-risk youth.",
+        "In the three-tier public-health model of school violence prevention, Level I (universal/primary prevention) targets the entire student body by fostering a positive, respectful, and nonviolent school climate."
       ]
     ]
   },
@@ -1022,140 +1162,160 @@
         "Contact comfort and emotional security are more fundamental to attachment than feeding alone.",
         "Infants attach primarily to whoever provides food.",
         "Monkeys cannot form attachments to inanimate objects.",
-        "Attachment only occurs in human infants."
+        "Attachment only occurs in human infants.",
+        "Harlow's rhesus monkey studies refuted drive-reduction (cupboard-love) theories by showing that infant monkeys clung overwhelmingly to a soft cloth surrogate mother for comfort—especially when frightened—even when a wire surrogate provided all the milk."
       ],
       [
         "John Bowlby's attachment theory was heavily informed by evolutionary biology and his observations of:",
         "Children raised in emotionally deprived orphanages.",
         "College students taking personality tests.",
         "Rats navigating mazes.",
-        "Bilingual toddlers learning syntax."
+        "Bilingual toddlers learning syntax.",
+        "John Bowlby synthesized ethological/evolutionary principles (attachment as a survival-promoting behavioral system) with clinical observations of severe emotional and developmental harm in children raised in deprived institutions and orphanages."
       ],
       [
         "What is an \"internal working model\" in attachment theory?",
         "A child's mental representation of the self, caregivers, and what to expect in close relationships.",
         "A biological reflex present only during the first 28 days.",
         "A parent's financial plan for raising a child.",
-        "A step-by-step guide to solving math problems."
+        "A step-by-step guide to solving math problems.",
+        "An internal working model is a dynamic cognitive-affective schema built from early caregiving interactions that encodes whether the self is worthy of care and whether attachment figures can be trusted to be responsive."
       ],
       [
         "When a toddler explores a new playground confidently because their caregiver is sitting nearby, the caregiver is serving as a:",
         "Secure base",
         "Safe haven",
         "Hostile attribution",
-        "Proximal barrier"
+        "Proximal barrier",
+        "When a caregiver provides the emotional security that enables a toddler to venture out and explore an unfamiliar environment confidently, the caregiver is functioning as a 'secure base.'"
       ],
       [
         "When a frightened toddler runs back to their caregiver to be comforted, the caregiver is serving as a:",
         "Safe haven",
         "Secure base",
         "Peer mediator",
-        "Conventional authority"
+        "Conventional authority",
+        "When a child experiences fear, distress, or threat and returns to the caregiver for soothing and protection, the caregiver is functioning as a 'safe haven'—complementing the outward-facing 'secure base' role."
       ],
       [
         "Which laboratory procedure, developed by Mary Ainsworth, is used to assess infant attachment patterns?",
         "The Strange Situation",
         "The Sally-Anne task",
         "The Heinz dilemma",
-        "The A-not-B task"
+        "The A-not-B task",
+        "Mary Ainsworth developed the Strange Situation—a structured sequence of brief caregiver separations and reunions—to classify infant attachment patterns (secure, insecure-avoidant, insecure-resistant, and later disorganized) primarily from reunion behavior."
       ],
       [
         "According to Cassidy's emotion-regulation framework, how do securely attached infants manage distress?",
         "They openly express distress and effectively use the caregiver to calm down (\"show and manage\").",
         "They minimize and hide their negative emotions.",
         "They amplify distress and resist being comforted.",
-        "Their strategy breaks down into freezing or disorientation."
+        "Their strategy breaks down into freezing or disorientation.",
+        "In Jude Cassidy's emotion-regulation framework, securely attached infants have learned that caregivers respond sensitively, so they openly signal distress and effectively use caregiver comfort to return to emotional equilibrium ('show and manage')."
       ],
       [
         "In Cassidy's framework, infants with an \"avoidant\" attachment style tend to:",
         "Minimize emotional displays to avoid caregiver rejection.",
         "Amplify their crying to keep the caregiver close.",
         "Show freezing and contradictory behaviors.",
-        "Seek immediate comfort from strangers."
+        "Seek immediate comfort from strangers.",
+        "Avoidantly attached infants typically experience rejecting or intrusive responses to distress, leading them to adopt a deactivating strategy that minimizes outward negative emotion to maintain proximity without triggering rejection."
       ],
       [
         "Infants with a \"resistant\" (ambivalent) attachment style typically:",
         "Amplify negative emotions to maximize caregiver attention, yet struggle to be soothed.",
         "Ignore the caregiver upon reunion.",
         "Show no distress when the caregiver leaves.",
-        "Calm down instantly without caregiver help."
+        "Calm down instantly without caregiver help.",
+        "Resistant (ambivalent) infants typically experience inconsistent caregiving, so they adopt a hyperactivating strategy—amplifying distress and clinging to keep the caregiver engaged, yet remaining angry and difficult to soothe upon reunion."
       ],
       [
         "When does \"disorganized\" attachment most commonly occur?",
         "When the caregiver is simultaneously the source of comfort and the source of fear, causing the infant's strategy to break down.",
         "When the caregiver is warm and consistently responsive.",
         "When an infant attends high-quality daycare.",
-        "When an infant is born two weeks early."
+        "When an infant is born two weeks early.",
+        "Disorganized attachment arises from 'fright without solution': when a caregiver is frightening, frightened, or abusive, the infant faces an unresolvable conflict between seeking comfort from and fleeing the same person, causing behavioral breakdown."
       ],
       [
         "What does the \"Still Face\" experiment reveal about young infants?",
         "Infants expect reciprocal social engagement and become distressed when a caregiver suddenly becomes expressionless.",
         "Infants are indifferent to whether a caregiver responds to them.",
         "Infants prefer expressionless faces over smiling faces.",
-        "Emotional regulation is fully self-directed by 3 months."
+        "Emotional regulation is fully self-directed by 3 months.",
+        "In Tronick's Still Face paradigm, infants rapidly attempt to re-engage an unresponsive caregiver and soon become distressed and withdrawn, demonstrating early expectations for contingent, reciprocal social interaction."
       ],
       [
         "How does emotional regulation develop across infancy and early childhood?",
         "It shifts from co-regulation with caregivers toward independent self-regulation.",
         "It starts as self-regulation at birth and becomes co-regulation in adolescence.",
         "It is completely fixed by temperament and cannot be learned.",
-        "It relies exclusively on punishment."
+        "It relies exclusively on punishment.",
+        "Emotional regulation begins externally through caregiver co-regulation (soothing, rocking, scaffolding) in infancy and gradually becomes internalized as independent self-regulation across early childhood as prefrontal and linguistic skills mature."
       ],
       [
         "What does the phrase \"name it to tame it\" refer to in socio-emotional development?",
         "Labeling emotions with words helps children understand and regulate their feelings.",
         "Giving toys names improves working memory.",
         "Calling children by their full name stops tantrums.",
-        "Memorizing the names of attachment theorists."
+        "Memorizing the names of attachment theorists.",
+        "'Name it to tame it' (popularized by Dan Siegel) captures the finding that putting feelings into words engages prefrontal regulatory circuits and helps children recognize, communicate, and down-regulate intense emotions."
       ],
       [
         "In John Gottman's four parenting styles, which style validates a child's feelings while helping them problem-solve?",
         "Emotion coaching",
         "Emotion-dismissing",
         "Emotion-disapproving",
-        "Laissez-faire"
+        "Laissez-faire",
+        "In John Gottman's taxonomy, emotion-coaching parents view negative emotions as opportunities for connection: they empathically validate the child's feelings while setting behavioral limits and guiding problem-solving."
       ],
       [
         "What is Peter Fonagy's concept of \"mentalization\"?",
         "The ability to understand one's own and others' behavior in terms of underlying mental states (feelings, thoughts, intentions).",
         "Memorizing large lists of vocabulary words.",
         "Ignoring emotional cues during conflict.",
-        "The physical myelination of the motor cortex."
+        "The physical myelination of the motor cortex.",
+        "Peter Fonagy defined mentalization (reflective functioning) as the imaginative capacity to interpret one's own and others' actions as meaningful expressions of underlying mental states—such as feelings, beliefs, desires, and intentions."
       ],
       [
         "Socioemotional development encompasses a child's capacity to:",
         "Experience, regulate, and express emotions in culturally appropriate ways, explore, and learn.",
         "Walk and run before 12 months.",
         "Pass standardized IQ tests.",
-        "Speak two languages fluently by age 2."
+        "Speak two languages fluently by age 2.",
+        "Socioemotional development integrates the ability to form secure relationships, experience and regulate emotions in culturally appropriate ways, and explore and learn from the environment—distinguishing it from purely motor or IQ milestones."
       ],
       [
         "Around 9–10 months, shared emotional and attentional engagement between infant and caregiver is known as:",
         "Intersubjectivity",
         "Identity foreclosure",
         "Moral realism",
-        "Self-handicapping"
+        "Self-handicapping",
+        "Intersubjectivity (secondary intersubjectivity around 9–10 months) refers to the shared emotional and attentional space in which infant and caregiver knowingly share focus and feelings about objects or events together."
       ],
       [
         "Longitudinal research shows that early secure attachment is linked to:",
         "Higher peer competence and healthier social relationships later in childhood.",
         "Lower academic curiosity.",
         "Inability to form friendships outside the family.",
-        "Guaranteed immunity from all life stress."
+        "Guaranteed immunity from all life stress.",
+        "Longitudinal cohort studies (such as the Minnesota Longitudinal Study) link early secure attachment to stronger emotion regulation, greater peer competence, and healthier social relationships later in childhood, though it does not guarantee immunity from stress."
       ],
       [
         "A caregiver who ignores a child's sadness and tells them \"there's nothing to cry about\" is demonstrating which Gottman style?",
         "Emotion-dismissing",
         "Emotion coaching",
         "Secure base",
-        "Induction"
+        "Induction",
+        "By minimizing, ignoring, or brushing aside a child's sadness ('nothing to cry about'), the caregiver exemplifies Gottman's emotion-dismissing style rather than validating and coaching the emotion."
       ],
       [
         "Why do internal working models matter beyond infancy?",
         "They guide how individuals interpret social cues and build trust in future peer and romantic relationships.",
         "They determine a person's adult height.",
         "They cannot ever be updated through new relationships.",
-        "They only apply to interactions with strangers."
+        "They only apply to interactions with strangers.",
+        "Internal working models carry forward expectations about trust, rejection, and emotional safety that guide how individuals interpret social cues and navigate friendships and romantic relationships beyond infancy, though they remain open to revision."
       ]
     ]
   },
@@ -1167,140 +1327,160 @@
         "Skinner (reinforcement) vs. Chomsky (innate grammar)",
         "Piaget vs. Vygotsky",
         "Bowlby vs. Ainsworth",
-        "Kohlberg vs. Gilligan"
+        "Kohlberg vs. Gilligan",
+        "Patricia Kuhl's 'new view' moves beyond the classic 1950s behaviorist-nativist impasse between B.F. Skinner (who argued language is learned through operant reinforcement) and Noam Chomsky (who proposed an innate Universal Grammar), highlighting statistical learning gated by social interaction."
       ],
       [
         "How do infants extract word boundaries from continuous streams of speech, according to statistical learning research?",
         "By tracking transitional probabilities between syllables.",
         "By waiting for adults to pause after every single word.",
         "By memorizing dictionary definitions.",
-        "By relying solely on visual lip-reading."
+        "By relying solely on visual lip-reading.",
+        "Statistical learning studies (e.g., Saffran, Aslin, & Newport) showed that infants segment continuous speech by tracking transitional probabilities—syllables that co-occur with high probability likely belong to the same word, whereas low-probability transitions signal word boundaries."
       ],
       [
         "What is the \"perceptual magnet effect\" described by Patricia Kuhl?",
         "Native-language phonetic prototypes warp perceptual space, pulling nearby sounds toward the native category.",
         "Infants are physically attracted to loud speakers.",
         "Adults learn new phonemes faster than infants.",
-        "Infants ignore all non-speech sounds."
+        "Infants ignore all non-speech sounds.",
+        "In Kuhl's Native Language Magnet model, exposure to native speech builds phonetic prototypes that act like 'perceptual magnets,' pulling nearby acoustic variants toward the prototype and making within-category differences harder to discriminate."
       ],
       [
         "According to Kuhl, why do infants with immature brains surpass adults in acquiring a new language's sound system?",
         "Infants have not yet undergone \"neural commitment\" to a single native language's phonetic map.",
         "Infants have larger vocabularies than adults.",
         "Adults lose the ability to hear high frequencies by age 20.",
-        "Infants receive more explicit grammar lessons."
+        "Infants receive more explicit grammar lessons.",
+        "According to Kuhl, infants outperform adults at acquiring a new phonetic inventory because their auditory cortex has not yet undergone 'neural commitment'—the entrenched specialization to one native language's sound map that interferes with learning non-native contrasts."
       ],
       [
         "What is \"neural commitment\" in language acquisition?",
         "The brain's early specialization for native-language phonetic patterns, which supports native growth but reduces sensitivity to non-native contrasts.",
         "A child's conscious decision to learn a second language.",
         "The loss of all language ability after age 5.",
-        "The myelination of the visual cortex."
+        "The myelination of the visual cortex.",
+        "Neural commitment is the process by which early experience tunes neural circuits to native-language phonetic patterns; this specialization accelerates native word and grammar learning while simultaneously reducing sensitivity to non-native phonetic contrasts."
       ],
       [
         "How does infant-directed speech (IDS) support early language learning?",
         "It stretches vowel spaces and exaggerates pitch contours, making phonetic categories easier for infants to map.",
         "It slows down language acquisition by using \"baby talk.\"",
         "It teaches infants formal syntax rules directly.",
-        "It is only used in English-speaking cultures."
+        "It is only used in English-speaking cultures.",
+        "Infant-directed speech (IDS) features slower tempo, exaggerated pitch contours, and expanded vowel triangles (hyperarticulation), which acoustically separate phonetic categories and capture infant attention to facilitate mapping."
       ],
       [
         "Before 6–12 months of age, infants are often called \"citizens of the world\" because they:",
         "Can discriminate phonetic contrasts from virtually any human language, not just their native tongue.",
         "Can speak words from multiple languages.",
         "Prefer foreign languages over their mother's voice.",
-        "Understand universal grammar explicitly."
+        "Understand universal grammar explicitly.",
+        "In the first half-year of life, infants are 'citizens of the world' because they can perceptually discriminate phonetic contrasts across virtually any human language before perceptual narrowing tunes them to their native language between 6 and 12 months."
       ],
       [
         "According to Friedmann & Rusou (2015), when does the critical period for acquiring first-language (L1) syntax close?",
         "During the first year of life.",
         "At puberty (around age 12–14).",
         "At age 5.",
-        "There is no critical period for L1 syntax."
+        "There is no critical period for L1 syntax.",
+        "Friedmann and Rusou (2015) argued that the critical period for acquiring core first-language (L1) syntax closes remarkably early—within the first year of life—based on persistent syntactic deficits in children deprived of accessible L1 input during infancy."
       ],
       [
         "Which three clinical populations provided key evidence for Friedmann & Rusou's (2015) claim about L1 syntax?",
         "Children with early social isolation, early hearing impairment without language input, and infantile thiamine deficiency.",
         "Bilingual preschoolers, premature twins, and gifted adolescents.",
         "Children with ADHD, dyslexia, and autism.",
-        "Adults learning a third language in college."
+        "Adults learning a third language in college.",
+        "Friedmann and Rusou synthesized convergent evidence from three distinct populations lacking accessible linguistic input or intact language-circuit development in year one: socially isolated children, deaf children without early sign/auditory access, and infants affected by thiamine-deficient formula."
       ],
       [
         "How do first-language (L1) and second-language (L2) critical periods differ, according to Friedmann & Rusou?",
         "L1 syntax requires early exposure in the first year; L2 learning builds on an already-established L1 foundation and remains possible later.",
         "L2 critical periods close earlier than L1 critical periods.",
         "Neither L1 nor L2 shows any age effects.",
-        "Both close abruptly at age 3."
+        "Both close abruptly at age 3.",
+        "Friedmann and Rusou distinguish L1 and L2 critical periods by noting that L1 syntax requires accessible input in the first year to establish the syntactic system, whereas L2 acquisition builds upon an existing L1 foundation and therefore remains achievable much later."
       ],
       [
         "What position does James Morgan (1990) advocate regarding input and innateness in language acquisition?",
         "An intermediate, interactional position where input and innate constraints complement each other.",
         "Pure empiricism: input explains everything.",
         "Pure nativism: input is irrelevant.",
-        "Language is learned solely through parental rewards."
+        "Language is learned solely through parental rewards.",
+        "James Morgan (1990) argued against both extreme empiricism and extreme nativism, advocating an interactional middle ground in which rich distributional properties of linguistic input and endogenous innate constraints work together."
       ],
       [
         "Why does Morgan (1990) argue it is preferable to make overly strong assumptions about INPUT rather than about INNATENESS?",
         "Claims about input must meet clear acquisitional criteria and are therefore easily falsifiable.",
         "Innate constraints do not exist in the human mind.",
         "Input is easier to ignore in experiments.",
-        "Strong assumptions about innateness are always correct."
+        "Strong assumptions about innateness are always correct.",
+        "Morgan (1990) contended that strong claims about input are methodologically preferable because they must satisfy explicit learnability and observational criteria, making them readily testable and falsifiable by empirical data."
       ],
       [
         "What problem does Morgan (1990) identify when strong nativist theories rely on \"maturation\" to explain developmental change?",
         "It can make assumptions about innateness immune to empirical disconfirmation.",
         "It proves that infants cannot learn statistically.",
         "It eliminates the need for linguistic theory.",
-        "It overestimates the role of infant-directed speech."
+        "It overestimates the role of infant-directed speech.",
+        "Morgan (1990) warned that when strong nativist accounts invoke unobservable 'maturation' to explain why grammatical principles appear at different ages, the hypothesis becomes virtually unfalsifiable and insulated from empirical disconfirmation."
       ],
       [
         "What did Lenneberg originally propose as the biological mechanism closing the critical period for language?",
         "Completion of hemispheric lateralization around puberty.",
         "Synaptic pruning in the first 6 months.",
         "Loss of infant-directed speech at age 2.",
-        "Development of mirror self-recognition."
+        "Development of mirror self-recognition.",
+        "Eric Lenneberg (1967) originally proposed the Critical Period Hypothesis for language, attributing its closure around puberty to the completion of hemispheric lateralization and loss of cerebral plasticity."
       ],
       [
         "What was Stephen Krashen's critique of Lenneberg's lateralization hypothesis?",
         "Lateralization appears to be largely complete much earlier than puberty (around age 5), challenging Lenneberg's timeline.",
         "The human brain is never lateralized.",
         "Language is processed exclusively in the right hemisphere.",
-        "Lateralization only occurs in adults who learn a second language."
+        "Lateralization only occurs in adults who learn a second language.",
+        "Stephen Krashen reanalyzed clinical aphasia and dichotic listening data to argue that left-hemisphere language lateralization is largely complete by around age 5 rather than puberty, undermining Lenneberg's proposed biological mechanism for a pubertal cutoff."
       ],
       [
         "Goodsitt, Morgan, & Kuhl's research demonstrated that infants:",
         "Use distributional and statistical regularities in speech to segment words.",
         "Cannot recognize repeated syllables until age 2.",
         "Rely exclusively on explicit parental correction.",
-        "Ignore prosody and rhythm in speech."
+        "Ignore prosody and rhythm in speech.",
+        "Goodsitt, Morgan, and Kuhl showed that infants detect distributional regularities—such as recurring syllable clusters across varying contexts—to extract coherent word-like units from fluent speech."
       ],
       [
         "According to Morgan (1990), why does children's language experience \"underdetermine\" the grammars they acquire?",
         "Input alone does not specify every grammatical rule, meaning some endogenous (innate) constraints must contribute.",
         "Parents never speak in complete sentences.",
         "Children ignore 90% of the words they hear.",
-        "Grammar is memorized word-for-word."
+        "Grammar is memorized word-for-word.",
+        "The 'poverty of the stimulus' or underdetermination argument cited by Morgan (1990) holds that finite, noisy language input does not uniquely specify every abstract grammatical rule children acquire, implying that innate constraints must narrow the hypothesis space."
       ],
       [
         "Which ability allows infants to link the speech they hear with the speech they produce, according to Kuhl?",
         "Vocal imitation",
         "Moral induction",
         "Joint attention only",
-        "Perceptual constancy"
+        "Perceptual constancy",
+        "Kuhl highlighted vocal imitation (supported by cross-modal auditory-motor mapping) as the mechanism that connects infants' perception of ambient speech sounds with their own emerging articulatory productions."
       ],
       [
         "Why does Kuhl describe infants as \"computational\" learners?",
         "Because they automatically detect statistical, probabilistic, and distributional patterns simply by listening to ambient language.",
         "Because they can solve arithmetic problems before speaking.",
         "Because they learn best from computer screens rather than humans.",
-        "Because they memorize grammar textbooks."
+        "Because they memorize grammar textbooks.",
+        "Kuhl describes infants as 'computational' learners because they implicitly compute statistical frequencies, distributional cues, and transitional probabilities from ambient speech without explicit instruction."
       ],
       [
         "If an infant receives no accessible language input (spoken or signed) during the first year of life, Friedmann & Rusou predict lasting difficulties primarily in:",
         "Complex syntax (syntactic movement and sentence structure).",
         "Learning new vocabulary words later in life.",
         "Recognizing familiar voices.",
-        "Visual object recognition."
+        "Visual object recognition.",
+        "Friedmann and Rusou found that children deprived of accessible language input (spoken or signed) during the first year can still acquire vocabulary later, yet exhibit persistent, selective deficits in complex syntax—especially syntactic movement and non-canonical sentence structures."
       ]
     ]
   }

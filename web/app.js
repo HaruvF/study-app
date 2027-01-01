@@ -163,7 +163,7 @@ function quiz() {
  <div class="track"><i style="width:${(100 * k) / a.ids.length}%"></i></div><p><em>Topic ${1 + Math.floor(id / size)}</em></p>
  <h2>${esc(item(id)[0])}</h2>
  ${a.options[k].map((j, i) => `<button class="choice" aria-pressed="false" onclick="selectAnswer(${j})"><b>${'ABCD'[i]}</b><span>${esc(option(id, j))}</span></button>`).join('')}
- <strong role="status"></strong>
+ <strong role="status"></strong><div id="why" class="whyBox" hidden></div>
  <button id="submit" class="primary" onclick="answer(false)">${k + 1 === a.ids.length ? 'See results' : 'Next question →'}</button>
  <div class="center"><button id="skip" class="plain" onclick="answer(true)">Not sure · Skip</button></div>`,
   )
@@ -186,6 +186,12 @@ function selectAnswer(j) {
   feedback.className = j === id ? 'good' : 'bad'
   feedback.textContent =
     j === null ? '' : j === id ? 'Correct!' : 'Incorrect. Correct answer — ' + item(id)[1]
+  const whyEl = document.querySelector('#why')
+  if (whyEl) {
+    const showWhy = j !== null && j !== id && item(id)[5]
+    whyEl.hidden = !showWhy
+    whyEl.innerHTML = showWhy ? `<em>Why this answer is correct</em><p>${esc(item(id)[5])}</p>` : ''
+  }
   document.querySelector('#skip').hidden = j !== null
   document.querySelector('#submit').disabled = j === null
   save()
@@ -322,7 +328,7 @@ function lastIncorrect() {
         prompt: item(num)[0],
         answer: rec ? option(num, rec.j) : '',
         correct: item(num)[1],
-        why: '',
+        why: item(num)[5] || '',
         time: rec?.time || 0,
       })
   }

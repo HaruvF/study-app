@@ -777,4 +777,21 @@ console.log(
   console.log(
     'Sprint, fast flow, memory hooks, SVG diagrams, starred search, triage, why-wrong, match, weak guide, notes import, TTS and reminders passed',
   )
+
+  // Verify every single question in the catalog has a substantive explanation,
+  // and that "Why this answer is correct" shows only on wrong answers.
+  const allBank = run('Object.values(bank)')
+  assert.equal(allBank.filter((q) => !q.why || q.why.trim().length < 20).length, 0)
+  one('0.0')
+  w.pick(1)
+  w.judge(2)
+  assert(w.document.querySelector('.whyBox'))
+  assert(w.document.querySelector('.whyBox').textContent.includes('Why this answer is correct'))
+  w.finishStep(false)
+  one('0.1')
+  w.pick(0)
+  w.judge(3)
+  assert(!w.document.querySelector('.whyBox'))
+  w.finishStep(false)
+  console.log('All 745+ explanations present and displayed on wrong answers passed')
 }
